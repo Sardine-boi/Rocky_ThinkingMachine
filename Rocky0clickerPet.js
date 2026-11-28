@@ -59,11 +59,11 @@ const happyQuotes = [
 
 
 const Rockyreactions = [
-    {text:"♪ Amaze! Amaze! Amaze! ♪", sound:"OS_sounds/Rockyspeakquotes/rocky-amaze-amaze-amaze.mp3",gif:"RockyIdleanimation.webp"},
-    {text:"Hello Grace friend ♪", sound:"OS_sounds/Rockyspeakquotes/hello-grace-friend.mp3",gif:"RockyIdleanimation.webp"},
-    {text:"Thumbs up baby!", sound:"OS_sounds/Rockyspeakquotes/rocky-thumbs-up-baby.mp3",gif:"RockyIdleanimation.webp"},
-    {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-song.mp3",gif:"RockyIdleanimation.webp"},
-    {text:"🎵🎶🎵~!", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"RockyIdleanimation.webp"}
+    {text:"♪ Amaze! Amaze! Amaze! ♪", sound:"OS_sounds/Rockyspeakquotes/rocky-amaze-amaze-amaze.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"Hello Grace friend ♪", sound:"OS_sounds/Rockyspeakquotes/hello-grace-friend.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"Thumbs up baby!", sound:"OS_sounds/Rockyspeakquotes/rocky-thumbs-up-baby.mp3",gif:"Rockyimages/rockythumbsupanimation.apng"},
+    {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-song.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"🎵🎶🎵~!", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"Rockyimages/RockyIdleanimation.webp"}
 
 ]
 
