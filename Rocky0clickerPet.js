@@ -72,11 +72,11 @@ const Rockyfidgets = [
 ]
 
 const Rockyimages = [
-    Rockyimages/RockyIdleanimation.webp,
-    Rockyimages/rockysleepinganim.webp,
-    Rockyimages/rockystrechanimation.apng,
-    Rockyimages/rockystrechfidget.apng,
-    Rockyimages/rockythumbsupanimation.apng,
+    'Rockyimages/RockyIdleanimation.webp',
+    'Rockyimages/rockysleepinganim.webp',
+    'Rockyimages/rockystrechanimation.apng',
+    'Rockyimages/rockystrechfidget.apng',
+    'Rockyimages/rockythumbsupanimation.apng',
 ]
 
 Rockyimages.forEach(function(file) {
