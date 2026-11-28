@@ -80,8 +80,8 @@ const Rockyimages = [
 ]
 
 Rockyimages.forEach(function(file) {
-  const preload = new Image();
-  preload.src = file;
+   const rocky = document.getElementById("rocky-pet")
+ rocky.style.backgroundImage = "url('" + filename + "')";
 });
 
 setInterval(assessbackgroundfidget,15000)
