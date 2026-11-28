@@ -79,7 +79,7 @@ const Rockyimages = [
     Rockyimages/rockythumbsupanimation.apng,
 ]
 
-rockySprites.forEach(function(file) {
+Rockyimages.forEach(function(file) {
   const preload = new Image();
   preload.src = file;
 });
