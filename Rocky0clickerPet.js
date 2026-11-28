@@ -369,7 +369,7 @@ function  triggerRockywakeup(){
         setRockyimage("Rockyimages/RockyIdleanimation.webp")
        showRockyDialouge(" Heelllo !~  Rocky wake now, need help, question?")
 
-    }, 3500);
+    }, 2500);
 
     setTimeout(function(){
         document.getElementById("rocky-textbox").classList.add("hidden");
