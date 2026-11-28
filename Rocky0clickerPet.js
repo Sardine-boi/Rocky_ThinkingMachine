@@ -59,11 +59,11 @@ const happyQuotes = [
 
 
 const Rockyreactions = [
-    {text:"♪ Amaze! Amaze! Amaze! ♪", sound:"OS_sounds/rocky-amaze-amaze-amaze.mp3",gif:"RockyIdleanimation.webp"},
-    {text:"Hello Grace friend ♪", sound:"OS_sounds/hello-grace-friend.mp3",gif:"RockyIdleanimation.webp"},
-    {text:"Thumbs up baby!", sound:"OS_sounds/rocky-thumbs-up-baby.mp3",gif:"RockyIdleanimation.webp"},
-    {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/rocky-phm-song.mp3",gif:"RockyIdleanimation.webp"},
-    {text:"🎵🎶🎵~!", sound:"OS_sounds/rocky-phm-singing.mp3",gif:"RockyIdleanimation.webp"}
+    {text:"♪ Amaze! Amaze! Amaze! ♪", sound:"OS_sounds/Rockyspeakquote/srocky-amaze-amaze-amaze.mp3",gif:"RockyIdleanimation.webp"},
+    {text:"Hello Grace friend ♪", sound:"OS_sounds/Rockyspeakquotes/hello-grace-friend.mp3",gif:"RockyIdleanimation.webp"},
+    {text:"Thumbs up baby!", sound:"OS_sounds/Rockyspeakquotes/rocky-thumbs-up-baby.mp3",gif:"RockyIdleanimation.webp"},
+    {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-song.mp3",gif:"RockyIdleanimation.webp"},
+    {text:"🎵🎶🎵~!", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"RockyIdleanimation.webp"}
 
 ]
 
@@ -105,7 +105,7 @@ function resetfatiguetimer(){
 
 function rockysquish(){
 
-    const tap = new Audio('OS_sounds/sqek.mp3');
+    const tap = new Audio('OS_sounds/Rockyfoley/sqek.mp3');
     tap.volume = 0.6;
     tap.play()
 
@@ -239,10 +239,10 @@ if(rockycurrentstate !=="sitidle") return;
 changerockystate('angry')
 setRockyimage('swatting.webp')
 showRockyDialouge(" WHY SO AGGRESSIVE QUESTION ?! ")
-const seethinggrowl = new Audio('OS_sounds/eram-laughter-deltarune.mp3')
+const seethinggrowl = new Audio('OS_sounds/Rockyfoley/eram-laughter-deltarune.mp3')
 seethinggrowl.volume = 0.6;
 seethinggrowl.play()
-const angerscreech= new Audio('OS_sounds/092-gastly.mp3');
+const angerscreech= new Audio('OS_sounds/Rockyfoley/092-gastly.mp3');
 angerscreech.volume = 0.2;
     
 
@@ -285,7 +285,6 @@ setTimeout(function(){
 
 
 
-
 }
 
 function rockySleep(){
@@ -295,7 +294,7 @@ function rockySleep(){
     rockycurrentstate = "fallingasleep";
 
     showRockyDialouge(" * yawn* ");
-    const purr = new Audio('OS_sounds/rocky-purr.mp3');
+    const purr = new Audio('OS_sounds/Rockyfoley/rocky-purr.mp3');
     purr.volume = 0.6;
     purr.play();
     
