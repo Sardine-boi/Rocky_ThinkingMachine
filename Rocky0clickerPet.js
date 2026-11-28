@@ -64,6 +64,11 @@ const Rockyreactions = [
     {text:"Thumbs up baby!", sound:"OS_sounds/rocky-thumbs-up-baby.mp3",gif:"RockyIdleanimation.webp"},
     {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/rocky-phm-song.mp3",gif:"RockyIdleanimation.webp"},
     {text:"🎵🎶🎵~!", sound:"OS_sounds/rocky-phm-singing.mp3",gif:"RockyIdleanimation.webp"}
+
+]
+
+const Rockyfidgets = [
+    
 ]
 
 setInterval(assessbackgroundfidget,15000)
@@ -332,27 +337,27 @@ function setRockyimage(filename){
 function changerockystate(newstate) {
     rockycurrentstate = newstate
     if (newstate == "sitidle"){
-        setRockyimage("RockyIdleanimation.webp")
+        setRockyimage("Rockyimages/RockyIdleanimation.webp")
     }
     else if (newstate == "angry"){
-        setRockyimage("rockyangryanimation.webp")
+        setRockyimage("Rockyimages/rockyangryanimation.webp")
 
     }
     else if (newstate == "fallingasleep") {
-    setRockyimage("RockyIdleanimation.webp"); 
+    setRockyimage("Rockyimages/RockyIdleanimation.webp"); 
   }
     else if (newstate == "sleeping"){
-        setRockyimage("rockysleepinganim.webp")
+        setRockyimage("Rockyimages/rockysleepinganim.webp")
     }
     else if (newstate == "wakingup") {
-    setRockyimage('rockystrechanimation.apng'); 
+    setRockyimage('Rockyimages/rockystrechanimation.apng'); 
 }
 }
 
 function  triggerRockywakeup(){
     changerockystate('wakingup')
 
-    setRockyimage('rockystrechanimation.apng')
+    setRockyimage('Rockyimages/rockystrechanimation.apng')
     const wakeupsound = new Audio("OS_sounds/hello-grace-friend.mp3")
     const notherwarble= new Audio("OS_sounds/hello-grace-friend.mp3")
     notherwarble.volume = 0.5
@@ -361,7 +366,7 @@ function  triggerRockywakeup(){
     wakeupsound.play();
 
      setTimeout(function(){
-        setRockyimage("RockyIdleanimation.webp")
+        setRockyimage("Rockyimages/RockyIdleanimation.webp")
        showRockyDialouge(" Heelllo !~  Rocky wake now, need help, question?")
 
     }, 3500);
