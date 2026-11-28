@@ -280,7 +280,7 @@ setTimeout(function(){
             resetfatiguetimer();
            
 
-}, 18500)
+}, 19500)
 
 
 
