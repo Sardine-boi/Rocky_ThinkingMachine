@@ -71,6 +71,19 @@ const Rockyfidgets = [
     
 ]
 
+const Rockyimages = [
+    Rockyimages/RockyIdleanimation.webp,
+    Rockyimages/rockysleepinganim.webp,
+    Rockyimages/rockystrechanimation.apng,
+    Rockyimages/rockystrechfidget.apng,
+    Rockyimages/rockythumbsupanimation.apng,
+]
+
+rockySprites.forEach(function(file) {
+  const preload = new Image();
+  preload.src = file;
+});
+
 setInterval(assessbackgroundfidget,15000)
 
 
