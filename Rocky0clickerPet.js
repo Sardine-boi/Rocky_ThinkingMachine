@@ -80,8 +80,8 @@ const Rockyimages = [
 ]
 
 Rockyimages.forEach(function(file) {
-   const rocky = document.getElementById("rocky-pet")
- rocky.style.backgroundImage = "url('" + filename + "')";
+  const preload = new Image();
+  preload.src = file;
 });
 
 setInterval(assessbackgroundfidget,15000)
@@ -357,13 +357,16 @@ function changerockystate(newstate) {
     }
     else if (newstate == "fallingasleep") {
     setRockyimage("Rockyimages/RockyIdleanimation.webp"); 
-  }
+    }
     else if (newstate == "sleeping"){
         setRockyimage("Rockyimages/rockysleepinganim.webp")
     }
     else if (newstate == "wakingup") {
-    setRockyimage('Rockyimages/rockystrechanimation.apng'); 
-}
+    setRockyimage('Rockyimages/rockystrechanimation.apng');   
+    }
+    else if (newstate == "greeting") {
+         setRockyimage('Rockyimages/RockyIdleanimation.apng'); 
+    }
 }
 
 function  triggerRockywakeup(){
