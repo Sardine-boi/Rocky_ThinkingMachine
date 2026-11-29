@@ -252,7 +252,7 @@ if(rockycurrentstate !=="sitidle") return;
 changerockystate('angry')
 setRockyimage('swatting.webp')
 showRockyDialouge(" WHY SO AGGRESSIVE QUESTION ?! ")
-const seethinggrowl = new Audio('OS_sounds/Rockyfoley/eram-laughter-deltarune.mp3')
+const seethinggrowl = new Audio('OS_sounds/Rockyfoley/angryWarble1.mp3')
 seethinggrowl.volume = 0.6;
 seethinggrowl.play()
 const angerscreech= new Audio('OS_sounds/Rockyfoley/092-gastly.mp3');
