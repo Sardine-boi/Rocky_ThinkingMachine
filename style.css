@@ -85,7 +85,7 @@
     left: 55%;
     width: 72%;
     height: 80%;
-    background-image:url(Rockyimages/RockyIdleanimation.webp);
+    background-image:url('Rockyimages/RockyIdleanimation.webp');
     background-size:contain;
     background-repeat:no-repeat;
     background-position: center-bottom;

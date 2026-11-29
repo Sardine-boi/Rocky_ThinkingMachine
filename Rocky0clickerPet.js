@@ -159,7 +159,7 @@ function clickRocky(){
     if (rockycurrentstate == "sitidle") {
         let roll = Math.random() 
 
-        if (roll > 0.84){
+        if (roll > 0.5){
             showRockyreactions();
             resetfatiguetimer();
         }
@@ -342,7 +342,15 @@ function PlayRockysounds(file) {
 
 function setRockyimage(filename){
  const rocky = document.getElementById("rocky-pet")
- rocky.style.backgroundImage = "url('" + filename + "')";
+const nextImg = new Image();
+nextImg.src = filename;
+
+nextImg.decode().then(function(){
+     rocky.style.backgroundImage = "url('" + filename + "')";
+}).catch(function(){
+     rocky.style.backgroundImage = "url('" + filename + "')";
+});
+
 }
 
 
@@ -365,7 +373,7 @@ function changerockystate(newstate) {
     setRockyimage('Rockyimages/rockystrechanimation.apng');   
     }
     else if (newstate == "greeting") {
-         setRockyimage('Rockyimages/RockyIdleanimation.apng'); 
+        setRockyimage('Rockyimages/RockyIdleanimation.webp'); 
     }
 }
 
@@ -373,8 +381,8 @@ function  triggerRockywakeup(){
     changerockystate('wakingup')
 
     setRockyimage('Rockyimages/rockystrechanimation.apng')
-    const wakeupsound = new Audio("OS_sounds/hello-grace-friend.mp3")
-    const notherwarble= new Audio("OS_sounds/hello-grace-friend.mp3")
+    const wakeupsound = new Audio("OS_sounds/Rockyfoley/warble4.mp3")
+    const notherwarble= new Audio("OS_sounds/Rockyfoley/warble3.mp3")
     notherwarble.volume = 0.5
     showRockyDialouge("*strecccch*~")
     wakeupsound.volume = 0.6;
@@ -383,6 +391,7 @@ function  triggerRockywakeup(){
      setTimeout(function(){
         setRockyimage("Rockyimages/RockyIdleanimation.webp")
        showRockyDialouge(" Heelllo !~  Rocky wake now, need help, question?")
+       notherwarble.play()
 
     }, 2500);
 
