@@ -49,6 +49,7 @@ let isreactionrunning= false
 const Rockyreactions = [
     {text:"♪ Amaze! Amaze! Amaze! ♪", sound:"OS_sounds/Rockyspeakquotes/rocky-amaze-amaze-amaze.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"Hello Grace friend ♪", sound:"OS_sounds/Rockyspeakquotes/hello-grace-friend.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"Hi Grace!", sound:"OS_sounds/Rockyspeakquotes/hi-grace.mp3", gif:""},
     {text:"Thumbs up baby!", sound:"OS_sounds/Rockyspeakquotes/rocky-thumbs-up-baby.mp3",gif:"Rockyimages/rockythumbsupanimation.apng"},
     {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-song.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"🎵🎶🎵~!", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
@@ -113,7 +114,7 @@ setInterval(assessbackgroundfidget,15000)
 function PlayRockyfoley(vol = 0.45){
 
     if (Rockyfoley.lenght == 0 ) return;
-    const index = Rockyfoley.floor(Math.random()* Rockyfoley.length);
+    const index = Math.floor(Math.random()* Rockyfoley.length);
     const chosen = Rockyfoley[index]
     const sound = new Audio(chosen)
 
@@ -128,8 +129,8 @@ function PlayRockyfoley(vol = 0.45){
 
     let roll = Math.floor(Math.random() *100)
 
-    if(roll < 50){
-        const index = Rockyfidgets.floor(Math.random()* Rockyfidgets.length);
+    if(roll < 35){
+        const index = Math.floor(Math.random()* Rockyfidgets.length);
     const chosen = Rockyfidgets[index]
     rockycurrentstate = "fidgeting";
 
