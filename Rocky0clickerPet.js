@@ -43,19 +43,7 @@ let typewriterTimer = null
 let isreactionrunning= false
 
 
-const happyQuotes = [
-  "♪ Amaze! Amaze! Amaze! ♪",
-  "♫ Happy! Friend Grace! ♫",
-  "♪ *tap tap tap* ♪",
-  "I hate my new plane of existence",
-  " can you lock the ♫♪♪ in?  ",
-  "Does Thinking Machine satisfy human friend curiousity, question?",
-  "Rocky like turtles",
-  "Yes, Yes, good",
-  "Rocky efforts satisfactory, question?",
-  "i am in your walls"
 
-];
 
 
 const Rockyreactions = [
@@ -63,13 +51,14 @@ const Rockyreactions = [
     {text:"Hello Grace friend ♪", sound:"OS_sounds/Rockyspeakquotes/hello-grace-friend.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"Thumbs up baby!", sound:"OS_sounds/Rockyspeakquotes/rocky-thumbs-up-baby.mp3",gif:"Rockyimages/rockythumbsupanimation.apng"},
     {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-song.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
-    {text:"🎵🎶🎵~!", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"Rockyimages/RockyIdleanimation.webp"}
+    {text:"🎵🎶🎵~!", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"Does Thinking Machine satisfy human friend curiousity, question?",sound:"",gif:""},
+    {text:"Is bored? Not to worry! Rocky here for all needs :)", sound:"", gif:""},
+    {text:"*giggles cheerfully*  Yes, yes. Good good.",sound:"", gif:""},
+    {text:"what Grace doing? Let Rocky see?", sound:"", gif:""}
 
 ]
 
-const Rockyfidgets = [
-    
-]
 
 const Rockyimages = [
     'Rockyimages/RockyIdleanimation.webp',
@@ -79,40 +68,88 @@ const Rockyimages = [
     'Rockyimages/rockythumbsupanimation.apng',
 ]
 
-Rockyimages.forEach(function(file) {
-  const preload = new Image();
-  preload.src = file;
-});
+const Rockyfoley = [
+    "OS_sounds/Rockyfoley/092-gastly.mp3",
+    "OS_sounds/Rockyfoley/angryWarble1.mp3",
+    "OS_sounds/Rockyfoley/cutechirp.mp3",
+    "OS_sounds/Rockyfoley/deepchirp.mp3",
+    "OS_sounds/Rockyfoley/gaspchirp.mp3",
+    "OS_sounds/Rockyfoley/minecraft-fox-squeak-1.mp3",
+    "OS_sounds/Rockyfoley/quizitive warble2.mp3",
+    "OS_sounds/Rockyfoley/quizitivewarble.mp3",
+    "OS_sounds/Rockyfoley/quizitivewarble3.mp3",
+    "OS_sounds/Rockyfoley/quizitivewarble4.mp3",
+    "OS_sounds/Rockyfoley/quizitivewarble5.mp3",
+    "OS_sounds/Rockyfoley/thrill3.mp3",
+    "OS_sounds/Rockyfoley/thumping.mp3",
+    "OS_sounds/Rockyfoley/warble.mp3",
+    "OS_sounds/Rockyfoley/warble4.mp3",
+    "OS_sounds/Rockyfoley/warble5.mp3",
+]
+
+const Rockyfidgets = [
+    { name:"streching", gif:"", duration:2500},
+    { name:"foot-tap", gif:"", duration:2500},
+    { name:"claw-tap", gif:"", duration:2500},
+    { name:"claw-tap2", gif:"", duration:2500},
+    { name:"stand-up-breifly", gif:"", duration:2500},
+    { name:"wave", gif:"", duration:2500},
+    { name:"shiftweight1", gif:"", duration:2500},
+    { name:"shiftweight2", gif:"", duration:2500},
+    {name:"lookup", gif:"", duration: 2500 },
+
+
+]
+
 
 setInterval(assessbackgroundfidget,15000)
 
 
-// Add safegaurds to the reactions and animations and shyt
+
+function PlayRockyfoley(vol = 0.45){
+
+    if (Rockyfoley.lenght == 0 ) return;
+    const index = Rockyfoley.floor(Math.random()* Rockyfoley.length);
+    const chosen = Rockyfoley[index]
+    const sound = new Audio(chosen)
+
+    sound.volume = vol;
+    sound.play();
+}
+
 
  function assessbackgroundfidget(){
 
-    if(rockycurrentstate == "sleeping") return;
-    if(rockycurrentstate == "angry") return;
-    if(rockycurrentstate == "greeting") return;
+    if(rockycurrentstate !== "sitidle") return;
 
     let roll = Math.floor(Math.random() *100)
 
-    if(roll >= 20){
+    if(roll < 25){
+        const index = Rockyfidgets.floor(Math.random()* Rockyfidgets.length);
+    const chosen = Rockyfidgets[index]
+    rockycurrentstate = "fidgeting";
 
-    }
+    PlayRockyfoley()
+    setRockyimage(chosen.gif)
+   }
 
-   
+   setTimeout(function (){
+     if (rockycurrentstate == "fidgeting"){
+        changerockystate("sitidle")
+     }
+   })
 
+ }
 
-}
+ Rockyimages.forEach(function(file) {
+  const preload = new Image();
+  preload.src = file;
+});
 
 
 function resetfatiguetimer(){
     clearTimeout(fatiguetimer);
     fatiguetimer = setTimeout(rockySleep,60 *1000);
-
-
-
 }
 
 
@@ -139,8 +176,10 @@ function clickRocky(){
   if (rockycurrentstate === "angry") return;
   if (rockycurrentstate === "reacting") return;
   if (rockycurrentstate === "wakingup") return;
- if (rockycurrentstate === "fallingasleep") return;
-
+  if (rockycurrentstate === "fallingasleep") return;
+  if (rockycurrentstate === "fidgeting"){
+    changerockystate("sitidle")
+  }
 
     if (rockycurrentstate === "sleeping"){
     triggerRockywakeup();
