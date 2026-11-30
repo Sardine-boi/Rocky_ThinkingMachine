@@ -2,7 +2,7 @@
 //  list of fun facts to say
 
 
-Funfact = [
+ const Funfact = [
     "Project Hail Mary is popularised from the 2026 movie -- but it was originally a novel written in 2021 by Andy Weir, who also has written another aclaimed novel, The Martian.",
     "Rocky from the book was originally described much different than his representation in the movie: in the book, Rocky wears a green sweater, which is homaged in the movie from his green spots on Rocky's carapace. Not to mention he looks much more alien-like than in the movie!",
     "According to Andy Weir, Rocky sounds evocative to woodwind instruments.",
@@ -13,21 +13,33 @@ Funfact = [
     'the puppeteers and crew memebers working on Rocky were dubbed "Rocketeers"',
     
 ]
-
+let funfacttobedisplayed = "";
+let box ="";
 
 function choseFunfact(){
 
      if (Funfact.length == 0 ) return;
     const index = Math.floor(Math.random()* Funfact.length);
-    const chosenfunfact = Rockyfoley[index]
-    const sound = new Audio(chosen)
+    const chosenfunfact = Funfact[index]
+    funfacttobedisplayed = chosenfunfact
 
-    sound.volume = vol;
-    sound.play();
 }
 
-function showFunfact(chosenfunfact){
+function showFunfact(){
 
+box = document.getElementById("funfactbox");
+    const textspot = document.getElementById("funfactboxinsidetext")
+    textspot.innerText = funfacttobedisplayed;
+
+
+}
+
+function resetfunfact(){
+    box.classList.remove("hidden");
+    setTimeout(function(){
+        choseFunfact();
+        showFunfact();
+    },5000)
 }
 
 

@@ -45,6 +45,44 @@
        border-radius:8px;
         display:flex;
 }
+.window.serious-dark {
+    background-color:#000;
+    color: #ffffff;
+    width: 380px;
+    height: 198px;
+    font-family: Arial, sans-serif;
+    padding: 20px
+    
+}
+
+.header.serious-dark{
+    background: linear-gradient(90deg, #003380, #4a7ec2);
+    color: #ffffff;
+    border-radius: 0;
+}
+
+#funfactbox{
+   background-color: #1f1f1f ;
+   border: 1px solid #666666 ;
+   padding: 22px 18px ;
+   margin: 18px 0px;
+   font-weight: bold;
+   font-size:16px;
+}
+
+#funfactboxinsidetext{
+color: white;
+font-size: 16px
+
+}
+
+#nectfactbutton {
+    background: #1a1a1a; 
+    color: white;
+    border: 1px solid #888888; 
+    padding: 4px 12px;
+    cursor: pointer;
+}
 
 .appIconimage {
     width:64px;
