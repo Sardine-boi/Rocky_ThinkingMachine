@@ -92,7 +92,7 @@ const Rockyfoley = [
 ]
 
 const Rockyfidgets = [
-    { name:"streching", gif:"", duration:2500},
+    { name:"streching", gif:"Rockyimages/rockystrechfidget.apng", duration:2500},
     { name:"foot-tap", gif:"", duration:2500},
     { name:"claw-tap", gif:"", duration:2500},
     { name:"claw-tap2", gif:"", duration:2500},
