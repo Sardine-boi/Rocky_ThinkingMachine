@@ -128,7 +128,7 @@ function PlayRockyfoley(vol = 0.45){
 
     let roll = Math.floor(Math.random() *100)
 
-    if(roll < 25){
+    if(roll < 50){
         const index = Rockyfidgets.floor(Math.random()* Rockyfidgets.length);
     const chosen = Rockyfidgets[index]
     rockycurrentstate = "fidgeting";

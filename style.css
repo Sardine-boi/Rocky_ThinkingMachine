@@ -46,7 +46,12 @@
         display:flex;
 }
 
-.
+.appIconimage {
+    width:64px;
+    height:64px;
+    border-radius:16px;
+    position:block
+}
 
 .bg_layer {
     position: fixed;
