@@ -144,16 +144,37 @@ var SelectedIcon = undefined
      stopSelectingIcon(SelectedIcon)
    }
 
+   function handleIconTap(element){
+
+    if (element.classList.contains("selected")) {
+        stopSelectingIcon(element)
+        openWindow(window)
+
+   }
+   else{
+   selectIcon(element)
+   }
+  }
+
+
+  function initialiseIcon(name){
+  var icon = document.querySelector("#" + name + "Icon")
+  var window = document.querySelector("#"+ name +"Window")
+  icon.addEventListener("click",() => handleIconTap(icon, window));
+}
+
 
   //   Giving all the windows, dragging, stacking and closing capabilities?
    function initializeWindow(elementName) {
   var screen = document.querySelector("#" + elementName)
   AddWindowTapHandling(screen)
- // makeClosable(elementName)
   dragElement(screen)
-
+    if (elementName !== "welcome") {
+      initialiseIcon(elementName)
+    }
 }
 
 initializeWindow("welcome")
 initializeWindow("NotesWindow")
-
+initializeWindow("FunfactWindow")
+   
