@@ -52,9 +52,9 @@
     <div  class="window" id="welcomeWindow" >
       <div class="windowheader" id="welcomeWindowheader" >
         
-          <span >
+          <p>
           Welcome
-          </span>
+          </p>
 
           <div class="closebutton" id="welcomeClose"></div>
           
@@ -104,10 +104,7 @@
 
    <div style="font-family:monospace;position:absolute;bottom:5px;width:100%;height:55px;backdrop-filter:transparency(10px);display:flex;justify-content:space-between;font-size:10px;font-weight: 700; background-color: rgba(256, 256, 256, 0.125); padding: 4px 12px; border-radius: 0px;">
       
-    <!--  Displaying Time here -->
-    <p id="timeElement"style="display:flex;font-family: monospace;color:#90b9fc; padding:5px; margin-right:65px">
-      Time
-    </p>
+   
 
 
     <!-- Making the apps for this thing (i know this will be hard) -->
@@ -139,7 +136,10 @@
           <p style="margin:0px;color:#232253">Notes</p>
         </div>
 
-
+         <!--  Displaying Time here -->
+        <p id="timeElement"style="display:flex;font-family: monospace;color:#90b9fc; padding:5px; margin-right:65px">
+          Time
+        </p>
         
       </div>
 
@@ -151,9 +151,7 @@
         <p >
           Notes
           </p>
-        <div class="closebutton" id="NotesClose" onclick=";closeWindow('NotesWindow')">
-
-        </div>
+        <div class="closebutton" id="NotesClose"></div>
 
           
           
@@ -171,25 +169,30 @@
     <!-- Funfact window -->
 
     <div class="window serious-dark" id="FunfactWindow" style="display: none;">
-      <div  class="windowheader serious-dark" id="FunfactWindowheader" ></div>
+      <div  class="windowheader serious-dark" id="FunfactWindowheader" > 
 
-      <span> Fun Fact</span>
-        <p> Feeling bored?  well, theres not much to do in this window..<br>
-           but these facts might make you chortle, or at least wow you away</p>
+        <p>Fun-fact corner </p>
+        <div class="closebutton" id="FunfactClose"></div>
 
-      <div id="funfactbox">
-        <div id="funfactboxinsidetext">
 
-        </div>
       </div>
 
+      <div class="windowinside" id="FunfactWindowinside" style="overflow-y :scroll;">
+         <p> Feeling bored?  well, theres not much to do in this window..<br>
+           but these facts might make you chortle, or at least wow you away</p>
 
-      <div id="nextfactbutton" style="text-align: right;">Next fact</div>
+          <div id="funfactbox">
+            <div id="funfactboxinsidetext" >
+            </div>
+          </div>
+
+
+        <div id="nextfactbutton" onclick="resetFunfact()">Next fact</div>
 
         <p> Did you like em? Hope you did. If they aint your thing, explore something else here</p>
 
-
-
+      </div>
+        
     </div>
 
         

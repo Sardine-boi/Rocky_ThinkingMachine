@@ -74,8 +74,6 @@ const Rockyimages = [
 ]
 
 const Rockyfoley = [
-    "OS_sounds/Rockyfoley/092-gastly.mp3",
-    "OS_sounds/Rockyfoley/angryWarble1.mp3",
     "OS_sounds/Rockyfoley/cutechirp.mp3",
     "OS_sounds/Rockyfoley/deepchirp.mp3",
     "OS_sounds/Rockyfoley/gaspchirp.mp3",

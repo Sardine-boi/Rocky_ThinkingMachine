@@ -1,4 +1,4 @@
-
+* { box-sizing: border-box; }
 @font-face{
     font-family:'HailMarySans';
     src: url('Hail_Mary_Sans_v2.otf') format('opentype')
@@ -12,20 +12,23 @@
 
 .closebutton {
 
-     cursor: pointer;
-     background-color:#7e2929;
-      width:16px;
-      height:16px;
-      border-radius:16px;
-       padding:5px;
-        margin-right: -200px;
+    cursor: pointer;
+    flex-shrink: 0;
+    background-color:#7e2929;
+    width:12px;
+    height:12px;
+    border-radius:4px;
+    padding:5px;
+    
 
 }
 
+
 .window {
-    background-color:aliceblue;
+    background-color:rgb(225, 238, 242);
+    background-clip:padding-box;
     flex-direction: column;
-    border:outset 2px #061341;
+    border:outset 3px #061341;
     width: 300px;
     height:228px;
     border-radius:6px;
@@ -37,43 +40,49 @@
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.65);
     transform: translate(-50%, -50%);
     font-family:monospace;
-    z-index: 20,
+    z-index: 20;
 
 }
+
 
 .windowinside{
     padding:10px;
 }
 
 .windowheader {
-    background-color:#90b9fc;
-    color:#143774;width:100%;
+    background-color:#4371a5;
+    color:#09325c;width:100%;
      height: 30px;position:relative;
+     margin: -1;
       align-items: center;
       cursor: move;
        justify-content: space-between;
        display: flex;
        padding: 4px 8px;
-       border:  2px #061341;
-       border-radius: 2px;
+       border-bottom: outset 3px #061341;
         display:flex;
-        font-size:medium;
+        font-size:14px;
     font-family: 'Cindie Mono', monospace;
 }
 .window.serious-dark {
     background-color:#000;
     color: #ffffff;
     width: 380px;
-    height: 198px;
+    height: 219px;
     font-family: Arial, sans-serif;
-    padding: 20px
     
 }
 
 .header.serious-dark{
-    background: linear-gradient(90deg, #003380, #4a7ec2);
+    background-color: linear-gradient(90deg, #003380, #4a7ec2);
     color: #ffffff;
     border-radius: 0;
+    position:relative;
+}
+
+#funfactboxinsidetext{
+    color:#888888;
+    font-size: 10px;
 }
 
 #funfactbox{
@@ -87,16 +96,19 @@
 
 #funfactboxinsidetext{
 color: white;
-font-size: 16px
+font-size: 10px;
 
 }
 
-#nectfactbutton {
+#nextfactbutton {
     background: #1a1a1a; 
     color: white;
     border: 1px solid #888888; 
     padding: 4px 12px;
     cursor: pointer;
+    width: fit-content;
+    margin-left:auto;
+    flex-shrink: 0;
 }
 
 .appIconimage {

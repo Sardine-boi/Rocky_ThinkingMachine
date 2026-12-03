@@ -161,9 +161,10 @@ var SelectedIcon = undefined
    function initializeWindow(elementName) {
   
      var screen = document.querySelector("#" + elementName+"Window")
-
-  AddWindowTapHandling(screen)
-  dragElement(screen)
+    var closeBtn = document.querySelector("#"+elementName+"Close")
+   AddWindowTapHandling(screen)
+   dragElement(screen)
+   closeBtn.addEventListener("click",() => closeWindow(screen))
 
     if (elementName !== "welcome") {
       initialiseIcon(elementName)
