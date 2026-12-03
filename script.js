@@ -68,11 +68,11 @@
   //  So here im trying to get the welcome window to close at a lil button (or just general closing/opening business, that i could use for apps)
   
 // CLOSING WELCOME SCREEN
-  var welcomeScreen = document.querySelector("#welcome")
-  var welcomeScreenClose = document.querySelector("#welcomeClose")
+/* var welcomeScreen = document.querySelector("#welcomeWindow")
+  varelcomeScreenClose = document.querySelector("#welcomeClose")
   var welcomeScreenOpen = document.querySelector("#welcomeOpen")
 
-
+ w
   welcomeScreenClose.addEventListener("click", function() {
   closeWindow(welcomeScreen);
 });
@@ -80,6 +80,7 @@
 welcomeScreenOpen.addEventListener("click", function() {
   openWindow(welcomeScreen);
 });
+*/
 
   
   function closeWindow(element) {
@@ -92,14 +93,6 @@ welcomeScreenOpen.addEventListener("click", function() {
     element.style.zIndex = BiggestIndex;
     topBar.style.zIndex = BiggestIndex + 1;
 }
-
-//  MAKING THE WELCOME SCREEN CLOSE WHEN THE NOTES SCREEN COMES UP
-var notesWindow = document.querySelector("#NotesWindow");
-var notesWindowOpen = document.querySelector("#NotesOpen");
-var noteswindowClose = document.querySelector("#NotesClose");
-
-notesWindowOpen.addEventListener("click", () => openWindow(notesWindow));
-noteswindowClose.addEventListener("click", () => closeWindow(notesWindow));
 
 
 
@@ -144,15 +137,15 @@ var SelectedIcon = undefined
      stopSelectingIcon(SelectedIcon)
    }
 
-   function handleIconTap(element){
+   function handleIconTap(icon, window){
 
-    if (element.classList.contains("selected")) {
-        stopSelectingIcon(element)
+    if (icon.classList.contains("selected")) {
+        stopSelectingIcon(icon)
         openWindow(window)
 
    }
    else{
-   selectIcon(element)
+   selectIcon(icon)
    }
   }
 
@@ -166,15 +159,18 @@ var SelectedIcon = undefined
 
   //   Giving all the windows, dragging, stacking and closing capabilities?
    function initializeWindow(elementName) {
-  var screen = document.querySelector("#" + elementName)
+  
+     var screen = document.querySelector("#" + elementName+"Window")
+
   AddWindowTapHandling(screen)
   dragElement(screen)
+
     if (elementName !== "welcome") {
       initialiseIcon(elementName)
     }
 }
 
 initializeWindow("welcome")
-initializeWindow("NotesWindow")
-initializeWindow("FunfactWindow")
+initializeWindow("Notes")
+initializeWindow("Funfact")
    

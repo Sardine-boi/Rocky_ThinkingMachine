@@ -5,6 +5,7 @@
 <head>
   <script src="./script.js"defer></script>
   <script src="./Rocky0clickerPet.js"defer></script>
+  <script src="funfactcorner.js"defer></script>
   <link rel="stylesheet" type="text/css" href="style.css" />
   <link href="https://googleapis.com" rel="stylesheet">
 </head>
@@ -45,20 +46,22 @@
     
 
     </div>
+    
       
     <!-- Welcome window -->
-    <div  class="window" id="welcome" >
-      <div class="windowheader" id="welcomeheader" >
+    <div  class="window" id="welcomeWindow" >
+      <div class="windowheader" id="welcomeWindowheader" >
         
-        <div class="closebutton" id="welcomeClose"></div>
-          <p >
+          <span >
           Welcome
-          </p>
+          </span>
+
+          <div class="closebutton" id="welcomeClose"></div>
           
 
       </div>
 
-        <div>
+        <div class="windowinside" id="welcomeWindowinside">
           <h1> Yo guys :3</h1>
           <p> So like.. RTM at the begining didnt really function<br>
           Now we have a new re-attempt of it.<br>
@@ -72,7 +75,7 @@
     
       <!-- Funfact corner icon -->
 
-        <div  id="FunfactcornerIcon" class="selected" style="text-align: center; padding:16px;width:fit-content;">
+        <div  id="FunfactIcon" class="selected" style="text-align: center; padding:16px;width:fit-content;">
           <img src="beating-his-meat.jpg" class="appIconimage">
           <p style="margin:0px;color:#232253">Fun facts!</p>
         </div>
@@ -144,7 +147,7 @@
 
       <div  class="window" id="NotesWindow" style="display: none;">
        
-      <div  class="windowheader" id="Notesheader" >
+      <div  class="windowheader" id="NotesWindowheader" >
         <p >
           Notes
           </p>
@@ -170,12 +173,14 @@
     <div class="window serious-dark" id="FunfactWindow" style="display: none;">
       <div  class="windowheader serious-dark" id="FunfactWindowheader" ></div>
 
-      <div id="funfactbox">
-        <span> Fun Fact</span>
+      <span> Fun Fact</span>
         <p> Feeling bored?  well, theres not much to do in this window..<br>
            but these facts might make you chortle, or at least wow you away</p>
 
-        <div id="funfactboxinsidetext"></div>
+      <div id="funfactbox">
+        <div id="funfactboxinsidetext">
+
+        </div>
       </div>
 
 
