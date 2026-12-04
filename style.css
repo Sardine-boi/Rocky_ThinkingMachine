@@ -4,8 +4,8 @@
     src: url('Hail_Mary_Sans_v2.otf') format('opentype')
 }
 @font-face{
-    font-family:'Cindie Mono';
-    src: url('CindieMono-D.otf') format('opentype')
+    font-family:'Hailmarytitle';
+    src: url('HailMary_AthemWulf.ttf') format('opentype')
 }
 
 
@@ -61,8 +61,8 @@
        padding: 4px 8px;
        border-bottom: outset 3px #061341;
         display:flex;
-        font-size:14px;
-    font-family: 'Cindie Mono', monospace;
+        font-size:18px;
+    font-family: 'Hailmarytitle', monospace;
 }
 .window.serious-dark {
     background-color:#000;
@@ -112,8 +112,8 @@ font-size: 10px;
 }
 
 .appIconimage {
-    width:32px;
-    height:32px;
+    width:59px;
+    height:59px;
     border-radius:16px;
     position:block
 }
