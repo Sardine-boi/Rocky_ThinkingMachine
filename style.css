@@ -15,8 +15,11 @@
     cursor: pointer;
     flex-shrink: 0;
     background-color:#7e2929;
-    width:12px;
-    height:12px;
+    width:59px;
+    height:59px;
+    content: "X";
+    font-size: 20px;
+    color:#2b5876;
     border-radius:4px;
     padding:5px;
     
