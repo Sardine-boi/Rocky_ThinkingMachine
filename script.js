@@ -174,4 +174,5 @@ var SelectedIcon = undefined
 initializeWindow("welcome")
 initializeWindow("Notes")
 initializeWindow("Funfact")
+initializeWindow("Me")
    
