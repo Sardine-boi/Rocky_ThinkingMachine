@@ -1,4 +1,7 @@
 * { box-sizing: border-box; }
+
+/*  custom fonts cause VS code is boring boring */
+
 @font-face{
     font-family:'HailMarySans';
     src: url('Hail_Mary_Sans_v2.otf') format('opentype')
@@ -6,6 +9,11 @@
 @font-face{
     font-family:'Hailmarytitle';
     src: url('HailMary_AthemWulf.ttf') format('opentype')
+}
+
+@font-face{
+    font-family:"pixelsans";
+    src: url('PixelifySans[wght] (1).ttf') format('opentype');
 }
 
 
