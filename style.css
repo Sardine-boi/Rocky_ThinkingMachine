@@ -284,6 +284,11 @@ font-size: 10px;
     margin: 0 auto 12px auto;
     
     
-}    
+}   
+
+#FunfactIcon img {
+  width: 115px;
+  height: auto;
+}
 
     
