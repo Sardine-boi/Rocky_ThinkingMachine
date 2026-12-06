@@ -175,4 +175,6 @@ initializeWindow("welcome")
 initializeWindow("Notes")
 initializeWindow("Funfact")
 initializeWindow("Me")
+initializeWindow("Snake")
+   
    
