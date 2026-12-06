@@ -71,6 +71,7 @@ const Rockyimages = [
     'Rockyimages/rockystrechanimation.apng',
     'Rockyimages/rockystrechfidget.apng',
     'Rockyimages/rockythumbsupanimation.apng',
+    "Rockyimages/rockyfoottapanimation.apng",
 ]
 
 const Rockyfoley = [
@@ -88,11 +89,12 @@ const Rockyfoley = [
     "OS_sounds/Rockyfoley/warble.mp3",
     "OS_sounds/Rockyfoley/warble4.mp3",
     "OS_sounds/Rockyfoley/warble5.mp3",
+
 ]
 
 const Rockyfidgets = [
     { name:"streching", gif:"Rockyimages/rockystrechfidget.apng", duration:2500},
-    { name:"foot-tap", gif:"", duration:2500},
+    { name:"foot-tap", gif:"Rockyimages/rockyfoottapanimation.apng", duration:2500},
     { name:"claw-tap", gif:"", duration:2500},
     { name:"claw-tap2", gif:"", duration:2500},
     { name:"stand-up-breifly", gif:"", duration:2500},
