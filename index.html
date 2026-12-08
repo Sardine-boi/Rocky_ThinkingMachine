@@ -108,7 +108,7 @@
 
         <!-- assess_ship icon -->
 
-        <div  id="asses_shipIcon" class="selected" style="text-align: center; padding:16px;width:fit-content;">
+        <div  id="Assess_ShipIcon" class="selected" style="text-align: center; padding:16px;width:fit-content;">
           <img src="" class="appIconimage">
           <p style="margin:0px;color:#232253">asses_ship</p>
         </div>
@@ -263,6 +263,31 @@
 
     </div>
   
+    <!-- Asses_Ship Window(s) -->
+
+    <!-- Authorisationwindow STAGE:1 -->
+    <div class="window" id="Assess_ShipWindow" style="display:none;">
+      <div class="windowheader" id="Assess_ShipWindowheader">
+        <div class="closebutton" id="Assess_ShipClose">x</div>
+      </div>
+
+
+      <div class="windowinside">
+        
+        <span id="AuthorisationMessage"> AUTHORISATION REQUIRED </span>
+
+        <label for="Name_answer"> NAME:</label>
+        <input type="text"id="Name_answer" placeholder="Enter name..."></input>
+         <label for="Code_answer"> Auth. Code:</label>
+        <input type="text"id="Code_answer" placeholder="Enter serial..."></input>
+        
+
+        <div id="confirmButton"> confirm?</div>
+
+      </div>
+
+    </div>   
+
 
 
 

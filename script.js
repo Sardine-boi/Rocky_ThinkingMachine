@@ -92,6 +92,9 @@ welcomeScreenOpen.addEventListener("click", function() {
     BiggestIndex++;
     element.style.zIndex = BiggestIndex;
     topBar.style.zIndex = BiggestIndex + 1;
+    if (element.id === "SnakeWindow") {
+    resetGame();
+}
 }
 
 
@@ -171,10 +174,12 @@ var SelectedIcon = undefined
     }
 }
 
-initializeWindow("welcome")
-initializeWindow("Notes")
-initializeWindow("Funfact")
-initializeWindow("Me")
-initializeWindow("Snake")
+initializeWindow("welcome");
+initializeWindow("Notes");
+initializeWindow("Funfact");
+initializeWindow("Me");
+initializeWindow("Snake");
+initializeWindow("Assess_Ship");
+
    
    

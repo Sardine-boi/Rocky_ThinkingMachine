@@ -1,19 +1,22 @@
+const Astrophageimg = new Image();
+Astrophageimg.src = "astrophage img proper.png ";
+
 const gameboard = document.querySelector("#gameboard")
 const ctx= gameboard.getContext("2d")
 const scoreText = document.querySelector("#scoreText")
 const resetbutton = document.querySelector("#resetbutton")
 const gamewidth = gameboard.width;
 const gameheight = gameboard.height;
-const boardBackground= "lightgreen";
-const snakecolor = "red";
-const Astrophagecolor = "black"
+const boardBackground= "#0a0e1a";
+const snakecolor = "#ff2a55";
+const Astrophagecolor = "#ffb703"
 const unitsize = 20;
 let running = false;
 let xVelocity = unitsize;
 let yVelocity = 0;
 let AstroX;
 let AstroY;
-let score=0;
+let score= 0;
 
 let snake = [
     {x: unitsize * 4, y:0},
@@ -26,7 +29,6 @@ let snake = [
 window.addEventListener("keydown", changeDirection);
 resetbutton.addEventListener("click", resetGame);
 
-gameStart();
 
 
 function gameStart(){
@@ -48,7 +50,7 @@ function nextTick(){
         checkgameover();
         nextTick();
         
-    }, 75)
+    }, 150)
 }
 else{
     displayGameover();
@@ -56,8 +58,7 @@ else{
 };
 
 function clearBoard(){
-     ctx.fillStyle= boardBackground;
-    ctx.fillRect(0, 0, gamewidth, gameheight);
+     ctx.clearRect(0, 0, gamewidth, gameheight);
 };
 
 function createAstro(){
@@ -71,8 +72,17 @@ function createAstro(){
 };
 
 function drawAstro(){
-    ctx.fillStyle= Astrophagecolor;
-    ctx.fillRect(AstroX,AstroY, unitsize, unitsize);
+     const radius = unitsize / 2; // Slightly smaller than a grid square so it looks like an orb!
+    const centerX = AstroX + unitsize / 2;
+    const centerY = AstroY + unitsize / 2;
+
+    ctx.beginPath();
+    ctx.arc(centerX, centerY, radius, 0, Math.PI * 2);
+    ctx.shadowBlur = 16;
+    ctx.shadowColor = "#1d3681";
+    ctx.fillStyle = "#1c1c60";
+    ctx.fill();
+    ctx.shadowBlur = 0;
 };
 function movesnake(){
     const head = {x: snake[0].x + xVelocity,
@@ -91,13 +101,20 @@ function movesnake(){
 
 function drawsnake(){
     ctx.fillStyle = snakecolor;
+    ctx.shadowBlur = 14;  
+    ctx.shadowColor = "#ff2a55"
+
     snake.forEach(snakePart =>{
         ctx.fillRect(snakePart.x, snakePart.y, unitsize, unitsize)
-    })
+    });
+
+    ctx.shadowBlur = 0;
+
 
 };
 
 function changeDirection(event){
+  
   const keyPressed =  event.keyCode;
   const LEFT = 37;
   const RIGHT = 39;
@@ -111,19 +128,23 @@ function changeDirection(event){
 
   switch(true){
       case(keyPressed == LEFT && !goingRight):
+            event.preventDefault();
             xVelocity = -unitsize;
             yVelocity= 0;
             break;
       case(keyPressed == UP && !goingDown):
+            event.preventDefault();
             xVelocity = 0;
             yVelocity= -unitsize;
             break; 
       case(keyPressed == RIGHT && !goingLeft):
+            event.preventDefault();
             xVelocity = unitsize;
             yVelocity= 0;
             break; 
         
       case(keyPressed == DOWN && !goingUp):
+            event.preventDefault();
             xVelocity = 0;
             yVelocity= unitsize;
             break; 
@@ -159,7 +180,7 @@ function checkgameover(){
 };
 
 function displayGameover(){
-    ctx.font = "50px Hailmarytitle";
+    ctx.font = "20px Hailmarytitle";
     ctx.fillstyle = "blue";
     ctx.textAlign = "center";
     ctx.fillText("Eradicated", gamewidth / 2, gameheight / 2);

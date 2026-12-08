@@ -297,12 +297,18 @@ font-size: 10px;
 }
 
 #gameboard{
-    border: 3px solid #003380;
+    border: 3px solid #04409a;
+    background-color: #080d1a;
+    display: block;
+    margin: 0 auto;
+    
 
 }
 
+
 #resetbutton{
-    
+
+   
 
 }
 
