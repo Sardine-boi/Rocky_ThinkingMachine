@@ -2,189 +2,203 @@
 <!-- Brand new attempt people. LETS GO! -->
 
 <html>
+
 <head>
-  <script src="./script.js"defer></script>
-  <script src="./Rocky0clickerPet.js"defer></script>
-  <script src="funfactcorner.js"defer></script>
+  <script src="./script.js" defer></script>
+  <script src="./Rocky0clickerPet.js" defer></script>
+  <script src="funfactcorner.js" defer></script>
   <script src="snake.js" defer></script>
+  <script src="Assess_Windows (Everything) .js" defer> </script>
   <link rel="stylesheet" type="text/css" href="style.css" />
   <link href="https://googleapis.com" rel="stylesheet">
 </head>
-  <body style="background-image:url('RTM background.png');background-size: 100% 100%;height:100vh; background-repeat: no-repeat; margin: 0; overflow:hidden;">
 
-    <img src="starlights for RTM.png" id="starlights" class="bg_layer" alt=""/>
-    <img src="computer.png" id="computer" class="bg_layer" alt="" />
+<body
+  style="background-image:url('RTM background.png');background-size: 100% 100%;height:100vh; background-repeat: no-repeat; margin: 0; overflow:hidden;">
 
-    <!-- Title of RTM + Time -->
-    <div id="top" style="font-family:monospace; font-size: 13.2px;position:absolute;width:100%;backdrop-filter:blur(12.35px);display:flex;justify-content:space-between;font-weight: 700; background-color: rgba(256, 256, 256, 0.125); padding: 4px 12px; border-radius: 16px;">
-      <p  style="color:#90b9fc; margin-left: 30px; cursor: pointer" id="welcomeOpen">
-        Rocky's Thinking Machine 
+  <img src="starlights for RTM.png" id="starlights" class="bg_layer" alt="" />
+  <img src="computer.png" id="computer" class="bg_layer" alt="" />
+
+  <!-- Title of RTM + Time -->
+  <div id="top"
+    style="font-family:monospace; font-size: 13.2px;position:absolute;width:100%;backdrop-filter:blur(12.35px);display:flex;justify-content:space-between;font-weight: 700; background-color: rgba(256, 256, 256, 0.125); padding: 4px 12px; border-radius: 16px;">
+    <p style="color:#90b9fc; margin-left: 30px; cursor: pointer" id="welcomeOpen">
+      Rocky's Thinking Machine
+    </p>
+
+
+
+
+  </div>
+
+  <!-- Making Rocky clicker pet over here :3 -->
+
+  <div id="rocky-pet">
+
+  </div>
+
+  <div id="rocky-pet-hitbox" onclick=" clickRocky()"></div>
+
+
+
+
+  <!-- texxtbox for rocky -->
+
+  <div id="rocky-textbox" class="hidden">
+
+    <div id="rocky-textboxtag"> ROCKY </div>
+
+    <div id="rocky-text"></div>
+
+
+  </div>
+
+
+  <!-- Welcome window -->
+  <div class="window welcome" id="welcomeWindow">
+    <div class="windowheader" id="welcomeWindowheader">
+
+      <p>
+        Welcome
       </p>
 
-     
+      <div class="closebutton" id="welcomeClose">x</div>
 
 
-   </div>
+    </div>
 
-    <!-- Making Rocky clicker pet over here :3 -->
+    <div class="windowinside" id="welcomeWindowinside">
 
-      <div id="rocky-pet">
-       
+      <div class="imageinsidewindow" id="Hailmaryemblem"> </div>
+
+      <div>
+        <span
+          style=" color:rgb(26, 23, 43);display:block; font-family:HailMarySans;text-align:center; justify-content:center;">
+          Welcome to RTM</span>
+        <p style="font-family:pixelsans"> Behold, Rocky's thinking machine in full swing! <br style="padding:2px;">
+          This OS is made in homage to arguable one of the most PEAKEST sci-fi movies to come out this year,<br>
+          drum roll please.....<br>
+          Project Hail Mary!
+        </p>
+
+        <p style="font-family:pixelsans;color:rgb(26, 23, 43)">
+          I started this project for stardance, (regrettably star dance ended whilst this was ongoing, i joined pretty
+          late in the game)
+          <br> and a good friend of mine suggested Embassy, so it was the logical next move.
+        </p>
+
+        <p style="font-family:pixelsans;color:rgb(26, 23, 43)">
+          I was in a bit of a hyperfixation after watching th movie, and in a fit of unexpected zeal, the thought for
+          this OS sprung into mind.<br> So here it is!
+          Rocky's portable earth thinking machine for your amusement!
+        </p>
       </div>
 
-      <div id="rocky-pet-hitbox"  onclick=" clickRocky()"></div>
-
-      
-
-
-      <!-- texxtbox for rocky -->
-
-    <div id="rocky-textbox"  class="hidden">
-
-      <div id="rocky-textboxtag"> ROCKY </div>
-
-      <div id="rocky-text"></div>
-    
-
-    </div>
-    
-      
-    <!-- Welcome window -->
-    <div  class="window welcome" id="welcomeWindow" >
-      <div class="windowheader" id="welcomeWindowheader" >
-        
-          <p>
-          Welcome
-          </p>
-
-          <div class="closebutton" id="welcomeClose">x</div>
-          
-
-      </div>
-
-        <div class="windowinside" id="welcomeWindowinside" >
-
-          <div class="imageinsidewindow" id="Hailmaryemblem"> </div>
-
-          <div> 
-            <span style=" color:rgb(26, 23, 43);display:block; font-family:HailMarySans;text-align:center; justify-content:center;"> Welcome  to   RTM</span>
-          <p style="font-family:pixelsans"> Behold, Rocky's thinking machine in full swing! <br style="padding:2px;">
-           This OS is made in homage to arguable one of the most PEAKEST sci-fi movies to come out this year,<br>
-           drum roll please.....<br>
-           Project Hail Mary!
-          </p>
-
-          <p style="font-family:pixelsans;color:rgb(26, 23, 43)">
-            I started this project for stardance, (regrettably star dance ended whilst this was ongoing, i joined pretty late in the game)
-             <br> and a good friend of mine suggested Embassy, so it was the logical next move.
-          </p>
-
-          <p style="font-family:pixelsans;color:rgb(26, 23, 43)">
-            I was in a bit of a hyperfixation after watching th movie, and in a fit of unexpected zeal, the thought for this OS sprung into mind.<br> So here it is! 
-            Rocky's portable earth thinking machine for your amusement!
-          </p>
-          </div>
-          
-        </div>
-      
     </div>
 
-    <div id="desktop shortcuts" style="position: absolute; top: 55px; left: 25px; display: flex; flex-direction: column; gap: 18px; z-index: 5;">
-    
-      <!-- Funfact corner icon -->
+  </div>
 
-        <div  id="FunfactIcon" class="selected" style="text-align: center; height: 74; width:74; padding:0px; display:block; margin:0 auto;width:fit-content;position: relative; z-index: 10;transform: scale(1.25);">
-          <img src="applicationimages/Funfacticon.png" class="appIconimage">
-          </div>
+  <div id="desktop shortcuts"
+    style="position: absolute; top: 55px; left: 25px; display: flex; flex-direction: column; gap: 18px; z-index: 5;">
 
+    <!-- Funfact corner icon -->
 
-         <!--  gramaphone icon -->
-
-        <div  id="gramaphoneIcon" class="selected" style="text-align: center; padding:16px;width:fit-content;">
-          <img src="" class="appIconimage">
-          <p style="margin:0px;color:#232253">Gramamphone</p>
-        </div>
-
-
-        <!-- assess_ship icon -->
-
-        <div  id="Assess_ShipIcon" class="selected" style="text-align: center; padding:16px;width:fit-content;">
-          <img src="" class="appIconimage">
-          <p style="margin:0px;color:#232253">asses_ship</p>
-        </div>
-
-
-
-
+    <div id="FunfactIcon" class="selected"
+      style="text-align: center; height: 74; width:74; padding:0px; display:block; margin:0 auto;width:fit-content;position: relative; z-index: 10;transform: scale(1.25);">
+      <img src="applicationimages/Funfacticon.png" class="appIconimage">
     </div>
 
 
-   <div style="font-family:monospace;position:absolute;bottom:5px;width:100%;height:55px;backdrop-filter:transparency(10px);display:flex;justify-content:space-between;font-size:10px;font-weight: 700; background-color: rgba(256, 256, 256, 0.125); padding: 4px 12px; border-radius: 0px;">
-      
-   
+    <!--  gramaphone icon -->
+
+    <div id="gramaphoneIcon" class="selected" style="text-align: center; padding:16px;width:fit-content;">
+      <img src="" class="appIconimage">
+      <p style="margin:0px;color:#232253">Gramamphone</p>
+    </div>
+
+
+    <!-- assess_ship icon -->
+
+    <div id="Assess_ShipIcon" class="selected" style="text-align: center; padding:16px;width:fit-content;">
+      <img src="" class="appIconimage">
+      <p style="margin:0px;color:#232253">asses_ship</p>
+    </div>
+
+
+
+
+  </div>
+
+
+  <div style="font-family:monospace;position:absolute;bottom:5px;width:100%;height:55px;backdrop-filter:transparency(10px);display:flex;justify-content:space-between;font-size:10px;font-weight: 700; background-color: rgba(256, 256, 256, 0.125); padding: 4px 12px; border-radius: 0px;">
+
+
 
 
     <!-- Making the apps for this thing (i know this will be hard) -->
 
-      <div id="DesktopApps" style="border-radius:2px; display: flex; align-items: center; gap: 18px;">
-        
-        <!-- Notes App icon (P.S. If at somepoint acc opening code comes into place, remove the onclick in each button input) -->
-        <div  id="NotesIcon" class="selected" style="text-align: center; padding:16px;width:fit-content;">
-          <img src="applicationimages/download (32).jpg" class="appIconimage">
-        </div>
+    <div id="DesktopApps" style="border-radius:2px; display: flex; align-items: center; gap: 18px;">
 
-      
-        <!-- snake icon -->
-
-        <div  id="SnakeIcon" class="selected" style="text-align: center; padding:16px;width:fit-content;">
-          <img src="applicationimages/Snakeicon.png" class="appIconimage">
-        
-        </div>
-
-
-
-
-        <!--  Me_window icon! -->
-
-
-        <div  id="MeIcon" class="selected" style="text-align: center; padding:0px; display:block; margin:0 auto;width:fit-content;position: relative; z-index: 10;transform: scale(1.25);">
-          <img src="applicationimages/MeWindowIcon.png" class="appIconimage">
-        </div>
-
-         <!--  Displaying Time here -->
-        <p id="timeElement"style="display:flex;font-family: monospace;color:#90b9fc; padding:5px; margin-right:65px">
-          Time
-        </p>
-        
+       <!-- Notes App icon (P.S. If at somepoint acc opening code comes into place, remove the onclick in each button input) -->
+      <div id="NotesIcon" class="selected" style="text-align: center; padding:16px;width:fit-content;">
+        <img src="applicationimages/download (32).jpg" class="appIconimage">
       </div>
+
+
+      <!-- snake icon -->
+
+      <div id="SnakeIcon" class="selected" style="text-align: center; padding:16px;width:fit-content;">
+        <img src="applicationimages/Snakeicon.png" class="appIconimage">
+
+      </div>
+
+
+
+
+      <!--  Me_window icon! -->
+
+
+      <div id="MeIcon" class="selected"
+        style="text-align: center; padding:0px; display:block; margin:0 auto;width:fit-content;position: relative; z-index: 10;transform: scale(1.25);">
+        <img src="applicationimages/MeWindowIcon.png" class="appIconimage">
+      </div>
+
+      <!--  Displaying Time here -->
+      <p id="timeElement" style="display:flex;font-family: monospace;color:#90b9fc; padding:5px; margin-right:65px">
+        Time
+      </p>
+
+
+
+    </div>
 
     <!-- Notes acc app window -->
 
-      <div  class="window" id="NotesWindow" style="display: none;">
-       
-      <div  class="windowheader" id="NotesWindowheader" >
-        <p >
+    <div class="window" id="NotesWindow" style="display: none;">
+
+      <div class="windowheader" id="NotesWindowheader">
+        <p>
           Notes
-          </p>
+        </p>
         <div class="closebutton" id="NotesClose"></div>
 
-          
-          
+
+
 
       </div>
 
-        <div>
-          <!--  the insides of notes window -->
-        
-        </div>
-      
+      <div>
+        <!--  the insides of notes window -->
+
+      </div>
+
     </div>
 
 
     <!-- Funfact window -->
 
     <div class="window serious-dark" id="FunfactWindow" style="display: none;">
-      <div  class="windowheader serious-dark" id="FunfactWindowheader" > 
+      <div class="windowheader serious-dark" id="FunfactWindowheader">
 
         <p>Fun-fact corner </p>
         <div class="closebutton" id="FunfactClose">x</div>
@@ -193,21 +207,22 @@
       </div>
 
       <div class="windowinside" id="FunfactWindowinside" style="overflow-y :scroll;font-family:pixelsans">
-         <p> Feeling bored?  well, theres not much to do in this window..<br>
-           but these facts might make you chortle, or at least wow you away</p>
+        <p> Feeling bored? well, theres not much to do in this window..<br>
+          but these facts might make you chortle, or at least wow you away</p>
 
-          <div id="funfactbox">
-            <div id="funfactboxinsidetext" >
-            </div>
+        <div id="funfactbox">
+          <div id="funfactboxinsidetext">
           </div>
+        </div>
 
 
-        <div id="nextfactbutton" onclick="resetFunfact()"style="font-family:pixelsans">Next fact</div>
+        <div id="nextfactbutton" onclick="resetFunfact()" style="font-family:pixelsans">Next fact</div>
 
-        <p style="font-family:pixelsans"> Did you like em? Hope you did. If they aint your thing, explore something else here</p>
+        <p style="font-family:pixelsans"> Did you like em? Hope you did. If they aint your thing, explore something else
+          here</p>
 
       </div>
-        
+
     </div>
 
     <!--  Me window -->
@@ -222,11 +237,11 @@
 
         <p> Will add much more cinematic and sillier texts ans stuff but im HELLA tried rn for some reason<br>
           so yah,<br>
-           this is a work in progress.</p>
+          this is a work in progress.</p>
 
 
 
-          <!-- add more shyt here -->
+        <!-- add more shyt here -->
 
 
 
@@ -239,7 +254,7 @@
 
 
     </div>
-  
+
 
     <!-- snake window -->
 
@@ -250,19 +265,34 @@
       </div>
 
       <div class="windowinside">
-        
+
         <div id="scoreText">0</div>
         <div id="resetbutton"> reset</div>
 
         <canvas id="gameboard" width="260" height="260"></canvas>
-        
+
 
       </div>
 
 
 
     </div>
-  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     <!-- Asses_Ship Window(s) -->
 
     <!-- Authorisationwindow STAGE:1 -->
@@ -273,30 +303,176 @@
 
 
       <div class="windowinside">
-        
+
         <span id="AuthorisationMessage"> AUTHORISATION REQUIRED </span>
 
         <label for="Name_answer"> NAME:</label>
-        <input type="text"id="Name_answer" placeholder="Enter name..."></input>
-         <label for="Code_answer"> Auth. Code:</label>
-        <input type="text"id="Code_answer" placeholder="Enter serial..."></input>
-        
+        <input type="text" id="Name_answer" placeholder="Enter name..."></input>
+        <label for="Code_answer"> Auth. Code:</label>
+        <input type="text" id="Code_answer" placeholder="Enter serial..."></input>
 
-        <div id="confirmButton"> confirm?</div>
+
+        <div id="confirmButton" onclick="Authenticate_process"> confirm?</div>
 
       </div>
 
-    </div>   
+    </div>
+
+
+    <div class="window" id="BootupWindow" style="display:none;">
+      <div class="Bootupwindowheader" id="BootupWindowheader">
+        booting upwindow
+        <div class="closebutton" id="BootupWindowClose">x</div>
+      </div>
+
+
+      <div class="windowinside">
+
+
+      </div>
+
+
+
+    </div>
 
 
 
 
 
-    
-   
-     
-  </body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Memorial window -->
+
+
+    <div class="window" id="In_MemoryWindow" style="display:none">
+      <div class="windowheader" id="In_MemoryWindowheader">
+        <div class="closebutton" id="In_MemoryClose">x</div>
+      </div>
+
+
+      <div class="windowinside">
+
+      <!--  introductory text -->
+
+      <div id="introduction">
+
+        <span> "If it's any conformation, You'll be hailed as a HERO"</span>
+
+        <p> Space innovations have always been the heart for wonder and awe in the recent years,<br>
+          especially since the release of Project Hail Mary (well i certainly cant be the only one who thought this
+          after watching the movie)<br>
+          people have again started looked back at the brave souls who stepped up and endured for our space
+          knowledge.<br>
+          Grace was sent to space unwillignly, he was lied to, drugged, and forced upon Hail Mary.<br>
+          Though he accomplished feats for Earth, his journey to space was not up to him.<br>
+          Though Grace is (unfortunately) fictional, this story is not unique to fiction; it has happened to many poor
+          souls: those who died tragically, unwillingly, to make it where we are today <br>
+          May their sacrifice not be in vain, and their servitude and bravery will live on for years more. </p>
+
+        <span>Let us meet them and learn of them; more than just what they did</span>
+
+
+
+      </div>
+
+      <div id="LaikaPara">
+
+        <img src="Laika.png"></im>
+
+        <span> Laika</span>
+        <span> "Little Curly"</span>
+        <p> Laika is arguably, and deservingly, one of the most famous tradegies to occur in the Space Race and in all
+          of Space history.<br>
+          Born around 1954, and found in Mosscow 1956-57, Laika was recruited by scientists to play a vital role in the
+          Space Race, becoming the captain of Sputnik 2.<br>
+          She was amongst many stray dogs which were picked for the mission, experts beleiving at the time that the
+          dogs'need to survive the frigid russian winters made them naturally more ressilient and able to adapt to the
+          confienement of a spaceshuttle<br>
+          She endured ruthless training: experiencing severe confinement, sensory overstimulation, by being exposed to
+          destructive loud sounds,<br>
+          vibration chambers, extensive G-froce simulations amongst many other practices done on Laika and the other
+          dogs.<br>
+          More over, intrusive surgery were performed on all dogs; scientists surgically implanting medical devices
+          direcly in their chest, wirring cables underneath the skin to transmitters.<br>
+          Once, she was in orbit, Laika died in the cramped shuttle from panic and overheating 5-7 hours into the
+          mission. The Soviets concealed this from the public, creating faux "weekly" reports to convice the public she
+          lived happily for a week before being euthanised.<br>
+          This was far from the truth. Laika died terrified, her heartbeat and breathing logs showing triple heart rate
+          and quadrupled breathing spike.</p>
+
+        <p>
+          In a public statement Oleg Gazenko, a trainer of Laika and other space dogs, publicly stated remorse for
+          Laika's death, and expressed that they did not learn enough from the mission to ever justify Laika's cruel
+          death
+        </p>
+
+      </div>
+
+
+      <div id="FélicettePara">
+
+        <img src="Félicette.png">
+
+        <span>Félicette</span>
+
+
+
+
+
+      </div>
+
+
+
+
+
+    </div>
+
+  
+
+
+
+
+
+
+
+
+</body>
 
 
 </html>
-   

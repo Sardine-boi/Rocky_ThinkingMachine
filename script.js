@@ -169,7 +169,7 @@ var SelectedIcon = undefined
    dragElement(screen)
    closeBtn.addEventListener("click",() => closeWindow(screen))
 
-    if (elementName !== "welcome") {
+    if (document.querySelector("#"+ elementName +"Icon")) {
       initialiseIcon(elementName)
     }
 }
