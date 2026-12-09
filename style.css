@@ -296,6 +296,12 @@ font-size: 10px;
     width: 300px;
 }
 
+
+#In_MemoryWindow{
+    height: 460px;
+    width: 580px;
+}
+
 #gameboard{
     border: 3px solid #04409a;
     background-color: #080d1a;
@@ -305,6 +311,46 @@ font-size: 10px;
 
 }
 
+
+#Laika{
+     height:240px;
+    width: 280px;
+    background-image:url('images (40).jpg');
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position: center;
+    
+}
+
+#Felicette{
+
+     height:300px;
+    width: 250px;
+    background-image:url('download (37).jpg');
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position: center;
+    
+    
+
+}
+
+
+
+#memorialshowcase{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 18px auto
+
+}
+
+
+#side_doodle{
+    width: 50px;
+    height: auto;
+}
 
 #resetbutton{
 

@@ -179,7 +179,10 @@ initializeWindow("Notes");
 initializeWindow("Funfact");
 initializeWindow("Me");
 initializeWindow("Snake");
+initializeWindow("In_Memory");
 initializeWindow("Assess_Ship");
+initializeWindow("Bootup");
+
 
    
    
