@@ -17,6 +17,12 @@
 }
 
 
+@font-face{
+    font-family:"departureMono";
+    src: url('DepartureMono-Regular.otf') format('opentype');
+}
+
+
 
 .closebutton {
 
@@ -347,6 +353,19 @@ font-size: 10px;
     
     
 
+}
+
+
+#lil-groupphotothingy{
+
+    height:360px ;
+    width: 90%;
+    max-width: 520px ;
+     background-image:url('OS images/Groupphotothingy.png');
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position: center;
+    margin: 22px auto 12px auto ;
 }
 
 
