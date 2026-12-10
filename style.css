@@ -336,28 +336,49 @@ font-size: 10px;
 }
 
 
+#Apollo1{
+
+     height:300px;
+    width: 360px;
+    background-image:url('OS images/Apollo1-Crew_01.jpg');
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position: center;
+    
+    
+
+}
+
+
+
+
+
 
 #memorialshowcase{
     display: flex;
+    flex-direction: row;
     justify-content: center;
     align-items: center;
     gap: 20px;
-    margin: 18px auto
+    margin: 18px auto;
 
 }
 
 
 #side_doodle{
-    width: 50px;
+    flex-shrink:0;
+    width: 85px;
     height: auto;
 }
 
 #resetbutton{
-
+ border: solid #04409a;
    
 
 }
 
 #score{
+
+     border: solid #04409a;
     
 }
