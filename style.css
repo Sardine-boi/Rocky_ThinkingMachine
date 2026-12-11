@@ -401,6 +401,28 @@ font-size: 10px;
     height: auto;
 }
 
+#OutsideHullCAMWindow{
+    display:block;
+    height:680px ;
+    width:70px;
+   
+
+}
+#OutsideCam{
+
+     display: block;
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  margin: 0 auto;
+    
+}
+
+
+
+
+
+
 #resetbutton{
  border: solid #04409a;
    
