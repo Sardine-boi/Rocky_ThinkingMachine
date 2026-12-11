@@ -321,39 +321,31 @@
 
       <div class="windowinside">
 
-        <span id="AuthorisationMessage"> AUTHORISATION REQUIRED </span>
+        <span> Select room:</span>
 
-        <label for="Name_answer"> NAME:</label>
-        <input type="text" id="Name_answer" placeholder="Enter name..."></input>
-        <label for="Code_answer"> Auth. Code:</label>
-        <input type="text" id="Code_answer" placeholder="Enter serial..."></input>
-
-
-        <div id="confirmButton" onclick="Authenticate_process"> confirm?</div>
+        <button id="ExteriorHullbtn"> Exterior hull</button>
 
       </div>
 
     </div>
 
 
-    <div class="window" id="BootupWindow" style="display:none;">
-      <div class="Bootupwindowheader" id="BootupWindowheader">
-        booting upwindow
-        <div class="closebutton" id="BootupWindowClose">x</div>
+<div class="window" id="OutsideHullCAMWindow" style="display:none;">
+      <div class="windowheader" id="OutsideHullCAMWindowheader">
+        <div class="closebutton" id="OutsideHullCAMClose">x</div>
       </div>
 
 
       <div class="windowinside">
-
-        hi, here is the booting up window
-
+        <img src="OS images/Outside_CAMfinished.webp">
       </div>
-
-
 
     </div>
 
 
+   
+
+    
 
 
 
@@ -386,7 +378,9 @@
 
     <div class="window serious-dark" id="In_MemoryWindow" style="display:none">
       <div class="windowheader serious-dark" id="In_MemoryWindowheader">
-        <audio> </audio>
+        In Memory..
+        <audio id="LaikaAud" src="OS_sounds/Other music/Ellis Piper - Lullaby for Laika - Ellis Piper.mp3" loop>  </audio>
+        <button id="LaikaButn"> Lullaby for Laika</button>
         <div class="closebutton" id="In_MemoryClose">x</div>
 
       </div>
@@ -397,7 +391,7 @@
 
       
 
-        <div id="introduction" style="padding:10px; border-bottom:dashed#90b9fc;">
+        <div id="introduction" style="padding:10px;">
 
           <span style="font-size: 26px; font-family:Hailmarytitle; color:rgb(221, 197, 45);display:block;text-align:center; justify-content:center;margin: 22px ">
           If it's any consolation, you'll be hailed as a HERO</span>
@@ -416,23 +410,22 @@
           May their sacrifice not be in vain, and their servitude and bravery will live on for years more. </p>
 
           <span style=" font-size: 16px;display:block;text-align:center; justify-content:center;padding:10px;">Let us meet them and learn of them; more than just what they did</span>
-
-
-
-        </div>
-
-        <div id="LaikaPara" style="padding:10px; border-bottom:dashed#90b9fc;">
-
-          <div  id="memorialshowcase" id="Laikapiccyshowcase">
-            <img id="side_doodle" src="OS images/laikasidedoodlefinished.png" alt=""></img>
-            <div id="Laika"></div>
-            <img id="side_doodle" src="OS images/side doodle.png" alt=""></img>
-
          </div>
 
-         <span style="font-size: 18px; font-family:Hailmarytitle; color:rgb(221, 197, 45);display:block;text-align:center; justify-content:center;"> Laika</span>
-          <span style="display:block;text-align:center; justify-content:center;font-size: 16px"> "Little Curly"</span>
-          <p style="display:block; font-size:13px;padding:10px"> Laika is arguably, and deservingly, one of the most famous tradegies to occur in the Space Race and in all
+         <img id="paraDivider" src="OS images/dividers.png" alt="">
+
+          <div id="LaikaPara" style="padding:10px;">
+
+            <div  id="memorialshowcase" id="Laikapiccyshowcase">
+              <img id="side_doodle" src="OS images/laikasidedoodlefinished.png" alt=""></img>
+             <div id="Laika"></div>
+              <img id="side_doodle" src="OS images/side doodle.png" alt=""></img>
+
+          </div>
+
+          <span style="font-size: 18px; font-family:Hailmarytitle; color:rgb(221, 197, 45);display:block;text-align:center; justify-content:center;"> Laika</span>
+            <span style="display:block;text-align:center; justify-content:center;font-size: 16px"> "Little Curly"</span>
+            <p style="display:block; font-size:13px;padding:10px"> Laika is arguably, and deservingly, one of the most famous tradegies to occur in the Space Race and in all
           of Space history.
           Born around 1954, and found in Mosscow 1956-57, Laika was recruited by scientists to play a vital role in the
           Space Race, becoming the captain of Sputnik 2.
@@ -448,28 +441,31 @@
           This was far from the truth. Laika died terrified, her heartbeat and breathing logs showing triple heart rate
           and quadrupled breathing spike.</p>
 
-          <p>
+            <p>
           In a public statement Oleg Gazenko, a trainer of Laika and other space dogs, publicly stated remorse for
           Laika's death, and expressed that they did not learn enough from the mission to ever justify Laika's cruel
           death
-          </p>
-
-        </div>
-
-
-        <div id="FélicettePara" style="padding:10px;border-bottom:dashed#90b9fc;">
-
-          <div  id="memorialshowcase" id="Laikapiccyshowcase">
-            <img id="side_doodle" src="OS images/side doodle.png" alt=""></img>
-            <div id="Felicette"></div>
-            <img id="side_doodle" src="OS images/side doodle.png" alt=""></img>
+            </p>
 
           </div>
 
 
-          <span style="font-size: 18px; font-family:Hailmarytitle; color:rgb(221, 197, 45);display:block;text-align:center; justify-content:center;">Félicette</span>
+          <img id="paraDivider" src="OS images/dividers.png" alt="">
 
-          <p style="display:block; font-size:13px; padding:10px;"> Félicette is quite unknown compared to Laika, she too was sent to space much like Laika.
+
+          <div id="FélicettePara" style="padding:10px;">
+
+            <div  id="memorialshowcase" id="Laikapiccyshowcase">
+              <img id="side_doodle" src="OS images/side doodle.png" alt=""></img>
+              <div id="Felicette"></div>
+              <img id="side_doodle" src="OS images/side doodle.png" alt=""></img>
+
+            </div>
+
+
+            <span style="font-size: 18px; font-family:Hailmarytitle; color:rgb(221, 197, 45);display:block;text-align:center; justify-content:center;">Félicette</span>
+
+            <p style="display:block; font-size:13px; padding:10px;"> Félicette is quite unknown compared to Laika, she too was sent to space much like Laika.
            Miraculously, Félicette survived the send-off and returned to Earth after reaching an altitude of approximately 152-7 kilometers in sub-orbital flight,lasting 13 minutes.
            She experienced 9.5 G-force in the luanch and 5 miutes of weightlessnessduring the mission. Researchers avoided naming her and other cats invovled in the mission to aviod attachment, refering to her as C 341.
            The cats were subjected to human-style training, spun in centrifuges, placed in compression chambers and strapped into cramped containers for extended periods.
@@ -477,23 +473,27 @@
             Though she survived initially, Félicette was euthanised for the sole purpose of scientists examining her brain, which ultimately yeilded no useful data, making Félicette's subsequent death absolutely uneccesary.
             Though her exprience was not as harrowing and destructive compared to Laika's death and training, Félicette's story is one no cat or animal should have to endure, especially since she survived and could have been kept alive to live the rest of her lifespan happily.
 
-          </p>
-        </div>
-
-
-        <div id="Apollo 1Para"style="padding:10px; border-bottom:dashed#90b9fc;">
-
-         <div  id="memorialshowcase" id="Laikapiccyshowcase">
-          <img id="side_doodle" src="OS images/side doodle.png" alt=""></img>
-          <div id="Apollo1"></div>
-          <img id="side_doodle" src="OS images/side doodle.png" alt=""></img>
-
+            </p>
           </div>
 
 
-          <span style="font-size: 18px; font-family:Hailmarytitle; color:rgb(221, 197, 45);display:block;text-align:center; justify-content:center;">Apollo 1 tragedy</span>
+          <img id="paraDivider" src="OS images/dividers.png" alt="">
 
-          <p style="display:block; font-size:13px; padding:10px;"> 
+
+
+          <div id="Apollo 1Para"style="padding:10px; border-bottom:dashed#90b9fc;">
+
+          <div  id="memorialshowcase" id="Laikapiccyshowcase">
+           <img id="side_doodle" src="OS images/side doodle.png" alt=""></img>
+            <div id="Apollo1"></div>
+            <img id="side_doodle" src="OS images/side doodle.png" alt=""></img>
+
+            </div>
+
+
+            <span style="font-size: 18px; font-family:Hailmarytitle; color:rgb(221, 197, 45);display:block;text-align:center; justify-content:center;">Apollo 1 tragedy</span>
+
+            <p style="display:block; font-size:13px; padding:10px;"> 
 
          The Apollo 1 tradegy is a notorious case, one which absolutely shouldn't have happened,but in the end lead Nasa and re-evaluate their safety and precuations for testing and response, saving many more which could have been subject to same tradegy the crew faced on that day.
          The original crew consisted of: command pilot<a href="https://en.wikipedia.org/wiki/Gus_Grissom"> Gus Grissom</a>,
@@ -505,41 +505,43 @@
 
 
 
-          </p>
-        </div>
+            </p>
+          </div>
 
 
+          <img id="paraDivider" src="OS images/dividers.png" alt="">
 
-        <div id="Rollcall">
-          <span style="font-size: 18.5px; font-family:Hailmarytitle; color:rgb(221, 197, 45);display:block;text-align:center; justify-content:center;gap: 20px;margin: 18px auto;"> 
+
+          <div id="Rollcall">
+           <span style="font-size: 18.5px; font-family:Hailmarytitle; color:rgb(221, 197, 45);display:block;text-align:center; justify-content:center;gap: 20px;margin: 18px auto;"> 
             Forgotten Pioneers Roll-call</span>
-          <p style="font-size:13; text-align:center; line-height: 1.7; padding: 0 10px">
-            <strong>Albert I, II, III & IV</strong> (1948–1949) — Rhesus monkeys lost on early V-2 suborbital tests<br>
-            <strong>Discoverer 3 Mice</strong> (1959) — Four black mice lost when their rocket fired downward<br>
-            <strong>Bars & Lisichka</strong> (1960) — Stray dogs killed 28 seconds after booster failure<br>
-            <strong>Pchelka & Mushka</strong> (1960) — Lost during Korabl-Sputnik 3 reentry burn-up<br>
-            <strong>Valentin Bondarenko</strong> (1961) — Cosmonaut trainee killed in a sealed oxygen chamber fire<br>
-           <strong>Goliath</strong> (1961) — Squirrel monkey lost in an Atlas E launch explosion<br>
-            <strong>Vladimir Komarov</strong> (1967) — First human killed during spaceflight (Soyuz 1 parachute failure)<br>
-            <strong>Michael J. Adams</strong> (1967) — X-15 pilot lost descending from 266,000 feet<br>
-           <strong>Bonny</strong> (1969) — Pig-tailed macaque who died hours after Biosatellite 3 splashdown<br>
-            <strong>Soyuz 11 Crew</strong> (1971) — Georgy Dobrovolsky, Vladislav Volkov & Viktor Patsayev<br>
-            <strong>Challenger & Columbia Crews</strong> (1986 & 2003) — Fourteen astronauts lost in shuttle tragedies
+            <p style="font-size:13; text-align:center; line-height: 1.7; padding: 0 10px">
+              <strong>Albert I, II, III & IV</strong> (1948–1949) — Rhesus monkeys lost on early V-2 suborbital tests<br>
+              <strong>Discoverer 3 Mice</strong> (1959) — Four black mice lost when their rocket fired downward<br>
+              <strong>Bars & Lisichka</strong> (1960) — Stray dogs killed 28 seconds after booster failure<br>
+              <strong>Pchelka & Mushka</strong> (1960) — Lost during Korabl-Sputnik 3 reentry burn-up<br>
+              <strong>Valentin Bondarenko</strong> (1961) — Cosmonaut trainee killed in a sealed oxygen chamber fire<br>
+              <strong>Goliath</strong> (1961) — Squirrel monkey lost in an Atlas E launch explosion<br>
+             <strong>Vladimir Komarov</strong> (1967) — First human killed during spaceflight (Soyuz 1 parachute failure)<br>
+             <strong>Michael J. Adams</strong> (1967) — X-15 pilot lost descending from 266,000 feet<br>
+              <strong>Bonny</strong> (1969) — Pig-tailed macaque who died hours after Biosatellite 3 splashdown<br>
+              <strong>Soyuz 11 Crew</strong> (1971) — Georgy Dobrovolsky, Vladislav Volkov & Viktor Patsayev<br>
+              <strong>Challenger & Columbia Crews</strong> (1986 & 2003) — Fourteen astronauts lost in shuttle tragedies
 
-          </p>
-        </div>
+            </p>
+          </div>
 
 
-        <div id="condolences para" style=" margin:22px auto 5px auto;">
-          <span style=" font-family:departureMono; display:block;font-size: 14px;padding: 10px; color:rgb(243, 229, 142);"> Unfortunately, these people and creatures arent the only tradegies; countless souls have died for space exploration, far too many to count.
+          <div id="condolences para" style=" margin:22px auto 5px auto;">
+            <span style=" font-family:departureMono; display:block;font-size: 14px;padding: 10px; color:rgb(243, 229, 142);"> Unfortunately, these people and creatures aren't the only tradegies; countless souls have died for space exploration, far too many to count.
             But still these souls need to be remembered, and their legacy and sacrifice must not be forgotten.
-          </span>
+            </span>
 
-        </div>
+          </div>
 
 
 
-        <div id="lil-groupphotothingy"> </div>
+          <div id="lil-groupphotothingy"> </div>
 
 
           

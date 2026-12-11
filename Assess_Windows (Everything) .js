@@ -1,7 +1,6 @@
 
 
-
- function Authenticate_process(){
+/* function Authenticate_process(){
 
     const Entered_Name = document.querySelector("#Name_answer")
     const Entered_Code = document.querySelector("#Code_answer")
@@ -27,3 +26,12 @@
 
 
  })
+*/
+
+
+const exteriorHullbtn = document.querySelector("#ExteriorHullbtn")
+
+exteriorHullbtn.addEventListener("click", ()=>{
+    const outsideHullCAMwindow = document.querySelector("#OutsideHullCAMWindow")
+    openWindow(outsideHullCAMwindow)
+})

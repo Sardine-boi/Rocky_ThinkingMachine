@@ -369,7 +369,18 @@ font-size: 10px;
 }
 
 
+#paraDivider{
+    display: block;
+    width: 85%;
+    max-width: 460px;
+    height:auto;
+    margin:18px auto;
+    background-image:url("OS images/dividers.png");
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position: center;
 
+}
 
 
 

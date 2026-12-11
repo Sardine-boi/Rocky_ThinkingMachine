@@ -85,6 +85,10 @@ welcomeScreenOpen.addEventListener("click", function() {
   
   function closeWindow(element) {
     element.style.display = "none";
+    if(element.id == "In_MemoryWindow"){
+      LaikaAud.pause()
+      Laikabtn.textContent="Lullaby for Laika"
+    }
   }
 
   function openWindow(element) {
@@ -181,8 +185,25 @@ initializeWindow("Me");
 initializeWindow("Snake");
 initializeWindow("In_Memory");
 initializeWindow("Assess_Ship");
-initializeWindow("Bootup");
+initializeWindow("OutsideHullCAM")
+//initializeWindow("Bootup");
 
+
+const LaikaAud = document.querySelector("#LaikaAud")
+ const Laikabtn = document.querySelector("#LaikaButn")
+
+
+Laikabtn.addEventListener("click", ()=>{
+  if(LaikaAud.paused == true){
+    LaikaAud.play()
+    Laikabtn.textContent= " || Pause Lullaby"
+
+  }
+  else{
+    LaikaAud.pause()
+    Laikabtn.textContent= "Lullaby for Laika"
+  }
+})
 
    
    
