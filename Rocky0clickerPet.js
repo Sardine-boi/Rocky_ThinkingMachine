@@ -409,7 +409,7 @@ function changerockystate(newstate) {
 
     }
     else if (newstate == "fallingasleep") {
-    setRockyimage("Rockyimages/RockyIdleanimation.webp"); 
+    setRockyimage("Rockyimages/Rockyfallingasleepanim.apng"); 
     }
     else if (newstate == "sleeping"){
         setRockyimage("Rockyimages/rockysleepinganim.webp")
