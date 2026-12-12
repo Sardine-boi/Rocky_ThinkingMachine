@@ -148,9 +148,17 @@ font-size: 10px;
 .appIconimage {
     width:59px;
     height:59px;
-    border-radius:16px;
     position:block
 }
+
+#welcomeIcon img{
+     width: 95px;
+     height: auto; }
+
+#FunfactIcon img {
+     width: 105px;
+     height: auto; }
+
 
 .bg_layer {
     position: fixed;
