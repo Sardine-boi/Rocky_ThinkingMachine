@@ -98,14 +98,20 @@
 
   </div>
 
-  <div id="desktop shortcuts"
-    style="position: absolute; top: 55px; left: 25px; display: flex; flex-direction: column; gap: 18px; z-index: 5;">
+  <div id="desktop shortcuts" style="position: absolute; top: 55px; left: 25px; display: flex; flex-direction: column; gap: 18px; z-index: 5;">
 
     <!-- Funfact corner icon -->
 
     <div id="FunfactIcon" class="selected"
       style="text-align: center; height: 74; width:74; padding:0px; display:block; margin:0 auto;width:fit-content;position: relative; z-index: 10;transform: scale(1.25);">
       <img src="applicationimages/Funfacticon.png" class="appIconimage">
+    </div>
+
+
+    <!-- welcome icon -->
+
+    <div id="welcomeIcon" class="selected" style="text-align: center; height: 174; width:174; padding:0px; display:block; margin:0 auto;width:fit-content;position: relative; z-index: 10;transform: scale(1.25);">
+    <img src="applicationimages/Welcomeicon.png" class="appIconimage">
     </div>
 
 
@@ -147,7 +153,7 @@
 
       <!-- snake icon -->
 
-      <div id="SnakeIcon" class="selected" style="text-align: center; padding:16px;width:fit-content;">
+      <div id="SnakeIcon" class="selected" style="text-align: center; padding:0px; display:block; margin:0 auto;width:fit-content;position: relative; z-index: 10;transform: scale(1.25);">
         <img src="applicationimages/Snakeicon.png" class="appIconimage">
 
       </div>
@@ -168,7 +174,7 @@
 
       <div id="In_MemoryIcon" class="selected"
         style="text-align: center; padding:0px; display:block; margin:0 auto;width:fit-content;position: relative; z-index: 10;transform: scale(1.25);">
-        <img src="images (40).jpg" class="appIconimage">
+        <img src="applicationimages/In memory icon.png" class="appIconimage">
       </div>
 
 
@@ -313,8 +319,8 @@
     <!-- Asses_Ship Window(s) -->
 
     <!-- Authorisationwindow STAGE:1 -->
-    <div class="window" id="Assess_ShipWindow" style="display:none;">
-      <div class="windowheader" id="Assess_ShipWindowheader">
+    <div class="window serious-dark" id="Assess_ShipWindow" style="display:none;">
+      <div class="windowheader serious-dark" id="Assess_ShipWindowheader">
         <div class="closebutton" id="Assess_ShipClose">x</div>
       </div>
 
@@ -330,13 +336,13 @@
     </div>
 
 
-<div class="window" id="OutsideHullCAMWindow" style="display:none;">
-      <div class="windowheader" id="OutsideHullCAMWindowheader">
+<div class="window serious-dark" id="OutsideHullCAMWindow" style="display:none;">
+      <div class="windowheader serious-dark" id="OutsideHullCAMWindowheader">
         <div class="closebutton" id="OutsideHullCAMClose">x</div>
       </div>
 
 
-      <div class="windowinside">
+      <div id="camerawindowinside">
         <img id="OutsideCam" src="OS images/Outside_CAMfinished.webp" >
       </div>
 
