@@ -72,6 +72,7 @@ const Rockyimages = [
     'Rockyimages/rockystrechfidget.apng',
     'Rockyimages/rockythumbsupanimation.apng',
     "Rockyimages/rockyfoottapanimation.apng",
+    'Rockyimages/Rockyfallingasleepanim.apng',
 ]
 
 const Rockyfoley = [
@@ -295,7 +296,7 @@ function triggerrockyangry(){
 if(rockycurrentstate !=="sitidle") return;
 
 changerockystate('angry')
-setRockyimage('swatting.webp')
+setRockyimage('')
 showRockyDialouge(" WHY SO AGGRESSIVE QUESTION ?! ")
 const seethinggrowl = new Audio('OS_sounds/Rockyfoley/angryWarble1.mp3')
 seethinggrowl.volume = 0.6;
@@ -305,21 +306,21 @@ angerscreech.volume = 0.2;
     
 
 setTimeout(function(){
-    setRockyimage('raisinghandinanger.webp')
+    setRockyimage('')
     showRockyDialouge('Stop endless poking or will throw out of airlock!')
     angerscreech.play()
 
 }, 4500)
 
 setTimeout(function(){
-    setRockyimage('raisinghandinanger.webp')
+    setRockyimage('')
     showRockyDialouge('why so clingy? human silly and stupid, statement.')
    angerscreech.play();
 
 }, 8500)
 
 setTimeout(function(){
-    setRockyimage('swatting.webp')
+    setRockyimage('')
     showRockyDialouge('>:(')
     seethinggrowl.play()
 
