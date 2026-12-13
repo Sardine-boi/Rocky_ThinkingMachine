@@ -73,6 +73,10 @@ const Rockyimages = [
     'Rockyimages/rockythumbsupanimation.apng',
     "Rockyimages/rockyfoottapanimation.apng",
     'Rockyimages/Rockyfallingasleepanim.apng',
+    "Rockyimages/rockysurpriseangryanimation.apng",
+    "Rockyimages/rockyangrystableanimationlooped.apng",
+    "Rockyimages/rockycalminganimation.apng",
+
 ]
 
 const Rockyfoley = [
@@ -90,10 +94,6 @@ const Rockyfoley = [
     "OS_sounds/Rockyfoley/warble.mp3",
     "OS_sounds/Rockyfoley/warble4.mp3",
     "OS_sounds/Rockyfoley/warble5.mp3",
-    "Rockyimages/rockysurpriseangryanimation.apng",
-    "Rockyimages/rockyangrystableanimation.apng",
-    "Rockyimages/rockycalminganimation.apng",
-
 
 ]
 
@@ -209,7 +209,7 @@ function clickRocky(){
     if (rockycurrentstate == "sitidle") {
         let roll = Math.random() 
 
-        if (roll > 0.5){
+        if (roll > 0.9){
             showRockyreactions();
             resetfatiguetimer();
         }
@@ -310,25 +310,29 @@ angerscreech.volume = 0.2;
     
 
 setTimeout(function(){
-    setRockyimage('Rockyimages/rockyangrystableanimation.apng')
+    setRockyimage('Rockyimages/rockyangrystableanimationlooped.apng')
     showRockyDialouge('Stop endless poking or will throw out of airlock!')
     angerscreech.play()
 
 }, 4500)
 
+
+
 setTimeout(function(){
-    setRockyimage('Rockyimages/rockyangrystableanimation.apng')
+    
     showRockyDialouge('why so clingy? human silly and stupid, statement.')
    angerscreech.play();
 
 }, 8500)
 
+
 setTimeout(function(){
-    setRockyimage('Rockyimages/rockyangrystableanimation.apng')
+   
     showRockyDialouge('>:(')
     seethinggrowl.play()
 
 }, 10500)
+
 
 setTimeout(function(){
     setRockyimage('Rockyimages/rockycalminganimation.apng')
