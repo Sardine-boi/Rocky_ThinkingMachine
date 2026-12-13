@@ -90,6 +90,10 @@ const Rockyfoley = [
     "OS_sounds/Rockyfoley/warble.mp3",
     "OS_sounds/Rockyfoley/warble4.mp3",
     "OS_sounds/Rockyfoley/warble5.mp3",
+    "Rockyimages/rockysurpriseangryanimation.apng",
+    "Rockyimages/rockyangrystableanimation.apng",
+    "Rockyimages/rockycalminganimation.apng",
+
 
 ]
 
@@ -296,7 +300,7 @@ function triggerrockyangry(){
 if(rockycurrentstate !=="sitidle") return;
 
 changerockystate('angry')
-setRockyimage('')
+setRockyimage('Rockyimages/rockysurpriseangryanimation.apng')
 showRockyDialouge(" WHY SO AGGRESSIVE QUESTION ?! ")
 const seethinggrowl = new Audio('OS_sounds/Rockyfoley/angryWarble1.mp3')
 seethinggrowl.volume = 0.6;
@@ -306,29 +310,29 @@ angerscreech.volume = 0.2;
     
 
 setTimeout(function(){
-    setRockyimage('')
+    setRockyimage('Rockyimages/rockyangrystableanimation.apng')
     showRockyDialouge('Stop endless poking or will throw out of airlock!')
     angerscreech.play()
 
 }, 4500)
 
 setTimeout(function(){
-    setRockyimage('')
+    setRockyimage('Rockyimages/rockyangrystableanimation.apng')
     showRockyDialouge('why so clingy? human silly and stupid, statement.')
    angerscreech.play();
 
 }, 8500)
 
 setTimeout(function(){
-    setRockyimage('')
+    setRockyimage('Rockyimages/rockyangrystableanimation.apng')
     showRockyDialouge('>:(')
     seethinggrowl.play()
 
 }, 10500)
 
 setTimeout(function(){
-    setRockyimage('foottaping.webp')
-    showRockyDialouge('..... just no more hard tap-taping on rocky, okay question? Rocky sorry for anger, much remorse.')
+    setRockyimage('Rockyimages/rockycalminganimation.apng')
+    showRockyDialouge('..... just no more hard tap-taping on rocky, okay, question? Rocky sorry for anger, much remorse.')
     purr.play()
 
 }, 14500)
@@ -406,7 +410,7 @@ function changerockystate(newstate) {
         setRockyimage("Rockyimages/RockyIdleanimation.webp")
     }
     else if (newstate == "angry"){
-        setRockyimage("Rockyimages/rockyangryanimation.webp")
+        setRockyimage("Rockyimages/rockysurpriseangryanimation.apng")
 
     }
     else if (newstate == "fallingasleep") {
