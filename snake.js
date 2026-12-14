@@ -1,5 +1,4 @@
-const Astrophageimg = new Image();
-Astrophageimg.src = "astrophage img proper.png ";
+
 
 const gameboard = document.querySelector("#gameboard")
 const ctx= gameboard.getContext("2d")

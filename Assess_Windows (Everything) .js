@@ -28,10 +28,3 @@
  })
 */
 
-
-const exteriorHullbtn = document.querySelector("#ExteriorHullbtn")
-
-exteriorHullbtn.addEventListener("click", ()=>{
-    const outsideHullCAMwindow = document.querySelector("#OutsideHullCAMWindow")
-    openWindow(outsideHullCAMwindow)
-})

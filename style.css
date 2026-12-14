@@ -76,6 +76,8 @@
 }
 
 
+
+
 .windowinside{
     padding:10px;
     flex: 1;
@@ -436,10 +438,11 @@ font-size: 10px;
 
 
 #Assess_ShipWindow{
-    display: none;
+    display: block;
     position: fixed;
-    inset:0;
-    z-index: 888;
+       z-index: 888;
+    height:100vh;
+    width: 100vw ;
 
 
 
