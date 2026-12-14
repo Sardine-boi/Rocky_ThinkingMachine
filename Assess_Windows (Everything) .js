@@ -28,3 +28,9 @@
  })
 */
 
+
+const backtoOsBTN = document.querySelector("#back_to_OSBtn")
+backtoOsBTN.addEventListener("click", ()=>{
+    window.close();
+})
+
