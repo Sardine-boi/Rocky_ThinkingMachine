@@ -10,7 +10,7 @@
 
 
 #back_to_OSBtn{
-
+    display:block;
     position: relative;
     bottom:100px;
     left: 100px;

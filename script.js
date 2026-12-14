@@ -209,3 +209,8 @@ Laikabtn.addEventListener("click", ()=>{
 //  so uhh, trying to get cockpit veiw in its own opening and closing, pray for me god
 
 const assess_shipIcon = document.querySelector("#Assess_ShipIcon");
+
+assess_shipIcon.addEventListener("click",()=>{
+  window.open("assess_ahip.html","_blank");
+
+});

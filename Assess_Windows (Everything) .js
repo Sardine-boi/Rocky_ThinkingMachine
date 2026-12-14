@@ -32,5 +32,6 @@
 const backtoOsBTN = document.querySelector("#back_to_OSBtn")
 backtoOsBTN.addEventListener("click", ()=>{
     window.close();
+    window.location.href = "index.html";
 })
 
