@@ -11,7 +11,7 @@
 }
 
 
-#blueprintsBtn{
+#blueprintsIcon{
     display:block;
     position: absolute;
     bottom: -30px;
@@ -22,7 +22,7 @@
 
 
 
-#camerasBtn{
+#camerasIcon{
     display:block;
     position: absolute;
     bottom: 400px;
@@ -30,6 +30,18 @@
     transform: translate(-50%,-50%);
     
 }
+
+
+#DiagnosticsBtn{
+    display:block;
+    position: absolute;
+    bottom: -100px;
+    left: 465px;
+    transform: translate(-50%,-50%);
+    
+}
+
+
 
 
 #camerascreen{
@@ -45,13 +57,14 @@
 
 
 
-#DiagnosticsBtn{
-    display:block;
-    position: absolute;
-    bottom: -100px;
-    left: 465px;
-    transform: translate(-50%,-50%);
-    
+
+
+
+#camerasWindow{
+    display: none;
+    background: #090d16;
+     border: 2px solid #90b9fc;
+      width: 80vw;
+       height: 80vh;
+
 }
-
-

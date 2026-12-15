@@ -45,7 +45,19 @@ backtoOsBTN.addEventListener("click", ()=>{
 
 
 cameraBTN.addEventListener("click", ()=>{
-    camerasWindow.computedStyleMap.display ="block"
+    camerasWindow.style.display ="block"
 })
+
+
+blueprintsBTN.addEventListener("click", ()=>{
+    blueprintsWindow.style.display ="block"
+})
+
+
+
+DiagnosticsBTN.addEventListener("click", ()=>{
+    DiagnosticsWindow.style.display ="block"
+})
+
 
 

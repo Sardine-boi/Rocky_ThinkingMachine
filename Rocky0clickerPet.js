@@ -51,7 +51,7 @@ const Rockyreactions = [
     {text:"Hello Grace friend ♪", sound:"OS_sounds/Rockyspeakquotes/hello-grace-friend.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"Hi Grace!", sound:"OS_sounds/Rockyspeakquotes/hi-grace.mp3", gif:""},
     {text:"Thumbs up baby!", sound:"OS_sounds/Rockyspeakquotes/rocky-thumbs-up-baby.mp3",gif:"Rockyimages/rockythumbsupanimation.apng"},
-    {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-song.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-song.mp3",gif:""},
     {text:"🎵🎶🎵~!", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"Does Thinking Machine satisfy human friend curiousity, question?",sound:"OS_sounds/Rockyfoley/thrill3.mp3",gif:""},
     {text:"Is bored? Not to worry! Rocky here for all needs :)", sound:"OS_sounds/Rockyfoley/warble2.mp3", gif:""},
@@ -59,7 +59,7 @@ const Rockyreactions = [
     {text:"what Grace doing? Let Rocky see?", sound:"OS_sounds/Rockyfoley/thrill3.mp3", gif:""},
     {text:"words of great encouragement", sound: "OS_sounds/Rockyspeakquotes/rocky-words-of-encouragement.mp3" , gif:""},
     {text:"yes?",sound:"OS_sounds/Rockyspeakquotes/rocky-say-yes.mp3",gif:""},
-    {text:"fist my bump", sound:"OS_sounds/Rockyspeakquotes/fist-my-bump-made-with-Voicemod.mp3", gif:""},
+    {text:"fist my bump", sound:"OS_sounds/Rockyspeakquotes/fist-my-bump-made-with-Voicemod.mp3", gif:"Rockyimages/rocky-fistmybumpanimation.apng"},
     {text:"yes, can hear. who are you talking to?", sound:"OS_sounds/Rockyspeakquotes/rocky-yes-can-hear.mp3", gif:""}
 
 ]
