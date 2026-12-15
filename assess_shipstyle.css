@@ -32,6 +32,18 @@
 }
 
 
+#camerascreen{
+    display:none;
+    position: absolute;
+    text-align: center;
+    padding:16px;
+    width:fit-content;
+    height: 450px;
+    width: auto;
+
+}
+
+
 
 #DiagnosticsBtn{
     display:block;
@@ -40,4 +52,30 @@
     left: 465px;
     transform: translate(-50%,-50%);
     
+}
+
+
+.window.serious-dark {
+    background-color:#000;
+    color: #ffffff;
+    width: 380px;
+    height: 219px;
+    font-family: 'pixelsans', monospace;
+    
+}
+
+.windowheader.serious-dark{
+    background-color:#000000f6;
+    color: #ffffff;
+    border-radius: 0;
+    position:relative;
+}
+
+
+
+.windowinside{
+    padding:10px;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
 }
