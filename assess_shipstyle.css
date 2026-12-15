@@ -4,8 +4,40 @@
 #back_to_OSBtn{
     display:block;
     position: absolute;
-    bottom:100px;
-    left: 100px;
+    bottom: -90px;
+    left: 145px;
+    transform: translate(-50%,-50%);
+    
+}
+
+
+#blueprintsBtn{
+    display:block;
+    position: absolute;
+    bottom: -30px;
+    left: 185px;
+    transform: translate(-50%,-50%);
+    
+}
+
+
+
+#camerasBtn{
+    display:block;
+    position: absolute;
+    bottom: 400px;
+    left: 185px;
+    transform: translate(-50%,-50%);
+    
+}
+
+
+
+#DiagnosticsBtn{
+    display:block;
+    position: absolute;
+    bottom: -100px;
+    left: 465px;
     transform: translate(-50%,-50%);
     
 }
