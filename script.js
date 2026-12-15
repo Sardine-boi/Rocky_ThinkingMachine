@@ -184,9 +184,7 @@ initializeWindow("Funfact");
 initializeWindow("Me");
 initializeWindow("Snake");
 initializeWindow("In_Memory");
-initializeWindow("cameras");
-initializeWindow("blueprints");
-initializeWindow("Diagnostics");
+
 
 //initializeWindow("Bootup");
 

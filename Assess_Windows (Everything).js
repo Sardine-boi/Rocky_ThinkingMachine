@@ -31,10 +31,21 @@
 
 
 const backtoOsBTN = document.querySelector("#back_to_OSBtn")
+const cameraBTN = document.querySelector("#camerasIcon")
+const DiagnosticsBTN = document.querySelector("#DiagnosticsIcon")
+const camerasWindow = document.querySelector("#camerasWindow")
+const blueprintsWindow = document.querySelector("#blueprintsWindow")
+const DiagnosticsWindow = document.querySelector("#DiagnosticsWindow")
 
 
 backtoOsBTN.addEventListener("click", ()=>{
     window.close();
     window.location.href = "index.html";
 })
+
+
+cameraBTN.addEventListener("click", ()=>{
+    camerasWindow.computedStyleMap.display ="block"
+})
+
 
