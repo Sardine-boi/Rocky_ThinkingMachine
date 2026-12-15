@@ -1,17 +1,9 @@
 
 
 
-.button{
-    position:block;
-    width: 72px;
-    height:auto;
-    z-index: 10;
-}
-
-
 #back_to_OSBtn{
     display:block;
-    position: relative;
+    position: absolute;
     bottom:100px;
     left: 100px;
     transform: translate(-50%,-50%);
