@@ -79,7 +79,7 @@
     background: #090d16;
     border: 2px solid #90b9fc;
     width: 80vw;
-    height: 80vh;
+    height:fit-content;
     position: fixed;
     top: 48%;
     left:50%;
