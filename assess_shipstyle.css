@@ -1,5 +1,31 @@
 
 
+@font-face{
+    font-family:'HailMarySans';
+    src: url('Hail_Mary_Sans_v2.otf') format('opentype')
+}
+@font-face{
+    font-family:'Hailmarytitle';
+    src: url('HailMary_AthemWulf.ttf') format('opentype')
+}
+
+@font-face{
+    font-family:"pixelsans";
+    src: url('PixelifySans[wght] (1).ttf') format('opentype');
+}
+
+
+@font-face{
+    font-family:"departureMono";
+    src: url('DepartureMono-Regular.otf') format('opentype');
+}
+
+.windowinside{
+    padding:10px;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
 
 #back_to_OSBtn{
     display:block;
@@ -44,14 +70,21 @@
 
 
 
-#camerascreen{
-    display:none;
-    position: absolute;
-    text-align: center;
-    padding:16px;
-    width:fit-content;
-    height: 450px;
-    width: auto;
+
+
+
+
+#camerasWindow{
+    display: none;
+    background: #090d16;
+    border: 2px solid #90b9fc;
+    width: 80vw;
+    height: 80vh;
+    position: fixed;
+    top: 48%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    z-index: 20;
 
 }
 
@@ -60,11 +93,7 @@
 
 
 
-#camerasWindow{
-    display: none;
-    background: #090d16;
-     border: 2px solid #90b9fc;
-      width: 80vw;
-       height: 80vh;
-
+#activecameravideo{
+    width:100%;
+    height:auto;
 }
