@@ -36,6 +36,7 @@ const DiagnosticsBTN = document.querySelector("#DiagnosticsIcon")
 const camerasWindow = document.querySelector("#camerasWindow")
 const blueprintsWindow = document.querySelector("#blueprintsWindow")
 const DiagnosticsWindow = document.querySelector("#DiagnosticsWindow")
+const exitBTN = document.querySelector("#backtocockpitBtn")
 
 
 backtoOsBTN.addEventListener("click", ()=>{
@@ -59,5 +60,9 @@ DiagnosticsBTN.addEventListener("click", ()=>{
     DiagnosticsWindow.style.display ="block"
 })
 
+
+exitBTN.addEventListener("click", ()=>{
+    camerasWindow.style.display ="none"
+})
 
 
