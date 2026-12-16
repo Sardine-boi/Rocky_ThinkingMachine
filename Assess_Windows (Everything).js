@@ -54,13 +54,14 @@ cameraBTN.addEventListener("click", ()=>{
 
 blueprintsBtn.addEventListener("click", ()=>{
     blueprintsWindow.style.display ="block"
+    camerasWindow.style.display ="none"
 })
 
 
 
 DiagnosticsBTN.addEventListener("click", ()=>{
     DiagnosticsWindow.style.display ="block"
-    camerasWindow.style.display ="none"
+    
 })
 
 
