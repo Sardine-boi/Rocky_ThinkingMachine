@@ -58,7 +58,7 @@
 }
 
 
-#DiagnosticsBtn{
+#DiagnosticsIcon{
     display:block;
     position: absolute;
     bottom: -100px;
@@ -89,6 +89,35 @@
 }
 
 
+#blueprintsWindow{
+     display: none;
+    background: #090d16;
+    border: 2px solid #90b9fc;
+    width: 50vw;
+    height:fit-content;
+    position: fixed;
+    top: 48%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    z-index: 20;
+
+
+}
+
+#DiagnosticsWindow{
+     display: none;
+    background: #090d16;
+    border: 2px solid #90b9fc;
+    width: 0vw;
+    height:fit-content;
+    position: fixed;
+    top: 48%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    z-index: 20;
+
+
+}
 
 
 

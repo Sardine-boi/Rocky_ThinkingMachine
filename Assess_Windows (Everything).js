@@ -34,7 +34,7 @@ const backtoOsBTN = document.querySelector("#back_to_OSBtn")
 const cameraBTN = document.querySelector("#camerasIcon")
 const DiagnosticsBTN = document.querySelector("#DiagnosticsIcon")
 const camerasWindow = document.querySelector("#camerasWindow")
-const blueprintsBtn = document.querySelector("##blueprintsIcon")
+const blueprintsBtn = document.querySelector("#blueprintsIcon")
 const blueprintsWindow = document.querySelector("#blueprintsWindow")
 const DiagnosticsWindow = document.querySelector("#DiagnosticsWindow")
 const exitBTN = document.querySelector("#backtocockpitBtn")
@@ -48,6 +48,7 @@ backtoOsBTN.addEventListener("click", ()=>{
 
 cameraBTN.addEventListener("click", ()=>{
     camerasWindow.style.display ="block"
+    DiagnosticsWindow.style.display ="none"
 })
 
 
@@ -59,6 +60,7 @@ blueprintsBtn.addEventListener("click", ()=>{
 
 DiagnosticsBTN.addEventListener("click", ()=>{
     DiagnosticsWindow.style.display ="block"
+    camerasWindow.style.display ="none"
 })
 
 
