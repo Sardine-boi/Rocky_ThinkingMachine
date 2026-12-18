@@ -46,7 +46,9 @@ Rocky took quite a chunk of time of the devolping process for me, I mean he is a
 ### Assess Ship page
 
 Asses ship page is the one which open once interacting eith Assess Ship application (Wow, i never knew they even correlated!).
-This page was a toughie, for all its many, many reasons. [continue a bit more]
+This page was a toughie, for all its many, many reasons. 
+
+The page first opens up to the main stage, which is a nicely animated html featuring a myriad of buttons to press and play with. The most important of the bunch are the Cameras, Blueprints and Diagnostics.
 
 
 
