@@ -52,14 +52,15 @@
 
             <div id="camerascreen" style="flex:3; width:100%;">
                 
-                <img id="activecameravideo" src="assess_ship one/images/Outside_CAMfinished.webp" alt="ExteriorHullCam1">
-                
+                <img id="activecameravideo" alt="ExteriorHullCam1">
+                <video id="activeCamVid" autoplay loop muted playsinline style="display: none; width: 100%;"></video>
+
             </div>
 
             <div id="shipschema" style="flex:1; width: 100%; height:auto;border: #70bde6 solid 2px;">
-                <button> Exterior hull</button>
-                <button> Dont go crazy room</button>
-                <button> lab -> </button>
+                <button data-type:img, data-title="Exterior Hull" data-src="assess_ship one/images/Outside_CAMfinished.webp"> Exterior Hull</button>
+                <button data-type:img, data-title="Don't Go Crazy Room" data-src="assess_ship one/images/Dont_Go_Crazy_Room_CAM (animated finished).apng"> Crazy Room</button>
+                <button data-type:img, data-title="Lab Entrance" data-src="assess_ship one/images/lab(+taumeba farm thingy) PROPER.apng"> Lab -></button>
             </div>
 
            
@@ -105,7 +106,41 @@
 
      <div id="DiagnosticsWindow">
 
-        Howdy!
+        <div class="windowinside">
+
+            <span style="font-family: 'Hailmarytitle'; font-size: 30px; color:aliceblue; display: block; gap: 14px;">
+                HAIL MARY MISSON STATUS</span>
+
+            <div id="diagnostic_text" class="value_text" style="display:block; gap:18px; line-height: 3.6; letter-spacing: 0.5;">
+                <p>
+                    <div class="diag_row">
+                            <strong class="Aspect"> CREW:</strong> <p style="margin:0; line-height:2.5">
+                                Captain Yáo Li-Jie <br>
+                                Flight Enginner Olesya Ilyukhina<br>
+                                Science Officer Dr. Ryland Grace<br>
+                                Crewmate Rocky
+                        </p>
+                    </div>
+
+                    <strong class="Aspect"> VESSEL NAME</strong>: Hail Mary <br>
+
+                    <strong class="Aspect"> Astrophage quantity:</strong>: 30000 tonnes <br>
+                    <strong class="Aspect"> Destination:</strong> Erid <br>
+                    <strong class="Aspect"> Time Elapsed since cornfirmation:</strong> 1 566.27934 days <br>
+                    <strong class="Aspect"> Time taken for journey:</strong> 5 564 55622 days <br>
+                    <strong class="Aspect"> Taumeba quantity:</strong> 123456754 tonnes <br>
+                    <strong class="Aspect"> Minutes on OS:</strong> a while now <br>
+                    <strong class="Aspect"> Minutes on Diagnostics:</strong> right now<br>
+
+
+
+                </p>
+                
+
+
+            </div>
+            
+        </div>
 
     </div>
 

@@ -124,8 +124,9 @@
      display: none;
     background: #090d16;
     border: 2px solid #90b9fc;
-    width: 20vw;
-    height:fit-content;
+    width: 43vw;
+    max-height: 40vh;
+    overflow-x: hidden;
     position: fixed;
     top: 48%;
     left:50%;
@@ -141,4 +142,29 @@
 #activecameravideo{
     width:100%;
     height:auto;
+}
+
+
+
+.Aspect{
+    font-family:'pixelsans';
+    font-size: 20px;
+    font-weight: bold;
+    color:#ffffff;
+}
+
+
+.value_text{
+     padding:10px;
+     font-size: 18px; 
+     font-family:'pixelsans'; 
+     color: #9debff;
+}
+
+
+.diag_row{
+    display:flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 12px;
 }
