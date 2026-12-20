@@ -39,6 +39,8 @@ const blueprintsWindow = document.querySelector("#blueprintsWindow")
 const DiagnosticsWindow = document.querySelector("#DiagnosticsWindow")
 const exitBTN = document.querySelector("#backtocockpitBtn")
 
+let CurrentCamerascreen = document.getElementById("activecameravideo")
+let roomname = document.getElementById("Room Name")
 
 backtoOsBTN.addEventListener("click", ()=>{
     window.close();
@@ -74,3 +76,17 @@ exitBTN.addEventListener("click", ()=>{
 })
 
 
+function changetoCAM1(){
+    CurrentCamerascreen.src ="assess_ship one/images/Outside_CAMfinished.webp";
+    roomname.textContent="Exterior Hull"
+}
+
+function changetoCAM2(){
+    CurrentCamerascreen.src ="assess_ship one/images/Dont_Go_Crazy_Room_CAM (animated finished).apng";
+    roomname.textContent=" Don't Go Crazy Room"
+}
+
+function changetoCAM3(){
+    CurrentCamerascreen.src ="assess_ship one/images/lab(+taumeba farm thingy) PROPER.apng";
+    roomname.textContent=" Airlock-Lab Intersection"
+}

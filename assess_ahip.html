@@ -52,24 +52,25 @@
 
             <div id="camerascreen" style="flex:3; width:100%;">
                 
-                <img id="activecameravideo" alt="ExteriorHullCam1">
-                <video id="activeCamVid" autoplay loop muted playsinline style="display: none; width: 100%;"></video>
+                <img id="activecameravideo" src="assess_ship one/images/Outside_CAMfinished.webp" alt="ExteriorHullCam1">
+                
 
             </div>
 
             <div id="shipschema" style="flex:1; width: 100%; height:auto;border: #70bde6 solid 2px;">
-                <button class="camera_btn" data-type:img, data-title="Exterior Hull" data-src="assess_ship one/images/Outside_CAMfinished.webp"> Exterior Hull</button>
-                <button class="camera_btn"data-type:img, data-title="Don't Go Crazy Room" data-src="assess_ship one/images/Dont_Go_Crazy_Room_CAM (animated finished).apng"> Crazy Room</button>
-                <button class="camera_btn"data-type:img, data-title="Lab Entrance" data-src="assess_ship one/images/lab(+taumeba farm thingy) PROPER.apng"> Lab -></button>
+                <button id="CAM1" onclick=" changetoCAM1()"> Exterior Hull</button>
+                <button id="CAM2" onclick=" changetoCAM2()"> Crazy Room</button>
+                <button id="CAM3" onclick=" changetoCAM3()"> Lab -></button>
+
+
+                <button id="backtocockpitBtn">
+               Exit 
+            </button>
             </div>
 
            
 
         </div>
-
-         <button id="backtocockpitBtn">
-               Exit 
-            </button>
 
         </div>
     
