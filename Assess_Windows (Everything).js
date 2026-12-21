@@ -42,6 +42,29 @@ const exitBTN = document.querySelector("#backtocockpitBtn")
 let CurrentCamerascreen = document.getElementById("activecameravideo")
 let roomname = document.getElementById("Room Name")
 
+
+
+let TauAmount = document.getElementById("Tau_Amount")
+let Astroamount= document.getElementById("Astro_Amount")
+
+let tauvalue = 3521.3
+
+let astrovalue= 200000
+
+
+setInterval(changevalues(),3000)
+
+
+function changevalues(){
+    astrovalue-1 
+    tauvalue +0.1
+ Astroamount.textContent= astrovalue
+ TauAmount.textContent = tauvalue
+
+}
+
+
+
 backtoOsBTN.addEventListener("click", ()=>{
     window.close();
     window.location.href = "index.html";
@@ -90,3 +113,4 @@ function changetoCAM3(){
     CurrentCamerascreen.src ="assess_ship one/images/lab(+taumeba farm thingy) PROPER.apng";
     roomname.textContent=" Airlock-Lab Intersection"
 }
+
