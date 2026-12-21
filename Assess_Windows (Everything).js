@@ -30,36 +30,37 @@
 
 
 
-const backtoOsBTN = document.querySelector("#back_to_OSBtn")
-const cameraBTN = document.querySelector("#camerasIcon")
-const DiagnosticsBTN = document.querySelector("#DiagnosticsIcon")
-const camerasWindow = document.querySelector("#camerasWindow")
-const blueprintsBtn = document.querySelector("#blueprintsIcon")
-const blueprintsWindow = document.querySelector("#blueprintsWindow")
-const DiagnosticsWindow = document.querySelector("#DiagnosticsWindow")
-const exitBTN = document.querySelector("#backtocockpitBtn")
+const backtoOsBTN = document.querySelector("#back_to_OSBtn");
+const cameraBTN = document.querySelector("#camerasIcon");
+const DiagnosticsBTN = document.querySelector("#DiagnosticsIcon");
+const camerasWindow = document.querySelector("#camerasWindow");
+const blueprintsBtn = document.querySelector("#blueprintsIcon");
+const blueprintsWindow = document.querySelector("#blueprintsWindow");
+const DiagnosticsWindow = document.querySelector("#DiagnosticsWindow");
+const exitBTN = document.querySelector("#backtocockpitBtn");
 
-let CurrentCamerascreen = document.getElementById("activecameravideo")
-let roomname = document.getElementById("Room Name")
-
-
-
-let TauAmount = document.getElementById("Tau_Amount")
-let Astroamount= document.getElementById("Astro_Amount")
-
-let tauvalue = 3521.3
-
-let astrovalue= 200000
+let CurrentCamerascreen = document.getElementById("activecameravideo");
+let roomname = document.getElementById("Room Name");
 
 
-setInterval(changevalues(),3000)
+
+let TauAmount = document.getElementById("Tau_Amount");
+let Astroamount= document.getElementById("Astro_Amount");
+let tauvalue = 3521.3;
+let astrovalue= 200000;
+
+
+
+
+
+setInterval(changevalues,6000);
 
 
 function changevalues(){
-    astrovalue-1 
-    tauvalue +0.1
- Astroamount.textContent= astrovalue
- TauAmount.textContent = tauvalue
+    astrovalue= Math.max(0, astrovalue - 0.1).toFixed(1) 
+    tauvalue +=2
+ Astroamount.textContent= astrovalue;
+ TauAmount.textContent = tauvalue.toFixed(0.1);
 
 }
 

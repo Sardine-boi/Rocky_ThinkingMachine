@@ -46,6 +46,7 @@ let isreactionrunning= false
 
 
 
+
 const Rockyreactions = [
     {text:"♪ Amaze! Amaze! Amaze! ♪", sound:"OS_sounds/Rockyspeakquotes/rocky-amaze-amaze-amaze.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"Hello Grace friend ♪", sound:"OS_sounds/Rockyspeakquotes/hello-grace-friend.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
