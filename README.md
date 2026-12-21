@@ -39,7 +39,11 @@ When interacting with him, you can achieve various things:
 
 Overall, Rocky's code aims him to seem as "alive" as possible, simulating having a little eridian friend watch your every move on the page, much like Rocky in the book and movie.
 
-My main issues with Rocky mostly stem from animating him; I, surprsingly, found coding his logic to be quite fun, coding in his animations and making it smoothly transition was a gargatuan pain to my side. Rocky's design is more evocative to his design within movie, rather than the book(I chose to lean to his movie design, since most people haven't read the Andy Weir novel and  he would be more recognisable to the main demographic). HTML also proved a bit difficult, there were times which Rocky became a litle baby eridian than the full-sized one he's meant to be.
+My main issues with Rocky mostly stem from animating him; I, surprsingly, found coding his logic to be quite fun, coding in his animations and making it smoothly transition was a gargatuan pain to my side. Rocky's design is more evocative to his design within movie, rather than the book. I chose to lean to his movie design, since most people haven't read the Andy Weir novel and  he would be more recognisable to the main demographic of users, to be honest I'm sure most reveiwers here won't know who Rocky even is..
+
+                          oh well, guess theres nothing i can do about that now     ε=ε=ε=(~￣▽￣)~
+
+HTML also proved a bit difficult, there were times which Rocky became a litle baby eridian than the full-sized one he's meant to be.
 
 Rocky took quite a chunk of time of the devolping process for me, I mean he is a desktop pet sorta situation. But he was the most enjoyable aspect of this personal page, as you will soon see.
 
@@ -49,6 +53,13 @@ Asses ship page is the one which open once interacting eith Assess Ship applicat
 This page was a toughie, for all its many, many reasons. 
 
 The page first opens up to the main stage, which is a nicely animated html featuring a myriad of buttons to press and play with. The most important of the bunch are the Cameras, Blueprints and Diagnostics.
+
+The Cameras button tries to sell the illusion (which it does so very badly) of there being a very cool security system within Hail Mary, showing the ship schema with cool buttons to swap the camera veiws, which is just my animations of various rooms swapped around using java and html. Currently, there is only the Exterior, Don't Go Crazy Room and Lab entrance (to which hopefully there will be more, but animating and colouring everything takes SOOO DAMN LONG).
+
+The Diagnostics, just shows a few values and general information about hail mary and also features the crew's names, which divert to yet again another html with some cool stuff (which might not be guaranteed, becuase again time crunch and this stuff takes way too long)
+
+
+
 
 
 
