@@ -48,36 +48,34 @@
             </div>
 
 
-        <div class="windowinside" style=" display: flex; gap:14px; align-items: strech; height: auto; border: #70bde6 solid 2px;">
+        <div class="windowinside" style=" display: flex; gap:14px; align-items: strech; height: auto; border-top: #ffffff solid 2px;">
 
-            <div id="camerascreen" style="flex:3; width:100%;">
+            <div id="camerascreen" style="flex:3; width:100%;border: #ffffff solid 2px;">
                 
                 <img id="activecameravideo" src="assess_ship one/images/Outside_CAMfinished.webp" alt="ExteriorHullCam1">
                 
 
             </div>
 
-            <div id="shipschema" style="flex:1; width: 100%; height:auto;border: #70bde6 solid 2px;">
+            <div id="shipschema" style="flex:1; width: 100%; height:auto;border: #ffffff solid 2px;">
                 <div style="position:relative; width:100%;">
 
                     <img src="assess_ship one/images/HailMaryCameraSchema.png" style="min-width:0; width:100%; height:auto; display:absolute;">
-                    <button id="CAM1" onclick=" changetoCAM1()"> Exterior Hull</button>
-                    <button id="CAM2" onclick=" changetoCAM2()"> Crazy Room</button>
-                    <button id="CAM3" onclick=" changetoCAM3()"> Lab -></button>
+                    <button  class="camerbtn"id="CAM1" onclick=" changetoCAM1()"> Exterior Hull</button>
+                    <button  class="camerbtn"id="CAM2" onclick=" changetoCAM2()"> Crazy Room</button>
+                    <button  class="camerbtn"id="CAM3" onclick=" changetoCAM3()"> Lab -></button>
 
 
-                <button id="backtocockpitBtn">
+                <button id="backtocockpitBtn"s style="display:block;">
                     Exit 
                 </button>
 
                 </div>
             </div>
 
-           
-
         </div>
 
-        </div>
+        
     
 
 

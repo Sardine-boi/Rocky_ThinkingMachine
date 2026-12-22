@@ -88,7 +88,7 @@
 #CAM1{
     display:block;
     position: absolute;
-    bottom: 15%;
+    bottom: 20.5%;
     right: 21%; 
 
 }
@@ -96,8 +96,8 @@
 #CAM2{
     display:block;
     position:absolute;
-    bottom: 64.5%;
-    right: 19%; 
+    bottom: 66.8%;
+    right: 22%; 
 
   
 }
@@ -105,9 +105,19 @@
 #CAM3{
     display:block;
     position: absolute;
-    bottom: 41%;
-    right: 21%; 
+    bottom: 45.4%;
+    right: 22%; 
    
+
+}
+
+
+.camerbtn{
+    background-color:#000;
+    color:#ffffff;
+    font-family:'pixelsans';
+    font-size: 12px;
+    border:#ffffff solid 2px;
 
 }
 
@@ -116,7 +126,7 @@
 #camerasWindow{
     display: none;
     background: #090d16;
-    border: 2px solid #90b9fc;
+    border: 2px solid #ffffff;
     width: 80vw;
     height:fit-content;
     position: fixed;
