@@ -333,7 +333,7 @@ font-size: 10px;
 
 #Gizmosleepy{
     height:480px;
-    width: 480px;
+    width: 465px;
     background-image:url('gizmosleepy.png');
     background-size:contain;
     background-repeat:no-repeat;
@@ -344,9 +344,9 @@ font-size: 10px;
 
 #GizmoThanku{
 
-    height:480px;
-    width: 480px;
-    background-image:url('gizmosleepy.png');
+    height:360px;
+    width: 420px;
+    background-image:url('gizmothanku.png');
     background-size:contain;
     background-repeat:no-repeat;
     background-position: center;
