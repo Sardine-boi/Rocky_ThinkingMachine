@@ -50,18 +50,18 @@ let isreactionrunning= false
 const Rockyreactions = [
     {text:"♪ Amaze! Amaze! Amaze! ♪", sound:"OS_sounds/Rockyspeakquotes/rocky-amaze-amaze-amaze.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"Hello Grace friend ♪", sound:"OS_sounds/Rockyspeakquotes/hello-grace-friend.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
-    {text:"Hi Grace!", sound:"OS_sounds/Rockyspeakquotes/hi-grace.mp3", gif:""},
+    {text:"Hi Grace!", sound:"OS_sounds/Rockyspeakquotes/hi-grace.mp3", gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"Thumbs up baby!", sound:"OS_sounds/Rockyspeakquotes/rocky-thumbs-up-baby.mp3",gif:"Rockyimages/rockythumbsupanimation.apng"},
     {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-song.mp3",gif:"Rockyimages/Rocky-thrill1animation.apng"},
     {text:"🎵🎶🎵~!", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
-    {text:"Does Thinking Machine satisfy human friend curiousity, question?",sound:"OS_sounds/Rockyfoley/thrill3.mp3",gif:""},
-    {text:"Is bored? Not to worry! Rocky here for all needs :)", sound:"OS_sounds/Rockyfoley/warble2.mp3", gif:""},
-    {text:"*giggles cheerfully*  Yes, yes. Good good.",sound:"OS_sounds/Rockyfoley/quizitivewarble3.mp3", gif:""},
-    {text:"what Grace doing? Let Rocky see?", sound:"OS_sounds/Rockyfoley/thrill3.mp3", gif:""},
-    {text:"words of great encouragement", sound: "OS_sounds/Rockyspeakquotes/rocky-words-of-encouragement.mp3" , gif:""},
-    {text:"yes?",sound:"OS_sounds/Rockyspeakquotes/rocky-say-yes.mp3",gif:""},
+    {text:"Does Thinking Machine satisfy human friend curiousity, question?",sound:"OS_sounds/Rockyfoley/thrill3.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"Is bored? Not to worry! Rocky here for all needs :)", sound:"OS_sounds/Rockyfoley/warble2.mp3", gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"*giggles cheerfully*",sound:"OS_sounds/Rockyfoley/quizitivewarble3.mp3", gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"what Grace doing? Let Rocky see?", sound:"OS_sounds/Rockyfoley/thrill3.mp3", gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"words of great encouragement", sound: "OS_sounds/Rockyspeakquotes/rocky-words-of-encouragement.mp3" , gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"yes?",sound:"OS_sounds/Rockyspeakquotes/rocky-say-yes.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"fist my bump", sound:"OS_sounds/Rockyspeakquotes/fist-my-bump-made-with-Voicemod.mp3", gif:"Rockyimages/rocky-fistmybumpanimation.apng"},
-    {text:"yes, can hear. who are you talking to?", sound:"OS_sounds/Rockyspeakquotes/rocky-yes-can-hear.mp3", gif:""}
+    {text:"yes, can hear. who are you talking to?", sound:"OS_sounds/Rockyspeakquotes/rocky-yes-can-hear.mp3", gif:"Rockyimages/RockyIdleanimation.webp"}
 
 ]
 
@@ -101,13 +101,13 @@ const Rockyfoley = [
 const Rockyfidgets = [
     { name:"streching", gif:"Rockyimages/rockystrechfidget.apng", duration:2500},
     { name:"foot-tap", gif:"Rockyimages/rockyfoottapanimation.apng", duration:2500},
-    { name:"claw-tap", gif:"", duration:2500},
-    { name:"claw-tap2", gif:"", duration:2500},
-    { name:"stand-up-breifly", gif:"", duration:2500},
-    { name:"wave", gif:"", duration:2500},
-    { name:"shiftweight1", gif:"", duration:2500},
-    { name:"shiftweight2", gif:"", duration:2500},
-    {name:"lookup", gif:"", duration: 2500 },
+    { name:"claw-tap", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
+    { name:"claw-tap2", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
+    { name:"stand-up-breifly", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
+    { name:"wave", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
+    { name:"shiftweight1", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
+    { name:"shiftweight2", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
+    {name:"lookup", gif:"Rockyimages/RockyIdleanimation.webp", duration: 2500 },
 
 
 ]
