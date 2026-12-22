@@ -85,8 +85,31 @@
 
 
 
+#CAM1{
+    display:block;
+    position: absolute;
+    bottom: 15%;
+    right: 21%; 
 
+}
 
+#CAM2{
+    display:block;
+    position:absolute;
+    bottom: 64.5%;
+    right: 19%; 
+
+  
+}
+
+#CAM3{
+    display:block;
+    position: absolute;
+    bottom: 41%;
+    right: 21%; 
+   
+
+}
 
 
 
@@ -140,15 +163,12 @@
 
 
 #activecameravideo{
-    width:100%;
-    height:auto;
+    width: 100%;
+     height: 100%;
+      object-fit: cover;
+       display: block;
 }
 
-
-#activeCamVid{
-    width:100%;
-    height:auto;
-}
 
 
 .Aspect{
