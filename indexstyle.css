@@ -328,18 +328,33 @@ font-size: 10px;
 
 #MeWindow{
     height:335px;
-    width: 400px;
+    width: 490px;
 }
 
 #Gizmosleepy{
-     height:260px;
-    width: 260px;
-    background-image:url('applicationimages/MeWindowIcon.png');
+    height:480px;
+    width: 480px;
+    background-image:url('gizmosleepy.png');
     background-size:contain;
     background-repeat:no-repeat;
     background-position: center;
-    margin: 0 auto 12px auto;
+    margin: 0;
 }
+
+
+#GizmoThanku{
+
+    height:480px;
+    width: 480px;
+    background-image:url('gizmosleepy.png');
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position: center;
+    margin: 0;
+
+}
+
+
 #gameboard{
     border: 3px solid #04409a;
     background-color: #080d1a;
