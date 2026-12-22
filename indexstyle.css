@@ -340,6 +340,7 @@ font-size: 10px;
     background-repeat:no-repeat;
     background-position: center;
     margin-bottom: -6;
+    object-fit: cover;
 }
 
 
