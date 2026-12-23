@@ -5,7 +5,6 @@
 <head>
 
     <link rel="stylesheet" type="text/css" href="assess_shipstyle.css" />
-    <script src="Assess_Windows (Everything).js" defer></script>
    
 
 
@@ -20,7 +19,7 @@
 
         <img id="cockpitbg" src='assess_ship one/images/Cockpit veiw (animated).webp'>
 
-        <div id="back_to_OSBtn" style="text-align: center;padding:17px;width:17%; z-index:10;">
+        <div  id="back_to_OSBtn" style="text-align: center;padding:17px;width:17%; z-index:10;">
             <img src="assess_ship one/images/Back_to_OS_button.png" alt="Back_to_OS_button" style="display:block;width:100%;height:auto;" >
         </div>
 
@@ -86,12 +85,34 @@
 
        
         
-        <div id="windowinside" style=" display: flex; gap:14px; align-items: strech; height: auto; border-top: #ffffff solid 2px;">
+        <div id="windowinside" style=" display: flex; gap:14px; align-items: strech; height: auto; border-top:#1f3c6c solid 2px;">
 
-            <div id="blueprintscreen"style="flex:2.5; width:100%; height:auto;border: #ffffff solid 2px;">
-            
-                <img id="HailMaryMovblueprint" src="" alt="movieblueprintimage" style="min-width:0; width:60%; height:auto; display:absolute;">
-                <img id="HailMaryBookblueprint" src="assess_ship one/images/HailMaryship bookblueprint.png" alt="originalblueprintimage" style="display:absolute;min-width:0; width:60%; height:auto;">
+            <div id="blueprintscreen"style="flex:2.5; width:100%; height:auto; border:#1f3c6c solid 2px;">
+
+                <div id="holdtextboi" style=" align-items: center; justify-content: center; margin-bottom: 14px; padding:10px;">
+                    <span style="color:#ffffff;font-family: 'Hailmarytitle'; font-size:18px;"> Select a dot to inspect</span>
+                </div>
+                
+                    
+                <div id="bookimagestage" style="position:relative;width:100%;align-items: center; justify-content: center;">
+
+                    <img id="HailMaryBookblueprint" src="assess_ship one/images/HailMaryship bookblueprint.png" alt="originalblueprintimage" style="display:absolute;min-width:0; width:60%; height:auto;">
+
+                    <button class="blueprintbtn" id="cockpitbtn" onclick="explaincockpit()"></button>
+                    <button class="blueprintbtn" id="beatlesbtn"  onclick="explainbeatles()"></button>
+                    <button class="blueprintbtn" id="airlockbtn"  onclick="explainairlock()"></button>
+                    <button class="blueprintbtn" id="labbtn"  onclick="explainlab()"></button>
+                    <button class="blueprintbtn" id="dormitorybtn"  onclick="explaindormitory()"></button>
+                    <button class="blueprintbtn" id="cablebtn"  onclick="explaincable()"></button>
+                    <button class="blueprintbtn" id="storagebtn"  onclick="explainstorage()"></button>
+                    <button class="blueprintbtn" id="cablefarringbtn"  onclick="explaincablefarring()"></button>
+                    <button class="blueprintbtn" id="fueltanksbtn"  onclick="explainfueltanks()"></button>
+                    <button class="blueprintbtn" id="spindrivebtn"  onclick="explainspindrive()"></button>
+
+                </div>
+
+
+        
         
             </div>
 
@@ -100,9 +121,8 @@
             <div id="blueprintexplainationspace" style="flex:1.5; width:100%; height:auto;">
 
                <div style="position:relative; width:100%; padding:10px;">
-
                     <div id="blueprintpartname" style="background-color:#1f3c6c; min-height:15%;min-width:90px; width:fit-content;border-radius:8px;border-bottom-left-radius: 0%; border-bottom-right-radius: 0%; padding:6px">
-                         <span id="partname" style="color: #f1f5e1; font-family:'Hailmarytitle'; font-size:16px"> Cockpit </span>
+                         <span id="partname" style="color: #f1f5e1; font-family:'Hailmarytitle'; font-size:16px"> Section name. </span>
                     </div>
 
 
@@ -110,21 +130,17 @@
                     <div id="blueprintexplainationtextbox" style="background:#f1f5e1; border-radius:8px;border-top-left-radius: 0%; border: 2px solid #1f3c6c; min-width:0;max-width:65%;height:fit-content;padding:10px">
 
                         <div id="blueprintexplainationtext" style="font-family:'pixelsans';font-size:14px;color: #1f3c6c;">
-                                Grace cant fly, so rocky teaches him and guess what? brother still can't fly
+                            description for chosen sections will be displayed in this segment
 
                         </div>
                     </div>
-                
 
-                      <button class=""camerbtn id="Tobookref" onclick=> Next -> </button>
-
-
+                    <button class="camerbtn"id="blueexit" style="display:block;">Leave?</button>
 
                 </div>
             </div>
 
-
-
+           
         </div>
 
     </div>
@@ -160,14 +176,14 @@
                     <strong class="Aspect"> Minutes on Diagnostics:</strong> right now<br>
                 
 
-
+                    <button class="camerbtn"id="daigexit" style="display:block;">Exit</button>
 
 
                 </p>
                 
 
-
             </div>
+
             
         </div>
 
@@ -177,7 +193,7 @@
 
 
 
-
+<script src="Assess_Windows (Everything).js" defer></script>
 
 
 
