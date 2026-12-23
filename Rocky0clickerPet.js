@@ -78,7 +78,7 @@ const Rockyimages = [
     "Rockyimages/rockyangrystableanimationlooped.apng",
     "Rockyimages/rockycalminganimation.apng",
     "Rockyimages/Rocky-thrill1animation.apng",
-
+    "Rockyimages/rocky-fistmybumpanimation.apng",
 ]
 
 const Rockyfoley = [
