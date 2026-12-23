@@ -96,6 +96,9 @@ const Rockyfoley = [
     "OS_sounds/Rockyfoley/warble.mp3",
     "OS_sounds/Rockyfoley/warble4.mp3",
     "OS_sounds/Rockyfoley/warble5.mp3",
+    "OS_sounds/Rockyfoley/warble6.mp3",
+    "OS_sounds/Rockyfoley/sqek.mp3",
+    
 
 ]
 
