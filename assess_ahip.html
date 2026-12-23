@@ -58,7 +58,7 @@
             </div>
 
             <div id="shipschema" style="flex:1; width: 100%; height:auto;border: #ffffff solid 2px;">
-                <div style="position:relative; width:100%;">
+                <div style="position:relative; width:100%; padding-top:5px; padding-bottom:5px;">
 
                     <img src="assess_ship one/images/HailMaryCameraSchema.png" style="min-width:0; width:100%; height:auto; display:absolute;">
                     <button  class="camerbtn"id="CAM1" onclick=" changetoCAM1()"> Exterior Hull</button>
@@ -66,9 +66,7 @@
                     <button  class="camerbtn"id="CAM3" onclick=" changetoCAM3()"> Lab -></button>
 
 
-                <button id="backtocockpitBtn"s style="display:block;">
-                    Exit 
-                </button>
+                    <button class="camerbtn"id="backtocockpitBtn"s style="display:block;">Exit</button>
 
                 </div>
             </div>
@@ -86,20 +84,45 @@
 
     <div id="blueprintsWindow" >
 
-        Howdy! BLUEPRINTS BOI
+       
         
-        <div id="windowinside">
+        <div id="windowinside" style=" display: flex; gap:14px; align-items: strech; height: auto; border-top: #ffffff solid 2px;">
 
-            <div >
-                <span> Hail Mary</span>
+            <div id="blueprintscreen"style="flex:2.5; width:100%; height:auto;border: #ffffff solid 2px;">
+            
+                <img id="HailMaryMovblueprint" src="" alt="movieblueprintimage" style="min-width:0; width:60%; height:auto; display:absolute;">
+                <img id="HailMaryBookblueprint" src="assess_ship one/images/HailMaryship bookblueprint.png" alt="originalblueprintimage" style="display:absolute;min-width:0; width:60%; height:auto;">
+        
+            </div>
 
+
+
+            <div id="blueprintexplainationspace" style="flex:1.5; width:100%; height:auto;">
+
+               <div style="position:relative; width:100%; padding:10px;">
+
+                    <div id="blueprintpartname" style="background-color:#1f3c6c; min-height:15%;min-width:90px; width:fit-content;border-radius:8px;border-bottom-left-radius: 0%; border-bottom-right-radius: 0%; padding:6px">
+                         <span id="partname" style="color: #f1f5e1; font-family:'Hailmarytitle'; font-size:16px"> Cockpit </span>
+                    </div>
+
+
+
+                    <div id="blueprintexplainationtextbox" style="background:#f1f5e1; border-radius:8px;border-top-left-radius: 0%; border: 2px solid #1f3c6c; min-width:0;max-width:65%;height:fit-content;padding:10px">
+
+                        <div id="blueprintexplainationtext" style="font-family:'pixelsans';font-size:14px;color: #1f3c6c;">
+                                Grace cant fly, so rocky teaches him and guess what? brother still can't fly
+
+                        </div>
+                    </div>
                 
 
+                      <button class=""camerbtn id="Tobookref" onclick=> Next -> </button>
 
 
 
-
+                </div>
             </div>
+
 
 
         </div>
