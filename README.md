@@ -56,8 +56,7 @@ The page first opens up to the main stage, which is a nicely animated html featu
 
 The Cameras button tries to sell the illusion (which it does so very badly) of there being a very cool security system within Hail Mary, showing the ship schema with cool buttons to swap the camera veiws, which is just my animations of various rooms swapped around using java and html. Currently, there is only the Exterior, Don't Go Crazy Room and Lab entrance (to which hopefully there will be more, but animating and colouring everything takes SOOO DAMN LONG).
 
-The Diagnostics, just shows a few values and general information about hail mary and also features the crew's names, which divert to yet again another html with some cool stuff (which might not be guaranteed, becuase again time crunch and this stuff takes way too long)
-
+The Diagnostics, just shows a few values and general information about Hail Mary(Of course, i can't vouch for 100% accuracy, take it with a grain if salt for any hard-core fans) and also features the crew's names, which open to their own htmls, each displaying a formative quote, a center image and a return button. 
 
 
 
