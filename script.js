@@ -160,7 +160,9 @@ var SelectedIcon = undefined
   function initialiseIcon(name){
   var icon = document.querySelector("#" + name + "Icon")
   var window = document.querySelector("#"+ name +"Window")
-  icon.addEventListener("click",() => handleIconTap(icon, window));
+  icon.addEventListener("click",() =>{
+    handleIconTap(icon, window)
+  });
 }
 
 
