@@ -147,6 +147,11 @@ font-size: 10px;
     flex-shrink: 0;
 }
 
+#gramaphoneWindow{
+    height:67%;
+    width:30%;
+}
+
 .appIconimage {
     width:59px;
     height:59px;
