@@ -9,6 +9,7 @@ const radio =[
 ]
 
 
-function picksong(){
+function stopsong(){
+    
     
 }

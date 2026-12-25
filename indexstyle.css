@@ -152,6 +152,16 @@ font-size: 10px;
     width:30%;
 }
 
+#controlStage{
+    height:20%;
+    width: 80%;
+    border-radius: 8px;
+    border: #417aa0 solid 2px;
+}
+
+
+
+
 .appIconimage {
     width:59px;
     height:59px;
