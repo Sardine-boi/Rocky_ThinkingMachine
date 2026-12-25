@@ -1,5 +1,8 @@
 
-const vinyl_image = document.getElementById("")
+const vinylimage = document.getElementById("vinylDisk_img");
+const songtitle = document.getElementById("track_title");
+const play_backslider= document.getElementById("playback_slider");
+let currentradioindex = 0;
 const radio =[
     {vinyl_image:"", track_title:" Amaze Amaze Amaze (Fist My Bump)", track_src:"OS_sounds/Other music/Amaze Amaze Amaze (Fist My Bump) ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
     {vinyl_image:"", track_title:"Learning To Communicate", track_src:"OS_sounds/Other music/Daniel Pemberton - Learning To Communicate ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
@@ -11,5 +14,40 @@ const radio =[
     {vinyl_image:"", track_title:"", track_src:""},
     {vinyl_image:"", track_title:"", track_src:""},
     {vinyl_image:"", track_title:"", track_src:""},
-]
+];
+
+const playpausebutton = document.getElementById("playbutton");
+const nextbutton = document.getElementById("nextbutton");
+const prevbutton = document.getElementById("previousbutton");
+updatesong();
+
+const audio = document.createElement("audio");
+
+prevbutton.addEventListener("click",function(){
+    if(currentradioindex == 0){
+        return;
+    }
+    currentradioindex--;
+    updatesong()
+})
+
+nextbutton.addEventListener("click",function(){
+    if(currentradioindex == radio.length-1){
+        return;
+    }
+    currentradioindex++;
+    updatesong()
+})
+
+playpausebutton.addEventListener("click",function(){
+
+})
+
+
+function updatesong(){
+    const track = radio[currentradioindex];
+    vinylimage.src = track.vinyl_image;
+    songtitle.innerText= track.track_title;
+
+}
 
