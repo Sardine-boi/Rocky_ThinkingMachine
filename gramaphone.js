@@ -4,7 +4,7 @@ const songtitle = document.getElementById("track_title");
 const play_backslider= document.getElementById("playback_slider");
 let currentradioindex = 0;
 const radio =[
-    {vinyl_image:"", track_title:" Amaze Amaze Amaze (Fist My Bump)", track_src:"OS_sounds/Other music/Amaze Amaze Amaze (Fist My Bump) ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
+    {vinyl_image:"", track_title:" Amaze Amaze Amaze, Fist My Bump", track_src:"OS_sounds/Other music/Amaze Amaze Amaze (Fist My Bump) ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
     {vinyl_image:"", track_title:"Learning To Communicate", track_src:"OS_sounds/Other music/Daniel Pemberton - Learning To Communicate ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
     {vinyl_image:"", track_title:" Rocky Moves In", track_src:"OS_sounds/Other music/Daniel Pemberton - Rocky Moves In ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
     {vinyl_image:"", track_title:"The Message", track_src:"OS_sounds/Other music/Daniel Pemberton - The Message  ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
