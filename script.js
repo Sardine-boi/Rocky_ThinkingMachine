@@ -89,6 +89,10 @@ welcomeScreenOpen.addEventListener("click", function() {
       LaikaAud.pause()
       Laikabtn.textContent="Lullaby for Laika"
     }
+
+    if(element.id == "gramaphoneWindow"){
+      audio.pause()
+    }
   }
 
   function openWindow(element) {
