@@ -67,7 +67,7 @@ function updatesong(){
 
 
 function moveslider(){
-    play_backslider.value = audio.currentTime
+    play_backslider.value = audio.currentTime;
 
 }
 
