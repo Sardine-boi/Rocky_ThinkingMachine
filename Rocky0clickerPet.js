@@ -72,13 +72,13 @@ const Rockyimages = [
     'Rockyimages/rockystrechanimation.apng',
     'Rockyimages/rockystrechfidget.apng',
     'Rockyimages/rockythumbsupanimation.apng',
-    "Rockyimages/rockyfoottapanimation.apng",
+    'Rockyimages/rockyfoottapanimation.apng',
     'Rockyimages/Rockyfallingasleepanim.apng',
-    "Rockyimages/rockysurpriseangryanimation.apng",
-    "Rockyimages/rockyangrystableanimationlooped.apng",
-    "Rockyimages/rockycalminganimation.apng",
-    "Rockyimages/Rocky-thrill1animation.apng",
-    "Rockyimages/rocky-fistmybumpanimation.apng",
+    'Rockyimages/rockysurpriseangryanimation.apng',
+    'Rockyimages/rockyangrystableanimationlooped.apng',
+    'Rockyimages/rockycalminganimation.apng',
+    'Rockyimages/Rocky-thrill1animation.apng',
+    'Rockyimages/rocky-fistmybumpanimation.apng',
 ]
 
 const Rockyfoley = [
