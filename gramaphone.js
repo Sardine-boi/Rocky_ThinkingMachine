@@ -57,5 +57,18 @@ function updatesong(){
     songtitle.innerText= track.track_title;
     audio.src= track.track_src;
 
+    audio.onloadedmetadata = function(){
+        play_backslider.value = 0;
+        play_backslider.max = audio.duration;
+
+
+    }
 }
 
+
+function moveslider(){
+    play_backslider.value = audio.currentTime
+
+}
+
+setInterval(moveslider(), 1000);
