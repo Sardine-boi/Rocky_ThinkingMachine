@@ -74,4 +74,4 @@ function moveslider(){
 
 }
 
-setInterval(moveslider(), 1000);
+setInterval(moveslider, 1000);
