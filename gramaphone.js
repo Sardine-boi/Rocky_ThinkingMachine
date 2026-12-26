@@ -8,7 +8,7 @@ const radio =[
     {vinyl_image:"", track_title:"Learning To Communicate", track_src:"OS_sounds/Other music/Daniel Pemberton - Learning To Communicate ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
     {vinyl_image:"", track_title:" Rocky Moves In", track_src:"OS_sounds/Other music/Daniel Pemberton - Rocky Moves In ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
     {vinyl_image:"", track_title:"The Message", track_src:"OS_sounds/Other music/Daniel Pemberton - The Message  ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
-    {vinyl_image:"", track_title:"Rocky Moves In", track_src:"OS_sounds/Other music/Daniel Pemberton - Rocky Moves In ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
+    {vinyl_image:"", track_title:"", track_src:""},
     {vinyl_image:"", track_title:"Visuals", track_src:"OS_sounds/Other music/Visuals - Project Hail Mary (4K IMAX) - Cinema Visuals.mp3"},
     {vinyl_image:"", track_title:"Beleive in the Hail Mary", track_src:"OS_sounds/Other music/Daniel Pemberton - Believe in the Hail Mary ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
     {vinyl_image:"", track_title:"", track_src:""},
@@ -19,9 +19,10 @@ const radio =[
 const playpausebutton = document.getElementById("playbutton");
 const nextbutton = document.getElementById("nextbutton");
 const prevbutton = document.getElementById("previousbutton");
-updatesong();
 
 const audio = document.createElement("audio");
+
+updatesong();
 
 prevbutton.addEventListener("click",function(){
     if(currentradioindex == 0){
@@ -40,14 +41,21 @@ nextbutton.addEventListener("click",function(){
 })
 
 playpausebutton.addEventListener("click",function(){
+    if(!audio.paused){
+        audio.pause();
+    }
+    else{
+        audio.play();
 
-})
+    }
+});
 
 
 function updatesong(){
     const track = radio[currentradioindex];
     vinylimage.src = track.vinyl_image;
     songtitle.innerText= track.track_title;
+    audio.src= track.track_src;
 
 }
 
