@@ -158,9 +158,10 @@ font-size: 10px;
     width: 80%;
     border-radius: 8px;
     border: #417aa0 solid 2px;
-     display:flex;
+    display:flex;
+    flex-direction:column;
     align-items: center;
-    margin-top: 20px;
+    margin-top: 10px;
 
 }
 
@@ -177,7 +178,7 @@ font-size: 10px;
 }
 
 #playback_slider::-webkit-slider-thumb{
-     -webkit-appearance: none;
+    -webkit-appearance: none;
     -moz-appearance: none;
     appearance: none;
     width:36px;
@@ -194,8 +195,8 @@ font-size: 10px;
 }
 
 #previousbutton{
-    width:24px;
-    height:24px;
+    width:20px;
+    height:20px;
     background-image: url("applicationimages/Hailmaryemblemwelcomewindowimg.png");
     background-size:contain;
     background-position: center;
@@ -205,8 +206,8 @@ font-size: 10px;
 }
 
 #playbutton{
-    width:24px;
-    height:24px;
+    width:20px;
+    height:20px;
     background-image: url("applicationimages/Hailmaryemblemwelcomewindowimg.png");
     background-size:contain;
     background-position: center;
@@ -215,8 +216,8 @@ font-size: 10px;
 }
 
 #nextbutton{
-    width:24px;
-    height:24px;
+    width:20px;
+    height:20px;
     background-image: url("applicationimages/Hailmaryemblemwelcomewindowimg.png");
     background-size:contain;
     background-position: center;
