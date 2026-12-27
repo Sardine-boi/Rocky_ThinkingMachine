@@ -43,9 +43,11 @@ nextbutton.addEventListener("click",function(){
 playpausebutton.addEventListener("click",function(){
     if(!audio.paused){
         audio.pause();
+        playpausebutton.src="applicationimages/play_pausebutton(pause).png"
     }
     else{
         audio.play();
+        playpausebutton.src="applicationimages/play_pausebutton(play).png"
 
     }
 });
