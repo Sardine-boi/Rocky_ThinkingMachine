@@ -158,27 +158,40 @@ font-size: 10px;
     width: 80%;
     border-radius: 8px;
     border: #417aa0 solid 2px;
+     display:flex;
+    align-items: center;
+    margin-top: 20px;
+
 }
 
 #playback_slider{
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width:85%;
+    height:10%;
+    background-color:#ea2222;
+    border-radius:4px;
+    margin-top:10px;
 
+}
+
+#playback_slider::-webkit-slider-thumb{
+     -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width:36px;
+    height:36px;
+    background-image: url("");
+    background-size:contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    
 }
 
 #vinylDisk_img{
 
 }
-
-
-#buttonstage{
-    display:flex;
-    align-items: center;
-    margin-top: 20px;
-}
-
-#buttonstage i{
-    padding:10px
-}
-
 
 #previousbutton{
 
