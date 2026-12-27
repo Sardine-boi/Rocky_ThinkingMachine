@@ -154,7 +154,7 @@ font-size: 10px;
 }
 
 #controlStage{
-    height:60px;
+    height:fit-content;
     width: 80%;
     border-radius: 8px;
     border: #417aa0 solid 2px;
@@ -173,6 +173,7 @@ font-size: 10px;
     height:5px;
     background-color:#ea2222;
     border-radius:4px;
+    margin-top:20px;
     
 
 }
