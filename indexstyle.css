@@ -172,6 +172,12 @@ font-size: 10px;
 
 }
 
+#buttonstage{
+    display:flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
 
 #playbutton{
 
