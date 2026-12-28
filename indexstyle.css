@@ -249,6 +249,9 @@ font-size: 10px;
     height: 100vh;
     background-size: 100% 100%;
     background-repeat: no-repeat;
+    pointer-events:none;
+    z-index:1;
+    
    
 }
 
@@ -286,6 +289,7 @@ font-size: 10px;
     max-width:360 px;
     aspect-ratio: 1/1;
     pointer-events:none;
+    z-index:2;
 }
 
 #rocky-pet{
@@ -306,6 +310,7 @@ font-size: 10px;
 #rocky-pet-hitbox{
     
     cursor:pointer;
+    pointer-events:auto;
     position: absolute;
     top: 42%;  
     bottom:15%;
