@@ -136,12 +136,12 @@ function PlayRockyfoley(vol = 0.45){
  function assessbackgroundfidget(){
 
     if(rockycurrentstate !== "sitidle") return;
+    
 
     let roll = Math.floor(Math.random() *100)
 
     if(roll < 35){
     const index = Math.floor(Math.random()* Rockyfidgets.length);
-    //const duration = Math.floor(Math.random()*duration);
     const chosen = Rockyfidgets[index];
     rockycurrentstate = "fidgeting";
 
@@ -214,7 +214,7 @@ function clickRocky(){
     if (rockycurrentstate == "sitidle") {
         let roll = Math.random() 
 
-        if (roll > 0.6){
+        if (roll > 0.8){
             showRockyreactions();
             resetfatiguetimer();
         }
