@@ -80,8 +80,8 @@
 }
 
 #SnakeWindow{
-    height: 54%;
-    width: 35%;
+    height: 65%;
+    width: 23%;
 }
 
 
@@ -102,8 +102,8 @@
 }
 
 #FunfactWindow{
-    height:45%;
-    width:45%;
+    height:53%;
+    width:30%;
 
 }
 
@@ -159,15 +159,8 @@
    border: 1px solid #666666 ;
    padding: 22px 18px ;
    margin: 18px 0px;
-   font-weight: bold;
-   font-size:19px;
 }
 
-#funfactboxinsidetext{
-color: white;
-font-size: 10px;
-
-}
 
 #nextfactbutton {
     background: #1a1a1a; 
