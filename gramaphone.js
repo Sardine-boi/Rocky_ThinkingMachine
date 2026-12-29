@@ -29,6 +29,7 @@ prevbutton.addEventListener("click",function(){
     }
     currentradioindex--;
     updatesong()
+    vinylimage.classList.remove("spinning");
 })
 
 nextbutton.addEventListener("click",function(){
@@ -37,16 +38,20 @@ nextbutton.addEventListener("click",function(){
     }
     currentradioindex++;
     updatesong()
+    vinylimage.classList.remove("spinning");
 })
 
 playpausebutton.addEventListener("click",function(){
     if(!audio.paused){
         audio.pause();
         playpausebutton.src="applicationimages/play_pausebutton(play).png";
+        vinylimage.classList.remove("spinning");
+        
     }
     else{
         audio.play();
         playpausebutton.src="applicationimages/play_pausebutton(pause).png";
+        vinylimage.classList.add("spinning");
 
     }
 });

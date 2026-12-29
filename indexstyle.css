@@ -193,12 +193,16 @@ font-size: 10px;
     
 }
 
-#spinning{
-animation: spinning;
+.spinning{
+animation: spindisc 23s linear infinite;
 }
 
-@keyframes spinning{
-    
+@keyframes spindisc{
+    from{transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
 }
 
 
