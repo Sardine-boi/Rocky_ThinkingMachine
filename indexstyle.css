@@ -111,15 +111,17 @@
 
 .selected:hover{
 
+    animation: jiggle 0.5s ease;
+    cursor:pointer;
 
 }
 
 @keyframes jiggle{
-    0%{transform:rotate(-5deg)}
-    25%{transform:rotate(-5deg)}
-    50%{transform:rotate(-5deg)}
-    75%{transform:rotate(-5deg)}
-    100%{transform:rotate(-5deg)}
+    0%{transform:rotate(0deg),scale(1.10)}
+    25%{transform:rotate(-5deg),scale(1.10)}
+    50%{transform:rotate(-3deg),scale(1.10)}
+    75%{transform:rotate(-5deg),scale(1.10)}
+    100%{transform:rotate(-0deg),scale(1.10)}
 }
 
 
