@@ -25,7 +25,7 @@ updatesong();
 
 prevbutton.addEventListener("click",function(){
     if(currentradioindex == 0){
-        return;
+        currentradioindex = radio.length-1;
     }
     currentradioindex--;
     updatesong()
@@ -34,7 +34,8 @@ prevbutton.addEventListener("click",function(){
 
 nextbutton.addEventListener("click",function(){
     if(currentradioindex == radio.length-1){
-        return;
+        currentradioindex = 0;
+        
     }
     currentradioindex++;
     updatesong()
