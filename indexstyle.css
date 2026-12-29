@@ -193,9 +193,14 @@ font-size: 10px;
     
 }
 
-#vinylDisk_img{
-
+#spinning{
+animation: spinning;
 }
+
+@keyframes spinning{
+    
+}
+
 
 #previousbutton{
     width:24px;
