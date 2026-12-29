@@ -267,13 +267,18 @@ animation: spindisc 23s linear infinite;
 /*  animating the stars and the computer floating :33 */
 
 #starlights {
+    position:relative;
+    left: 10% ;
+    top: 10% ;
     animation: pulseStars 4s ease-in-out infinite;
-     will-change: opacity;
+    will-change: opacity;
+    z-index:2;
 }
 
 #computer {
     animation: floatCompy 6s ease-in-out infinite;
-     will-change: transform;
+    will-change: transform;
+    z-index:2;
 
 }
 
@@ -298,7 +303,7 @@ animation: spindisc 23s linear infinite;
     max-width:360 px;
     aspect-ratio: 1/1;
     pointer-events:none;
-    z-index:2;
+    z-index:3;
 }
 
 #rocky-pet{

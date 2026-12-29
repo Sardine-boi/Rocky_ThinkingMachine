@@ -29,7 +29,7 @@ prevbutton.addEventListener("click",function(){
     }
     currentradioindex--;
     updatesong()
-    vinylimage.classList.remove("spinning");
+   
 })
 
 nextbutton.addEventListener("click",function(){
@@ -38,7 +38,7 @@ nextbutton.addEventListener("click",function(){
     }
     currentradioindex++;
     updatesong()
-    vinylimage.classList.remove("spinning");
+    
 })
 
 playpausebutton.addEventListener("click",function(){
@@ -62,6 +62,8 @@ function updatesong(){
     vinylimage.src = track.vinyl_image;
     songtitle.innerText= track.track_title;
     audio.src= track.track_src;
+   
+        
 
     audio.onloadedmetadata = function(){
         play_backslider.value = 0;
@@ -81,3 +83,14 @@ function moveslider(){
 }
 
 setInterval(moveslider, 1000);
+
+audio.addEventListener("ended",()=>{
+    if(currentradioindex == radio.length-1){
+     currentradioindex = 0;
+    }
+    else{
+        currentradioindex++;
+    }
+     updatesong();
+     audio.play();
+})
