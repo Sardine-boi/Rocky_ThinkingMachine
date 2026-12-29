@@ -109,6 +109,20 @@
 
 /* End of windwoS :3 */
 
+.selected:hover{
+
+
+}
+
+@keyframes jiggle{
+    0%{transform:rotate(-5deg)}
+    25%{transform:rotate(-5deg)}
+    50%{transform:rotate(-5deg)}
+    75%{transform:rotate(-5deg)}
+    100%{transform:rotate(-5deg)}
+}
+
+
 .windowinside{
     padding:10px;
     flex: 1;
