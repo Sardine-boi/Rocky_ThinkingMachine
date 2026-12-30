@@ -117,13 +117,30 @@
 
 }
 
+#Assess_ShipIcon:hover{
+    animation: shipjiggle 0.5s ease;
+    cursor:pointer;
+}
+
+
+@keyframes shipjiggle{
+      0%{transform:rotate(0deg)}
+    25%{transform:rotate(-5deg)}
+    50%{transform:rotate(-3deg)}
+    75%{transform:rotate(-5deg)}
+    100%{transform:rotate(-0deg)}
+    to{scale:1.2;}
+
+}
+
+
 @keyframes jiggle{
     0%{transform:rotate(0deg)}
     25%{transform:rotate(-5deg)}
     50%{transform:rotate(-3deg)}
     75%{transform:rotate(-5deg)}
     100%{transform:rotate(-0deg)}
-    to{scale:1.40;}
+    to{scale:1.35;}
 }
 
 
