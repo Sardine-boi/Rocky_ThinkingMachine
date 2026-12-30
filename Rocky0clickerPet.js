@@ -214,7 +214,7 @@ function clickRocky(){
     if (rockycurrentstate == "sitidle") {
         let roll = Math.random() 
 
-        if (roll > 0.8){
+        if (roll > 0.7){
             showRockyreactions();
             resetfatiguetimer();
         }
