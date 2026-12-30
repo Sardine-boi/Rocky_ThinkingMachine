@@ -80,7 +80,7 @@
 }
 
 #SnakeWindow{
-    height: 65%;
+    height: 59%;
     width: 23%;
 }
 
@@ -595,49 +595,29 @@ animation: spindisc 23s linear infinite;
     height: auto;
 }
 
-/*#OutsideHullCAMWindow{
-    display:block;
-    height:360px ;
-    width:600px;
-    margin: 0;
-    padding:0;
-   
-
-}
-#OutsideCam{
-
-     display: block;
-  width: 100%;
-  max-width: 600px;
-  height: auto;
-  margin: 0 auto;
-    
-}
-
-#camerawindowinside{
-     padding:0;
-     width: fit-content;
-     height: fit-content;
-}
-
-*/
-
-
-
-
-
 
 
 
 
 #resetbutton{
- border: solid #04409a;
-   
-
+    position:fixed;
+    width:60px;
+    height: fit-content;
+    background-color:#000;
+    color:#ffffff;
+    font-family:'pixelsans';
+    font-size: 12px;
+    border:#ffffff solid 2px;
+    right:2%;
+    top:10.2%;
 }
-
 #score{
-
-     border: solid #04409a;
-    
+    width:60px;
+    height: fit-content;
+    background-color:#000;
+    color:#ffffff;
+    font-family:'pixelsans';
+    font-size: 12px;
+    border:#ffffff solid 2px;
+ 
 }
