@@ -30,11 +30,6 @@
     100%{transform:rotate(0deg)};
 }
 
-
-
-#back_to_OSBtn:hover{
-    animation: jiggle 0.25 ease-in-out infinite;
-}
 .windowinside{
     padding:10px;
     flex: 1;
@@ -138,11 +133,11 @@
 }
 
 #Goback_to_cockpitbtn:hover{
-    display:block;
+   animation: jiggle 0.25 ease-in-out infinite;
 }
 .camerbtn:hover{
     transform: scale(1.1);
-    cursor:pointer
+   
 }
 
 #activecameravideo{
@@ -196,14 +191,14 @@
     width:3px; 
     height:14px;
     z-index:10;
-    cursor:pointer;
+    
     
 }
 
 .blueprintbtn:hover{
     transform: scale(1.3);
   box-shadow: 0 0 10px #70bde6;
-  cursor: pointer
+ 
 }
 
 #cockpitbtn{
@@ -356,62 +351,25 @@ body *,
     cursor:url("customCursorimgnormal48px.png") 4 4,auto;
 }
 
-[id="desktop shortcuts"]{
-    pointer-events:none;
-}
 
-[id="desktop shortcuts"] > .selected{
-    pointer-events:auto;
-}
-
-
-button,
-a,
-.closebutton,
+.camerbtn,
+.camerbtn *,
 .blueprintbtn,
-.selected,
-.selected *,
-.appIconimage,
-[id$="Icon"],
-#rocky-pet-hitbox,
-#rocky-pet-hitbox *,
-#playbutton,
-#previousbutton,
-#nextbutton,
-#nextfactbutton,
-#playback_slider,
-#playback_slider::-webkit-slider-thumb,
+#back_to_OSBtn,
+#blueprintsIcon,
+#DiagnosticsIcon,
+#camerasIcon,
+#back_to_OSBtn *,
+#blueprintsIcon *,
+#DiagnosticsIcon *,
+#camerasIcon *,
+#crewlineup,
+#crewlineup *,
 [id$="button"],
 [onclick]{
     cursor:url("customCursorimg48px.png") 4 4,pointer;
 }
 
-#top button,
-#top button *,
-#top a,
-#top a *,
-#top [onclick],
-#top [onclick] *,
-#top .selected,
-#top .selected *,
-#top [id$="Icon"],
-#top [id$="Icon"] *,
-#bottombar button,
-#bottombar button *,
-#bottombar a,
-#bottombar a *,
-#bottombar [onclick],
-#bottombar [onclick] *,
-#bottombar .selected,
-#bottombar .selected *,
-#bottombar .closebutton,
-#bottombar .closebutton *,
-#bottombar [id$="Icon"],
-#bottombar [id$="Icon"] *,
-#bottombar [id$="button"],
-#bottombar [id$="button"] *{
-    cursor:url("customCursorimg48px.png") 4 4,pointer;
-}
 
 .windowheader {
   cursor: url("customCursorimg64px.png") 4 4,auto;
