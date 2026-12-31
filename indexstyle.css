@@ -639,6 +639,7 @@ animation: spindisc 23s linear infinite;
 
 
 body,
+body *,
 #controlStage,
 #controlStage *,
 #top,
@@ -646,7 +647,15 @@ body,
 #bottombar,
 #bottombar *,
 [onclick]{
-    cursor:url("customCursorimgbigger.png") 0 0,not-allowed;
+    cursor:url("customCursorimgnormal48px.png") 4 4,auto;
+}
+
+[id="desktop shortcuts"]{
+    pointer-events:none;
+}
+
+[id="desktop shortcuts"] > .selected{
+    pointer-events:auto;
 }
 
 
@@ -657,20 +666,54 @@ a,
 .selected,
 .selected *,
 .appIconimage,
+[id$="Icon"],
 #rocky-pet-hitbox,
 #rocky-pet-hitbox *,
 #playbutton,
 #previousbutton,
 #nextbutton,
-#DesktopApps,
-#DesktopApps *,
+#nextfactbutton,
+#playback_slider,
 #playback_slider::-webkit-slider-thumb,
+[id$="button"],
 [onclick]{
-    cursor:url("customCursorimgbiggerpointer.png") 0 0,not-allowed;
+    cursor:url("customCursorimg48px.png") 4 4,pointer;
 }
 
+#top button,
+#top button *,
+#top a,
+#top a *,
+#top [onclick],
+#top [onclick] *,
+#top .selected,
+#top .selected *,
+#top [id$="Icon"],
+#top [id$="Icon"] *,
+#bottombar button,
+#bottombar button *,
+#bottombar a,
+#bottombar a *,
+#bottombar [onclick],
+#bottombar [onclick] *,
+#bottombar .selected,
+#bottombar .selected *,
+#bottombar .closebutton,
+#bottombar .closebutton *,
+#bottombar [id$="Icon"],
+#bottombar [id$="Icon"] *,
+#bottombar [id$="button"],
+#bottombar [id$="button"] *{
+    cursor:url("customCursorimg48px.png") 4 4,pointer;
+}
+
+.windowheader {
+  cursor: url("customCursorimg64px.png") 4 4,auto;
+}
 
 
 .windowheader {
-  cursor: url("customCursorimgbigger.png") 0 0,not-allowed;
+  cursor: url("customCursorimgnormal48px.png") 4 4,move;
 }
+
+

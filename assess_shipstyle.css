@@ -340,3 +340,86 @@
     gap: 24px;
     margin-bottom: 12px;
 }
+
+
+
+
+body,
+body *,
+#controlStage,
+#controlStage *,
+#top,
+#top *,
+#bottombar,
+#bottombar *,
+[onclick]{
+    cursor:url("customCursorimgnormal48px.png") 4 4,auto;
+}
+
+[id="desktop shortcuts"]{
+    pointer-events:none;
+}
+
+[id="desktop shortcuts"] > .selected{
+    pointer-events:auto;
+}
+
+
+button,
+a,
+.closebutton,
+.blueprintbtn,
+.selected,
+.selected *,
+.appIconimage,
+[id$="Icon"],
+#rocky-pet-hitbox,
+#rocky-pet-hitbox *,
+#playbutton,
+#previousbutton,
+#nextbutton,
+#nextfactbutton,
+#playback_slider,
+#playback_slider::-webkit-slider-thumb,
+[id$="button"],
+[onclick]{
+    cursor:url("customCursorimg48px.png") 4 4,pointer;
+}
+
+#top button,
+#top button *,
+#top a,
+#top a *,
+#top [onclick],
+#top [onclick] *,
+#top .selected,
+#top .selected *,
+#top [id$="Icon"],
+#top [id$="Icon"] *,
+#bottombar button,
+#bottombar button *,
+#bottombar a,
+#bottombar a *,
+#bottombar [onclick],
+#bottombar [onclick] *,
+#bottombar .selected,
+#bottombar .selected *,
+#bottombar .closebutton,
+#bottombar .closebutton *,
+#bottombar [id$="Icon"],
+#bottombar [id$="Icon"] *,
+#bottombar [id$="button"],
+#bottombar [id$="button"] *{
+    cursor:url("customCursorimg48px.png") 4 4,pointer;
+}
+
+.windowheader {
+  cursor: url("customCursorimg64px.png") 4 4,auto;
+}
+
+
+.windowheader {
+  cursor: url("customCursorimgnormal48px.png") 4 4,move;
+}
+
+
