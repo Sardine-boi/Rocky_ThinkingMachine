@@ -140,7 +140,7 @@ function changetoCAM3(){
 function explainbeatles(){
     
     partname.textContent=" The Beatles "
-    partdescription.textContent="Simmilar to the book, The Beatles are a quad of un-maned, mini-spaceships with their sole purpose to relay information and the potential cure for the astrophage dillemma. They are situated at the topmost level of the ship, stored on the exterior hull at the tip of the spacecraft as oppossed to movie, which the Beatles are shown stored in the cargo bay."
+    partdescription.textContent="Simmilar to the movie, The Beatles are a quad of un-maned, mini-spaceships with their sole purpose to relay information and the potential cure for the astrophage dillemma. They are situated at the topmost level of the ship, stored on the exterior hull at the tip of the spacecraft as oppossed to movie, which the Beatles are shown stored in the cargo bay."
 }
 
 function explaincockpit(){
