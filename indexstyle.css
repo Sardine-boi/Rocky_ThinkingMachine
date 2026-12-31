@@ -127,14 +127,14 @@
 .selected:hover{
 
     animation: jiggle 0.5s ease;
-    cursor:pointer;
+   
     
 
 }
 
 #Assess_ShipIcon:hover{
     animation: shipjiggle 0.5s ease;
-    cursor:pointer;
+    
 }
 
 
@@ -635,4 +635,42 @@ animation: spindisc 23s linear infinite;
     font-size: 12px;
     border:#ffffff solid 2px;
  
+}
+
+
+body,
+#controlStage,
+#controlStage *,
+#top,
+#top *,
+#bottombar,
+#bottombar *,
+[onclick]{
+    cursor:url("customCursorimgbigger.png") 0 0,auto !important;
+}
+
+
+button,
+a,
+.closebutton,
+.blueprintbtn,
+.selected,
+.selected *,
+.appIconimage,
+#rocky-pet-hitbox,
+#rocky-pet-hitbox *,
+#playbutton,
+#previousbutton,
+#nextbutton,
+#DesktopApps,
+#DesktopApps *,
+#playback_slider::-webkit-slider-thumb,
+[onclick]{
+    cursor:url("customCursorimgbiggerpointer.png") 0 0,pointer !important;
+}
+
+
+
+.windowheader {
+  cursor: url("customCursorimgbigger.png") 0 0, move !important;
 }
