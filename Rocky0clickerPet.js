@@ -49,8 +49,8 @@ let isreactionrunning= false
 
 const Rockyreactions = [
     {text:"♪ Amaze! Amaze! Amaze! ♪", sound:"OS_sounds/Rockyspeakquotes/rocky-amaze-amaze-amaze.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
-    {text:"Hello Grace friend ♪", sound:"OS_sounds/Rockyspeakquotes/hello-grace-friend.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
-    {text:"Hi Grace!", sound:"OS_sounds/Rockyspeakquotes/hi-grace.mp3", gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"Hello Grace friend ♪", sound:"OS_sounds/Rockyspeakquotes/hello-grace-friend.mp3",gif:"Rockyimages/rockyhigraceanimation.apng"},
+    {text:"Hi Grace!", sound:"OS_sounds/Rockyspeakquotes/hi-grace.mp3", gif:"Rockyimages/rockyhigraceanimation.apng"},
     {text:"Thumbs up baby!", sound:"OS_sounds/Rockyspeakquotes/rocky-thumbs-up-baby.mp3",gif:"Rockyimages/rockythumbsupanimation.apng"},
     {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-song.mp3",gif:"Rockyimages/Rocky-thrill1animation.apng"},
     {text:"🎵🎶🎵~!", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
@@ -79,6 +79,7 @@ const Rockyimages = [
     'Rockyimages/rockycalminganimation.apng',
     'Rockyimages/Rocky-thrill1animation.apng',
     'Rockyimages/rocky-fistmybumpanimation.apng',
+    'Rockyimages/rockyhigraceanimation.apng',
 ]
 
 const Rockyfoley = [
