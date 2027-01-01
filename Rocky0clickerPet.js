@@ -50,7 +50,7 @@ let isreactionrunning= false
 const Rockyreactions = [
     {text:"♪ Amaze! Amaze! Amaze! ♪", sound:"OS_sounds/Rockyspeakquotes/rocky-amaze-amaze-amaze.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"Hello Grace friend ♪", sound:"OS_sounds/Rockyspeakquotes/hello-grace-friend.mp3",gif:"Rockyimages/rockyhigraceanimation.apng"},
-    {text:"Hi Grace!", sound:"OS_sounds/Rockyspeakquotes/hi-grace.mp3", gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"Hi Grace!", sound:"OS_sounds/Rockyspeakquotes/hi-grace.mp3", gif:"Rockyimages/rockyhigraceanimation.apng"},
     {text:"Thumbs up baby!", sound:"OS_sounds/Rockyspeakquotes/rocky-thumbs-up-baby.mp3",gif:"Rockyimages/rockythumbsupanimation.apng"},
     {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-song.mp3",gif:"Rockyimages/Rocky-thrill1animation.apng"},
     {text:"🎵🎶🎵~!", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
@@ -152,8 +152,8 @@ function PlayRockyfoley(vol = 0.45){
 
    setTimeout(function (){
      if (rockycurrentstate == "fidgeting"){
+        audio.pause();
         changerockystate("sitidle")
-        audio.pause()
      }
    },2500);
 
@@ -189,15 +189,14 @@ function rockysquish(){
 
 
 function clickRocky(){
-    
   if (rockycurrentstate === "greeting") return;
   if (rockycurrentstate === "angry") return;
   if (rockycurrentstate === "reacting") return;
   if (rockycurrentstate === "wakingup") return;
   if (rockycurrentstate === "fallingasleep") return;
   if (rockycurrentstate === "fidgeting"){
-    changerockystate("beingclicked");
-    audio.pause()
+    changerockystate("sitidle")
+    Audio.puase
   }
 
     if (rockycurrentstate === "sleeping"){
@@ -213,12 +212,11 @@ function clickRocky(){
 
     resetfatiguetimer()
     clickCount++
-    changerockystate("idle");
 
-    if (rockycurrentstate == "beingclicked" || "sitidle") {
+    if (rockycurrentstate == "sitidle") {
         let roll = Math.random() 
 
-        if (roll > 0.7){
+        if (roll > 0.6){
             showRockyreactions();
             resetfatiguetimer();
         }
@@ -284,7 +282,7 @@ function showRockyreactions(){
 //  make it so that when the reaction is ongoing, no clicking will make the reaction restart
 //  also get it to work after the greeting, dont just not work silly thing
 
-    if (rockycurrentstate !== "beingclicked"||"sitidle") return;
+    if (rockycurrentstate !== "sitidle") return;
 
   
     changerockystate('reacting');
@@ -306,7 +304,7 @@ function showRockyreactions(){
 
 function triggerrockyangry(){
 //  soon more stuff here, like the angry screeching and extra dialouge
-if(rockycurrentstate !== "beingclicked"||"sitidle") return;
+if(rockycurrentstate !=="sitidle") return;
 
 changerockystate('angry')
 setRockyimage('Rockyimages/rockysurpriseangryanimation.apng')
@@ -365,7 +363,7 @@ setTimeout(function(){
 
 function rockySleep(){
     
-    if (rockycurrentstate !=="beingclicked"||"sitidle") return;
+    if (rockycurrentstate !=="sitidle") return;
 
     rockycurrentstate = "fallingasleep";
 
@@ -399,7 +397,7 @@ function PlayRockysounds(file) {
            document.getElementById("rocky-textbox").classList.add("hidden");
            changerockystate('sitidle')
 
-        },500);
+        },1000);
     }
 }
 
@@ -499,4 +497,4 @@ function startgreetingsequence(){
     },24000)
 }
 
-startgreetingsequence()
+//startgreetingsequence()
