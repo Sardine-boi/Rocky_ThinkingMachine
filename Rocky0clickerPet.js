@@ -53,13 +53,13 @@ const Rockyreactions = [
     {text:"Hi Grace!", sound:"OS_sounds/Rockyspeakquotes/hi-grace.mp3", gif:"Rockyimages/rockyhigraceanimation.apng"},
     {text:"Thumbs up baby!", sound:"OS_sounds/Rockyspeakquotes/rocky-thumbs-up-baby.mp3",gif:"Rockyimages/rockythumbsupanimation.apng"},
     {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-song.mp3",gif:"Rockyimages/Rocky-thrill1animation.apng"},
-    {text:"🎵🎶🎵~!", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"🎵🎶🎵~!", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"Rockyimages/rocky-headtiltanimation.apng"},
     {text:"Does Thinking Machine satisfy human friend curiousity, question?",sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
-    {text:"Is bored? Not to worry! Rocky here for all needs :)", sound:"OS_sounds/Rockyfoley/warble2.mp3", gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"Is bored? Not to worry! Rocky here for all needs :)", sound:"OS_sounds/Rockyfoley/warble2.mp3", gif:"Rockyimages/rocky-headtiltanimation.apng"},
     {text:"*giggles cheerfully*",sound:"OS_sounds/Rockyfoley/quizitivewarble3.mp3", gif:"Rockyimages/RockyIdleanimation.webp"},
-    {text:"what Grace doing? Let Rocky see?", sound:"OS_sounds/Rockyfoley/thrill3.mp3", gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"what Grace doing? Let Rocky see?", sound:"OS_sounds/Rockyfoley/thrill3.mp3", gif:"Rockyimages/rocky-headtiltanimation.apng"},
     {text:"words of encouragement, words of great encouragement", sound: "OS_sounds/Rockyspeakquotes/rocky-words-of-encouragement.mp3" , gif:"Rockyimages/RockyIdleanimation.webp"},
-    {text:"yes?",sound:"OS_sounds/Rockyspeakquotes/rocky-say-yes.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"yes?",sound:"OS_sounds/Rockyspeakquotes/rocky-say-yes.mp3",gif:"Rockyimages/rocky-headtiltanimation.apng"},
     {text:"fist my bump", sound:"OS_sounds/Rockyspeakquotes/fist-my-bump-made-with-Voicemod.mp3", gif:"Rockyimages/rocky-fistmybumpanimation.apng"},
     {text:"yes, can hear. who are you talking to?", sound:"OS_sounds/Rockyspeakquotes/rocky-yes-can-hear.mp3", gif:"Rockyimages/RockyIdleanimation.webp"}
 
@@ -80,6 +80,7 @@ const Rockyimages = [
     'Rockyimages/Rocky-thrill1animation.apng',
     'Rockyimages/rocky-fistmybumpanimation.apng',
     'Rockyimages/rockyhigraceanimation.apng',
+    'Rockyimages/rocky-headtiltanimation.apng',
 ]
 
 const Rockyfoley = [
@@ -108,6 +109,7 @@ const Rockyfidgets = [
     { name:"foot-tap", gif:"Rockyimages/rockyfoottapanimation.apng", duration:2500},
     { name:"shiftweight1", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
     { name:"shiftweight2", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
+    {name:"headtilt", gif:"Rockyimages/rocky-headtiltanimation.apng", duration: 2500 },
     {name:"lookup", gif:"Rockyimages/RockyIdleanimation.webp", duration: 2500 },
 
 
