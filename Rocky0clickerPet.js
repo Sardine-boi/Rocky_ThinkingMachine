@@ -219,7 +219,7 @@ function clickRocky(){
     if (rockycurrentstate == "sitidle") {
         let roll = Math.random() 
 
-        if (roll > 0.6){
+        if (roll > 0.65){
             showRockyreactions();
             resetfatiguetimer();
         }
@@ -410,15 +410,16 @@ function PlayRockysounds(file) {
     }
 }
 
-function setRockyimage(filename){
- const rocky = document.getElementById("rocky-pet")
-const nextImg = new Image();
-nextImg.src = filename;
-nextImg.decode().then(function(){
-     rocky.style.backgroundImage = "url('" + filename + "')";
-}).catch(function(){
-     rocky.style.backgroundImage = "url('" + filename + "')";
-});
+function setRockyimage(filename){   
+    const rocky = document.getElementById("rocky-pet")
+    const nextImg = new Image();
+    const newurlthingy = filename +"?v="+Date.now();
+    nextImg.src = newurlthingy;
+    nextImg.decode().then(function(){
+        rocky.style.backgroundImage = "url('" + newurlthingy + "')";
+    }).catch(function(){
+        rocky.style.backgroundImage = "url('" + newurlthingy + "')";
+    });
 
 }
 
