@@ -106,19 +106,12 @@ const Rockyfoley = [
 const Rockyfidgets = [
     { name:"streching", gif:"Rockyimages/rockystrechfidget.apng", duration:2500},
     { name:"foot-tap", gif:"Rockyimages/rockyfoottapanimation.apng", duration:2500},
-    { name:"claw-tap", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
-    { name:"claw-tap2", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
-    { name:"stand-up-breifly", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
-    { name:"wave", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
     { name:"shiftweight1", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
     { name:"shiftweight2", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
     {name:"lookup", gif:"Rockyimages/RockyIdleanimation.webp", duration: 2500 },
 
 
 ]
-
-
-Rockyimages.src = ""
 
 
 setInterval(assessbackgroundfidget,15000)
