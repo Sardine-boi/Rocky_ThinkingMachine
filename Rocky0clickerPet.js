@@ -153,6 +153,7 @@ function PlayRockyfoley(vol = 0.45){
    setTimeout(function (){
      if (rockycurrentstate == "fidgeting"){
         changerockystate("sitidle")
+        audio.pause()
      }
    },2500);
 
@@ -188,14 +189,15 @@ function rockysquish(){
 
 
 function clickRocky(){
-
+    
   if (rockycurrentstate === "greeting") return;
   if (rockycurrentstate === "angry") return;
   if (rockycurrentstate === "reacting") return;
   if (rockycurrentstate === "wakingup") return;
   if (rockycurrentstate === "fallingasleep") return;
   if (rockycurrentstate === "fidgeting"){
-    changerockystate("sitidle")
+    changerockystate("beingclicked");
+    audio.pause()
   }
 
     if (rockycurrentstate === "sleeping"){
@@ -211,8 +213,9 @@ function clickRocky(){
 
     resetfatiguetimer()
     clickCount++
+    changerockystate("idle");
 
-    if (rockycurrentstate == "sitidle") {
+    if (rockycurrentstate == "beingclicked" || "sitidle") {
         let roll = Math.random() 
 
         if (roll > 0.7){
@@ -281,7 +284,7 @@ function showRockyreactions(){
 //  make it so that when the reaction is ongoing, no clicking will make the reaction restart
 //  also get it to work after the greeting, dont just not work silly thing
 
-    if (rockycurrentstate !== "sitidle") return;
+    if (rockycurrentstate !== "beingclicked"||"sitidle") return;
 
   
     changerockystate('reacting');
@@ -303,7 +306,7 @@ function showRockyreactions(){
 
 function triggerrockyangry(){
 //  soon more stuff here, like the angry screeching and extra dialouge
-if(rockycurrentstate !=="sitidle") return;
+if(rockycurrentstate !== "beingclicked"||"sitidle") return;
 
 changerockystate('angry')
 setRockyimage('Rockyimages/rockysurpriseangryanimation.apng')
@@ -362,7 +365,7 @@ setTimeout(function(){
 
 function rockySleep(){
     
-    if (rockycurrentstate !=="sitidle") return;
+    if (rockycurrentstate !=="beingclicked"||"sitidle") return;
 
     rockycurrentstate = "fallingasleep";
 
