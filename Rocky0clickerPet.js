@@ -50,11 +50,11 @@ let isreactionrunning= false
 const Rockyreactions = [
     {text:"♪ Amaze! Amaze! Amaze! ♪", sound:"OS_sounds/Rockyspeakquotes/rocky-amaze-amaze-amaze.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"Hello Grace friend ♪", sound:"OS_sounds/Rockyspeakquotes/hello-grace-friend.mp3",gif:"Rockyimages/rockyhigraceanimation.apng"},
-    {text:"Hi Grace!", sound:"OS_sounds/Rockyspeakquotes/hi-grace.mp3", gif:"Rockyimages/rockyhigraceanimation.apng"},
+    {text:"Hi Grace!", sound:"OS_sounds/Rockyspeakquotes/hi-grace.mp3", gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"Thumbs up baby!", sound:"OS_sounds/Rockyspeakquotes/rocky-thumbs-up-baby.mp3",gif:"Rockyimages/rockythumbsupanimation.apng"},
     {text:"♫♪♪...♪♫♫♪..♪♪ ", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-song.mp3",gif:"Rockyimages/Rocky-thrill1animation.apng"},
     {text:"🎵🎶🎵~!", sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
-    {text:"Does Thinking Machine satisfy human friend curiousity, question?",sound:"OS_sounds/Rockyfoley/thrill3.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
+    {text:"Does Thinking Machine satisfy human friend curiousity, question?",sound:"OS_sounds/Rockyspeakquotes/rocky-phm-singing.mp3",gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"Is bored? Not to worry! Rocky here for all needs :)", sound:"OS_sounds/Rockyfoley/warble2.mp3", gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"*giggles cheerfully*",sound:"OS_sounds/Rockyfoley/quizitivewarble3.mp3", gif:"Rockyimages/RockyIdleanimation.webp"},
     {text:"what Grace doing? Let Rocky see?", sound:"OS_sounds/Rockyfoley/thrill3.mp3", gif:"Rockyimages/RockyIdleanimation.webp"},
