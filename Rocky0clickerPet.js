@@ -165,7 +165,7 @@ function PlayRockyfoley(vol = 0.45){
 
 function resetfatiguetimer(){
     clearTimeout(fatiguetimer);
-    fatiguetimer = setTimeout(rockySleep,60 *1000);
+    fatiguetimer = setTimeout(rockySleep,600000);
 }
 
 
