@@ -118,6 +118,9 @@ const Rockyfidgets = [
 ]
 
 
+Rockyimages.src = ""
+
+
 setInterval(assessbackgroundfidget,15000)
 
 
@@ -391,13 +394,19 @@ function PlayRockysounds(file) {
     const audio = new Audio(file)
     audio.volume = 0.6
     audio.play();
+    if(rockycurrentstate =='reacting'){
+       timeouttime = 1200
+    }
+    else{
+        timeouttime=500
+    }
     audio.onended = function() {
         setTimeout(function(){
             
            document.getElementById("rocky-textbox").classList.add("hidden");
            changerockystate('sitidle')
 
-        },1000);
+        },timeouttime);
     }
 }
 
@@ -405,7 +414,6 @@ function setRockyimage(filename){
  const rocky = document.getElementById("rocky-pet")
 const nextImg = new Image();
 nextImg.src = filename;
-
 nextImg.decode().then(function(){
      rocky.style.backgroundImage = "url('" + filename + "')";
 }).catch(function(){
