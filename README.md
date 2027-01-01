@@ -63,6 +63,10 @@ Here is an imahge of the movie rocky to compare:
  <img width="618" height="615" alt="hi-res-image-of-rocky-v0-ktf9b8bez7wg1" src="https://github.com/user-attachments/assets/1e4ecc68-246c-4eb6-8109-5aa5c70c48d8" />
 </p>
 
+!IMPORTANT! 
+- ALL of the art shown on RTM (including Rocky, the site bgs, the other htmls'graphics etc) is made completely by hand, all belonging and done by me.
+- ABSOLUTELY NO AI WAS USED TO MAKE GRAPHICS (the drawn stuff, obvs)
+  
 HTML also proved a bit difficult, there were times which Rocky became a litle baby eridian than the full-sized one he's meant to be.
 
 Rocky took quite a chunk of time of the devolping process for me, I mean he is a desktop pet sorta situation. But he was the most enjoyable aspect of this personal page, as you will soon see.
