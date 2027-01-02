@@ -160,7 +160,7 @@ function PlayRockyfoley(vol = 0.45){
         changerockystate("sitidle")
      }
    },2500);
-
+22
  }
 
  Rockyimages.forEach(function(file) {
@@ -478,7 +478,7 @@ function  triggerRockywakeup(){
 }
 
 function startgreetingsequence(){
-    
+
     changerockystate("greeting");
 
     FFicon.classList.remove('selected');
