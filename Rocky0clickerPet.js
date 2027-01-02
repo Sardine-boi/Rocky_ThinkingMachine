@@ -82,6 +82,7 @@ const Rockyimages = [
     'Rockyimages/rockyhigraceanimation.apng',
     'Rockyimages/rocky-headtiltanimation.apng',
     'Rockyimages/rocky-shiftweight1animation.apng',
+    'Rockyimages/rocky-shiftweight2animation.apng',
 ]
 
 const Rockyfoley = [
@@ -109,11 +110,9 @@ const Rockyfidgets = [
     { name:"streching", gif:"Rockyimages/rockystrechfidget.apng", duration:2500},
     { name:"foot-tap", gif:"Rockyimages/rockyfoottapanimation.apng", duration:2500},
     { name:"shiftweight1", gif:"Rockyimages/rocky-shiftweight1animation.apng", duration:2500},
-    { name:"shiftweight2", gif:"Rockyimages/RockyIdleanimation.webp", duration:2500},
+    { name:"shiftweight2", gif:"Rockyimages/rocky-shiftweight2animation.apng", duration:2500},
     {name:"headtilt", gif:"Rockyimages/rocky-headtiltanimation.apng", duration: 2500 },
-    {name:"lookup", gif:"Rockyimages/RockyIdleanimation.webp", duration: 2500 },
-
-
+    {name:"idle", gif:"Rockyimages/RockyIdleanimation.webp", duration: 2500 },
 ]
 
 
