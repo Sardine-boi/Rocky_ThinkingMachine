@@ -42,7 +42,14 @@ let spamclicks = 0;
 let typewriterTimer = null
 let isreactionrunning= false
 
-
+const Welcicon = document.getElementById("#welcomeIcon")
+const FFicon = document.getElementById("#FunfactIcon")
+const Gramaicon = document.getElementById("#gramaphoneIcon")
+const Notesicon = document.getElementById("#NotesIcon")
+const Snakeicon = document.getElementById("#SnakeIcon")
+const Meicon = document.getElementById("#MeIcon")
+const Inmemeoryicon = document.getElementById("#In_MemoryIcon")
+const Shipicon = document.getElementById("#Assess_ShipIcon")
 
 
 
@@ -499,10 +506,14 @@ function startgreetingsequence(){
 
      setTimeout(function(){
         showRockyDialouge("Very top is Funfacts, contains all human knowledge for your disposal!")
+        FFicon.classList.add("talkedabout")
     },24000)
 
     setTimeout(function(){
         showRockyDialouge("Underneath is Welcome and Gramaphone,can learn more about Thinking machine and listen to 'music'.")
+        FFicon.classList.remove("talkedabout")
+        Welcicon.classList.add("talkedabout")
+        Gramaicon.classList.add("talkedabout")
     },28000)
 
     setTimeout(function(){
