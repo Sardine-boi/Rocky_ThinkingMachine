@@ -37,10 +37,10 @@ prevbutton.addEventListener("click",function(){
 
 nextbutton.addEventListener("click",function(){
     if(currentradioindex == radio.length-1){
-        currentradioindex = 0;
-        
+        currentradioindex = 0;     
     }
     currentradioindex++;
+    
     playpausebutton.style.backgroundImage="url('applicationimages/play_pausebutton(play).png')";
     updatesong()
     
@@ -51,6 +51,7 @@ playpausebutton.addEventListener("click",function(){
         audio.pause();
         playpausebutton.style.backgroundImage="url('applicationimages/play_pausebutton(play).png')";
         vinylimage.classList.remove("spinning");
+        
         
     }
     else{
@@ -82,6 +83,9 @@ function updatesong(){
             songtitle.innerText == "Dear Pet Rock"){
             vinylimage.classList.remove("spinning");
         }
+         else{
+            vinylimage.classList.add("spinning");
+        }
    
         
 
@@ -110,6 +114,14 @@ audio.addEventListener("ended",()=>{
     }
     else{
         currentradioindex++;
+         if(songtitle.innerText == "Pata Pata ♪ ~" ||
+            songtitle.innerText =="Let Down" ||
+            songtitle.innerText == "Dear Pet Rock"){
+            vinylimage.classList.remove("spinning");
+        }
+        else{
+            vinylimage.classList.add("spinning");
+        }
     }
      updatesong();
      audio.play();
