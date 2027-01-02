@@ -478,7 +478,8 @@ function  triggerRockywakeup(){
 }
 
 function startgreetingsequence(){
-    changerockystate("greeting")
+    
+    changerockystate("greeting");
 
     FFicon.classList.remove('selected');
     Welcicon.classList.remove('selected');
