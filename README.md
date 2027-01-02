@@ -250,10 +250,14 @@ Favicon of the main page
 
 
 
-<img width="812" height="812" alt="AAA(lifeonErid)disc" src="https://github.com/user-attachments/assets/dae6387a-8898-443b-ac36-12c15bf681f7" />
+<img width=70% height=70% alt="AAA(lifeonErid)disc" src="https://github.com/user-attachments/assets/dae6387a-8898-443b-ac36-12c15bf681f7" />
 
 
 a single disc from Gramophone, (Amaze Amaze Amaze, Life on Erid)
+
+
+<img width= 70% height=70% alt="patapata_Orphyandthegng" src="https://github.com/user-attachments/assets/638138c8-bbb3-4550-b6f3-02f78a487d9a" />
+
 
 
 Again i have more art in my project folders, most of them are labled with things like "(random name) images" so please take a look if you are interested. :3
