@@ -124,17 +124,10 @@
 
 }
 
-#FunfactIcon:hover{
+:hover{
     animation: jiggle 0.5s ease;    
 }
 
-#gramaphoneIcon:hover{
-    animation: jiggle 0.5s ease;    
-}
-
-#welcomeIcon:hover{
-    animation: jiggle 0.5s ease;    
-}
 
 .talkedabout{
     animation: shine 2s ease-in-out infinite;
