@@ -132,6 +132,11 @@ And thats all for the Assess_ship page!
 My descriptions are really plain; the only way you can really get a feel for this site is by actively playing around with it till you can't anymore.
 
 
+## Zine cover >:3
+
+Here is the pdf to my zine cover for RTM:
+
+Bon-apetite!
 
 
 ## Notable moments in production-lines
@@ -262,8 +267,22 @@ a single disc from Gramophone, (Amaze Amaze Amaze, Life on Erid)
 Orphy and the gang!! so cutee :3
 
 
+
 Again i have more art in my project folders, most of them are labled with things like "(random name) images" so please take a look if you are interested. :3
 
+
+
+Aaand, That's it!
+
+There's nothing else i can think of adding here..
+
+I hope everyone seeing this will enjoy RTM  a lot and I'm so happy that I'm even here right now. I've learned so much stuff from this project and my love for coding and Vs code has really sprung.
+
+which is Amaze Amaze Amaze !!
+
+Have good one evrybody.
+
+Peace out.
 
 
 
