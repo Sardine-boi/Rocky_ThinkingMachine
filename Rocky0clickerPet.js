@@ -577,7 +577,7 @@ function startgreetingsequence(){
 
 
     setTimeout(function(){
-         FFicon.classList.add('selected');
+        FFicon.classList.add('selected');
         Welcicon.classList.add('selected');
         Meicon.classList.add('selected');
         Snakeicon.classList.add('selected');
