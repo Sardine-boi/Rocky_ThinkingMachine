@@ -91,9 +91,24 @@ The camera screen div works by changing the source of the child image tag, this 
 
 The Diagnostics, just shows a few values and general information about Hail Mary(Of course, i can't vouch for 100% accuracy, take it with a grain if salt for any hard-core fans) and also features the crew's names, which open to their own htmls, each displaying a formative quote, a center image and a return button. Some values are dynamic, for example the Taumeba and astrophage numbers increase and decrease respectively at a set specific rate.
 
+Here are the Crew pages: 
+
 <p align="center">
- <img width="504" height="248" alt="Screenshot 2027-01-01 223309" src="https://github.com/user-attachments/assets/8fd2f25b-532a-4349-83f7-44d0389c5eeb" />
+<img width="802" height="377" alt="Screenshot 2027-01-02 181818" src="https://github.com/user-attachments/assets/9b02494f-d548-4707-8a27-2b762c02316a" />
+
 </p>
+
+
+<p align="center">
+<img width="766" height="374" alt="Screenshot 2027-01-02 181827" src="https://github.com/user-attachments/assets/1ee3ea18-b9ec-437b-bbae-ae6acbeb0ccd" />
+</p>
+
+
+<p align="center">
+<img width="875" height="411" alt="Screenshot 2027-01-02 181838" src="https://github.com/user-attachments/assets/28f9e11b-8075-43cf-a9e6-adacdf13d2a9" />
+</p>
+
+
 
 
 Finally, but surely not the least, the Blueprints button provides an in-depth description of the specifically the book version of the Hail Mary model (the Movie version, despite being more well-known, is also the most complicated version, so I explored the book's redition since it's considerably easier to explain and understand for new dabblers in Project Hail Mary, and it's even more so for me to code >:3)
@@ -107,8 +122,57 @@ The Blueprint window is split like so:
 The Blueprint window is spilt in half: the first halve (left) of the window displays the "map" of the ship, which is a simple png image in a flexbox, on top there are a motley of blue nodes which are interactable buttons. Each button corressponds to an aspect of the ship(Cockpit, Lab etc.) The second halve (right) showcases the aspect name and a descriptive paragraph, detailing the part of the ship chosen.
 
 
+And thats all for the Assess_ship page!
+
+
 
 My descriptions are really plain; the only way you can really get a feel for this site is by actively playing around with it till you can't anymore.
+
+
+
+
+## Notable moments in production-lines
+
+Just a few ofside comments about the design process quirks!
+
+This part is not absolutely neccesary to read if you aren't assessing RTM, but it's still cool to take a look at.
+
+
+With the sheer amounts of frames dedicated to rocky, my design for him ended up chnaging quite a bit during his animations, you can still see it in the finished product; the main difference was change of design in Rocky's legs, earlier which was bare, now it has an obvious segment distinguishing the main leg appendage and the connection between the limb and body.
+
+The change was very gradual. By the time I actively realised it, I had already spent way too much time with his core animations (idle, sleeping and a few reactions) and i did not want to redo all that again, so I didn't. If you take a really close look at the animations, you may be able to spot exactly which animations or frames were changed or recent.
+
+
+There was TONS of concept art which I made for this project, most of them being drafts of animations for rocky and application ideas. Unfortunately, ended up scrapping quite a few applications for lack of time and to make a more manageable scope, which would've have been really cool for RTM.
+
+<p>
+ 
+</p>
+
+
+One of those unused applications was meant to be another game for the OS to go along with Snake. It was going to based of Memory-snap (or a typical card guessing game). I drew a few card designs (Stratt & Grace), they both were quite intracate and making entire decks would've have taken lots of time, and even more time to implement. The cards itself (if the application was to air on the OS) would've taken inspiration from typical poker cards and tarot cards, using symbols, characters and lemotifs from the movie as the main graphic for the cards.
+
+Now that RTM is done, i do regret i didn't make the card game, but I think it was for the best. RTM is already a bit crowded and more htmls would've further fried my brain and created more unessecary errors
+
+
+The rest of the unused applications include:
+-  You've Got Mail: An application which would mimic a Windows XP inbox, cut it last minute because I realised it would take too much time and stuggle to implement. There was serious consideration before it was cut, resulting in tons of concept art. It was going to be used instead of the mysterious application, but replaced in favour for it.
+  
+-  An Art program: This was meant to mimic MS paint, but for obvious reasons it was cut from the final. No way could i figure that out on my own and for my first time.
+
+-  A shop: This application was meant to go alongside with Rocky, using the amount of clicks he recieved as money to but neat things for his side of the airlock (the original list went something like this: skittles, twizzlers, a green sweater as a reference to the book and a plushy of a fox if i remember correctly)
+
+-  Eridian translator: This was also meant to be a homage to the movie, referencing the translating setup Grace whips up to communicate with Rocky on his computer; cut becuase I simply forgot and the scope was far too big.
+
+-  Google: a simple application which would put whatever you typed into a small box into a new tab google tab. This was cut cause I also forgot about this concept existing, didn't have time and also cuase i thought it was too boring.
+
+-  video collection: This application was meant to just display pre-selected videos. the application was going to mimic the look of the old youtube page (I even made an icon incredibly reminiscent to the youtube icon but a bit cuter), it was going to feature some silly videos and even a "notification" loop which a image of a notification would ransomdly appear on the screen and float up, similar to socials today. As you can see, the scope was way to big and it was scrapped because of the effort that would have been raken from more important applications.
+
+  
+
+
+
+so much possibilities sigh~ ...
 
 
 
