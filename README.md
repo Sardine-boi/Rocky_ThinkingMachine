@@ -146,11 +146,71 @@ The change was very gradual. By the time I actively realised it, I had already s
 There was TONS of concept art which I made for this project, most of them being drafts of animations for rocky and application ideas. Unfortunately, ended up scrapping quite a few applications for lack of time and to make a more manageable scope, which would've have been really cool for RTM.
 
 <p>
- 
+ <img width="1496" height="800" alt="older rocky sketches 2" src="https://github.com/user-attachments/assets/84d0e8fa-a61f-4b54-9d07-cc51c3aac86b" />
 </p>
+
+Some quite old rocky sketches, you can see a few inpiration here for poses in the final product. Here specifically i was trying to figure out how to draw Rocky looking up, which is a bit of a feat considering her has no obvious face.
+
+<p>
+<img width="70%" height="70%" alt="older rocky sketches 1" src="https://github.com/user-attachments/assets/dabbb7fb-b126-4be4-b6b4-02aee39b997d" />
+</p>
+
+This one is also quite old, but it is more relevant, this one consists of previous concepts for the angry speal Rocky would do if spammed
+
+
+<p>
+ <img width="50%" height="50%"  alt="plans for applications 2" src="https://github.com/user-attachments/assets/cae20518-7dc5-4be9-91f9-768660ce398f" />
+ 
+<img width="50%" height="50%"  alt="plans for applications 3" src="https://github.com/user-attachments/assets/42e8ea87-1f9c-4b99-98cc-037e3271b29e" />
+
+<img width="50%" height="50%"  alt="plnas for applications5" src="https://github.com/user-attachments/assets/99b1f221-ce9d-4d21-884d-db1eea2d614a" />
+
+<img width="50%" height="50%" alt="plans for applications 4" src="https://github.com/user-attachments/assets/9b8fbe4a-0234-4c9a-86e2-a3d2520d2482" />
+
+<img width=<img width="50%" height="50%"  alt="plans for applications" src="https://github.com/user-attachments/assets/d2f0d31c-5a82-4d56-889c-408007c06be3" />
+
+<img width="50%" height="50%" alt="plans for applications 2" src="https://github.com/user-attachments/assets/f2563cc5-62a8-408e-bcee-4f1cf140bf47" />
+
+<img width="50%" height="50%"  alt="plans for applications 3" src="https://github.com/user-attachments/assets/93b0f05f-11a3-41fe-9684-cf1fd528ea5b" />
+
+<img width="50%" height="50%"  alt="plans for applications 4" src="https://github.com/user-attachments/assets/7d217fce-14e8-4ddf-9235-9c39cb200a0b" />
+
+<img width="50%" height="50%"  alt="plans for applications5" src="https://github.com/user-attachments/assets/23ab46e6-2bae-48ea-a00a-81f2077066f6" />
+
+<img width="50%" height="50%"  alt="plans for applications 2" src="https://github.com/user-attachments/assets/b91bf1c9-2c79-4601-a7d8-6b78013aaf5b" />
+
+<img width="50%" height="50%"  alt="plans for applications 3" src="https://github.com/user-attachments/assets/0b6f2e71-d0ce-4653-9379-a17e09335d72" />
+
+<img width="50%" height="50%"  alt="plans for applications" src="https://github.com/user-attachments/assets/4387a676-6f6e-4ee0-908d-5eee5e4aa36f" />
+
+</p>
+
+These ones are bits and pieces of concpet art for designing currently deployed applications (including the gramaphone, assess_ship and a few others)
+
+There is a seperate folder within the project files labled "concept art" which has all the documented peices of concept art at your disposal. Please take a look through it if you are interseted in taking a closer look!
+
+
+But please don't credit them as your own, I am trusting anyone vewiwing this to be a samaritian and not be out for stealing by giving you this freedom to go into my files.
+
+Also on the topic, if you are not reviwers, PLEASE PLEASE don't change anything in this project folder.
+
+I DO NOT GIVE CONSENT FOR PEOPLE TO CHANGE THINGS AND IT REALLY AFFECTS ME
+
+so please, just don't.
 
 
 One of those unused applications was meant to be another game for the OS to go along with Snake. It was going to based of Memory-snap (or a typical card guessing game). I drew a few card designs (Stratt & Grace), they both were quite intracate and making entire decks would've have taken lots of time, and even more time to implement. The cards itself (if the application was to air on the OS) would've taken inspiration from typical poker cards and tarot cards, using symbols, characters and lemotifs from the movie as the main graphic for the cards.
+
+<p>
+ <img width="70%" height="70%" alt="unused concept art of applications" src="https://github.com/user-attachments/assets/f97fcf08-2e1b-49bd-b130-2b80026f80ce" />
+
+</p>
+
+As you can see, Grace has lemotifs to the petrova line, the fox as well as drawing inspiration from the card "The Hanged Man", the petrova line meant to be drawn like a noose.
+
+Stratt's main symbol is Damoceles Sword, often used to show a power figure (most commonly being a King) put is a difficult situation, often one with no good paths or clear solutions, paralleling the in-universe fate Stratt is assigned. I played more with the card deck inpiration, making her "double-faced" to with the aesthetic, which also unintentionally used as mirroring her choices then vs her apperance after, when Hail Mary has alreayd been long deployed and Earth is freezing.
+
+Both Stratt and Grace's cards look incredibly simmilar to face cards on a standard deck and use the suits found in one too (spades, heart respectively).
 
 Now that RTM is done, i do regret i didn't make the card game, but I think it was for the best. RTM is already a bit crowded and more htmls would've further fried my brain and created more unessecary errors
 
@@ -168,6 +228,7 @@ The rest of the unused applications include:
 
 -  video collection: This application was meant to just display pre-selected videos. the application was going to mimic the look of the old youtube page (I even made an icon incredibly reminiscent to the youtube icon but a bit cuter), it was going to feature some silly videos and even a "notification" loop which a image of a notification would ransomdly appear on the screen and float up, similar to socials today. As you can see, the scope was way to big and it was scrapped because of the effort that would have been raken from more important applications.
 
+Again, you can veiw all of the artwork i made for these in the cocpet art folder, so please check it out!
   
 
 
