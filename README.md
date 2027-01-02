@@ -134,7 +134,7 @@ My descriptions are really plain; the only way you can really get a feel for thi
 
 ## Zine cover >:3
 
-Here is the pdf to my zine cover for RTM:
+Here is my zine cover :
 
 Bon-apetite!
 
