@@ -124,7 +124,7 @@
 
 }
 
-:hover{
+.selected :hover{
     animation: jiggle 0.5s ease;    
 }
 
