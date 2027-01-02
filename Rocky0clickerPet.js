@@ -199,8 +199,7 @@ function clickRocky(){
   if (rockycurrentstate === "wakingup") return;
   if (rockycurrentstate === "fallingasleep") return;
   if (rockycurrentstate === "fidgeting"){
-    changerockystate("sitidle")
-    Audio.puase
+    changerockystate("sitidle");
   }
 
     if (rockycurrentstate === "sleeping"){
