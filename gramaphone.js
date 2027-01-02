@@ -11,7 +11,7 @@ const radio =[
     {vinyl_image:"applicationimages/clocknumbersdisc.png", track_title:"Clock Numbers", track_src:"OS_sounds/Other music/Daniel Pemberton - Clock Numbers ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
     {vinyl_image:"applicationimages/Visualsdisc.png", track_title:"Visuals", track_src:"OS_sounds/Other music/Visuals - Project Hail Mary (4K IMAX) - Cinema Visuals.mp3"},
     {vinyl_image:"applicationimages/AAA(lifeonErid)disc.png", track_title:"Amaze Amaze Amaze -Life On Erid-", track_src:"OS_sounds/Other music/Amaze Amaze Amaze (Life on Erid) ｜ Project Hail Mary (Original Motion Picture Score) - SonySoundtracksVEVO.mp3"},
-    {vinyl_image:"", track_title:"Pata Pata ♪ ~", track_src:"OS_sounds/Other music/Pata Pata - Miriam Makeba.mp3"},
+    {vinyl_image:"applicationimages/patapata_Orphyandthegng.png", track_title:"Pata Pata ♪ ~", track_src:"OS_sounds/Other music/Pata Pata - Miriam Makeba.mp3"},
 
 ];
 
