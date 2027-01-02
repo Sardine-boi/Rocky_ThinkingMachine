@@ -42,14 +42,14 @@ let spamclicks = 0;
 let typewriterTimer = null
 let isreactionrunning= false
 
-const Welcicon = document.getElementById("#welcomeIcon")
-const FFicon = document.getElementById("#FunfactIcon")
-const Gramaicon = document.getElementById("#gramaphoneIcon")
-const Notesicon = document.getElementById("#NotesIcon")
-const Snakeicon = document.getElementById("#SnakeIcon")
-const Meicon = document.getElementById("#MeIcon")
-const Inmemeoryicon = document.getElementById("#In_MemoryIcon")
-const Shipicon = document.getElementById("#Assess_ShipIcon")
+const Welcicon = document.getElementById("welcomeIcon")
+const FFicon = document.getElementById("FunfactIcon")
+const Gramaicon = document.getElementById("gramaphoneIcon")
+const Notesicon = document.getElementById("NotesIcon")
+const Snakeicon = document.getElementById("SnakeIcon")
+const Meicon = document.getElementById("MeIcon")
+const Inmemeoryicon = document.getElementById("In_MemoryIcon")
+const Shipicon = document.getElementById("Assess_ShipIcon")
 
 
 
@@ -518,6 +518,9 @@ function startgreetingsequence(){
 
     setTimeout(function(){
         showRockyDialouge("Bottom, is... wait, application unrecognised, was not there before..")
+        Welcicon.classList.remove("talkedabout")
+        Gramaicon.classList.remove("talkedabout")
+        Notesicon.classList.add("talkedabout")
     },34000)
 
     setTimeout(function(){
@@ -526,34 +529,43 @@ function startgreetingsequence(){
 
     setTimeout(function(){
         showRockyDialouge("Next application is Snake, Grace show Rocky how to play, is boring. Maybe new human will enjoy.")
+        Notesicon.classList.remove("talkedabout")
+        Snakeicon.classList.add("talkedabout")
     },43000)
 
     setTimeout(function(){
         showRockyDialouge("Special application is after, Rocky was told this very very special, only explore after everthing else.")
+        Snakeicon.classList.remove("talkedabout")
+        Meicon.classList.add("talkedabout")
     },48000)
 
     setTimeout(function(){
         showRockyDialouge("Grace told to write a 'memorial', honor more humans and Earth saviours, is very interesting!")
+        Meicon.classList.remove("talkedabout")
+        Inmemeoryicon.classList.add("talkedabout")
     },56000)
 
     setTimeout(function(){
-        showRockyDialouge("Very last one, but not very least application, Grace tell Rocky no touch, so no touch.")
+        showRockyDialouge("Very last one, but not very least application, Grace tell Rocky no touch. But Grace not here... so, it is not problem statement.")
+        Inmemeoryicon.classList.remove("talkedabout")
+        Shipicon.classList.add("talkedabout")
     },68000)
 
     setTimeout(function(){
         showRockyDialouge("Is all for now!")
-    },72000)
+        Shipicon.classList.remove("talkedabout")
+    },78000)
 
     setTimeout(function(){
         showRockyDialouge("Time go searching!")
-    },76000)
+    },84000)
 
     setTimeout( function(){
         document.getElementById("rocky-textbox").classList.add("hidden");
         changerockystate('sitidle');
         resetfatiguetimer();
         
-    },80000)
+    },96000)
 }
 
 startgreetingsequence()

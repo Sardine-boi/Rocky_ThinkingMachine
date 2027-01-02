@@ -137,14 +137,17 @@
 }
 
 .talkedabout{
-    animation: shine 4s ease-in-out;
+    animation: shine 2s ease-in-out infinite;
 }
 
 @keyframes shine{
 
-    0% {opacity: 0.56}
-    50% {opacity: 1}
-    100% {opacity: 0.56}
+    0% {filter: drop-shadow(0 0 0px #f7df0300);
+        transform:scale(1);}
+    50% {filter: drop-shadow(0 0 12px #f7df0300);
+        transform:scale(1.35);}
+    100% {filter: drop-shadow(0 0 0px #f7df0300);
+        transform:scale(1);}
 
 }
 

@@ -120,6 +120,10 @@ var SelectedIcon = undefined
       if (!element) return;
     element.classList.remove("selected")
     SelectedIcon = undefined
+
+    setTimeout(function(){
+      element.classList.add("selected")
+    }, 1000)
    }
 
    function HandleIconTap(element) {
