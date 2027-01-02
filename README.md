@@ -9,6 +9,12 @@ Originally, this project was to be created for Stardance, which sadly ended befo
 
 This is the web-design project I have ever made, so obviously I am quite inexperienced in both the language(s) and using github for storing this project and I severely apologise if this README is a bit unsightly to look at.
 
+I used Krita as my drawing program and Vs code as my editor for this project.
+
+!IMPORTANT! 
+- ALL of the art shown on RTM (including Rocky, the site bgs, the other htmls'graphics etc) is made completely by hand, all belonging and done by me.
+- ABSOLUTELY NO AI WAS USED TO MAKE GRAPHICS (the drawn stuff, obvs)
+
 
 
 ## what does it actually do?
@@ -63,9 +69,6 @@ Here is an imahge of the movie rocky to compare:
  <img width="618" height="615" alt="hi-res-image-of-rocky-v0-ktf9b8bez7wg1" src="https://github.com/user-attachments/assets/1e4ecc68-246c-4eb6-8109-5aa5c70c48d8" />
 </p>
 
-!IMPORTANT! 
-- ALL of the art shown on RTM (including Rocky, the site bgs, the other htmls'graphics etc) is made completely by hand, all belonging and done by me.
-- ABSOLUTELY NO AI WAS USED TO MAKE GRAPHICS (the drawn stuff, obvs)
   
 HTML also proved a bit difficult, there were times which Rocky became a litle baby eridian than the full-sized one he's meant to be.
 
@@ -228,10 +231,8 @@ The rest of the unused applications include:
 
 -  video collection: This application was meant to just display pre-selected videos. the application was going to mimic the look of the old youtube page (I even made an icon incredibly reminiscent to the youtube icon but a bit cuter), it was going to feature some silly videos and even a "notification" loop which a image of a notification would ransomdly appear on the screen and float up, similar to socials today. As you can see, the scope was way to big and it was scrapped because of the effort that would have been raken from more important applications.
 
-Again, you can veiw all of the artwork i made for these in the cocpet art folder, so please check it out!
+Again, you can veiw all of the artwork i made for these in the concept art folder, so please check it out!
   
-
-
 
 so much possibilities sigh~ ...
 
