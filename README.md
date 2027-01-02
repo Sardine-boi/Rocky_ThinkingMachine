@@ -132,6 +132,11 @@ And thats all for the Assess_ship page!
 My descriptions are really plain; the only way you can really get a feel for this site is by actively playing around with it till you can't anymore.
 
 
+## Zine cover >:3
+
+Here is the pdf to my zine cover for RTM:
+
+Bon-apetite!
 
 
 ## Notable moments in production-lines
