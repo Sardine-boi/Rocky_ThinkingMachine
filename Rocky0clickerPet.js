@@ -380,6 +380,10 @@ function rockySleep(){
     setTimeout(function(){
         changerockystate('sleeping');
     },5500)
+
+    setTimeout(function(){
+        changerockystate('wakingup');
+    },360000)
  
 
 }
