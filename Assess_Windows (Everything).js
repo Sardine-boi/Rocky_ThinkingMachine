@@ -167,7 +167,7 @@ function explainlab(){
 function explaindormitory(){
     
     partname.textContent=" Dormitory "
-    partdescription.textContent="The basic living quarters of the crew. When Rocky moves into the ship, he resides in the dormitory along with Grace, seperated by a xenonite wall.Rocky utilisings a system of crawl-spaces to move through Mary, most notable being the connection between the Lab and Dormitory."
+    partdescription.textContent="The basic living quarters of the crew. When Rocky moves into the ship, he resides in the dormitory along with Grace, seperated by a xenonite wall. Rocky utilises a system of crawl-spaces to move through Mary, most notable being the connection between the Lab and Dormitory."
 }
 
 
