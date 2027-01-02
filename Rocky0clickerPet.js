@@ -494,15 +494,55 @@ function startgreetingsequence(){
     },16000)
 
     setTimeout(function(){
-        showRockyDialouge("Time go searching!")
+        showRockyDialouge("on left and bottom is applications.")
     },20000)
+
+     setTimeout(function(){
+        showRockyDialouge("Very top is Funfacts, contains all human knowledge for your disposal!")
+    },24000)
+
+    setTimeout(function(){
+        showRockyDialouge("Underneath is Welcome and Gramaphone,can learn more about Thinking machine and listen to 'music'.")
+    },28000)
+
+    setTimeout(function(){
+        showRockyDialouge("Bottom, is... wait, application unrecognised, was not there before..")
+    },32000)
+
+    setTimeout(function(){
+        showRockyDialouge("Nevermind, much more to explore!")
+    },36000)
+
+    setTimeout(function(){
+        showRockyDialouge("Next application is Snake, Grace show Rocky how to play, is boring. Maybe new human will enjoy.")
+    },40000)
+
+    setTimeout(function(){
+        showRockyDialouge("Special application is after, Rocky was told this very very special, only explore after everthing else.")
+    },44000)
+
+    setTimeout(function(){
+        showRockyDialouge("Grace told to write a 'memorial', honor more humans and Earth saviours, is very interesting!")
+    },48000)
+
+    setTimeout(function(){
+        showRockyDialouge("Very last one, but not very least application, Grace tell Rocky no touch, so no touch.")
+    },52000)
+
+    setTimeout(function(){
+        showRockyDialouge("Is all for now!")
+    },56000)
+
+    setTimeout(function(){
+        showRockyDialouge("Time go searching!")
+    },64000)
 
     setTimeout( function(){
         document.getElementById("rocky-textbox").classList.add("hidden");
         changerockystate('sitidle');
         resetfatiguetimer();
         
-    },24000)
+    },68000)
 }
 
-//startgreetingsequence()
+startgreetingsequence()
