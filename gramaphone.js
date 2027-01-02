@@ -45,13 +45,13 @@ nextbutton.addEventListener("click",function(){
 playpausebutton.addEventListener("click",function(){
     if(!audio.paused){
         audio.pause();
-        playpausebutton.src="applicationimages/play_pausebutton(play).png";
+        playpausebutton.style.backgroundImage="url('applicationimages/play_pausebutton(play).png')";
         vinylimage.classList.remove("spinning");
         
     }
     else{
         audio.play();
-        playpausebutton.src="applicationimages/play_pausebutton(pause).png";
+        playpausebutton.style.backgroundImage="url('applicationimages/play_pausebutton(pause).png')";
         vinylimage.classList.add("spinning");
 
     }

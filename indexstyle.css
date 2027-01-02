@@ -306,7 +306,7 @@ animation: spindisc 23s linear infinite;
 #playbutton{
     width:48px;
     height:48px;
-    background-image: url("applicationimages/play_pausebutton(pause).png");
+    background-image:url('applicationimages/play_pausebutton(play).png');
     background-size:contain;
     background-position: center;
     background-repeat: no-repeat;
