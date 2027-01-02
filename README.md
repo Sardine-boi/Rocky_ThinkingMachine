@@ -239,5 +239,30 @@ so much possibilities sigh~ ...
 
 
 
+More art I'm proud of ༼ つ ◕_◕ ༽つ :
+
+
+
+<img width="300" height="392" alt="RTM_favicon" src="https://github.com/user-attachments/assets/775efff6-c1e9-4e5a-8340-7aaca1c6dcaf" />
+
+
+Favicon of the main page
+
+
+
+<img width="812" height="812" alt="AAA(lifeonErid)disc" src="https://github.com/user-attachments/assets/dae6387a-8898-443b-ac36-12c15bf681f7" />
+
+
+a single disc from Gramophone, (Amaze Amaze Amaze, Life on Erid)
+
+
+Again i have more art in my project folders, most of them are labled with things like "(random name) images" so please take a look if you are interested. :3
+
+
+
+
+
+
+
 
 
