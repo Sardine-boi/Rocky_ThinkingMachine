@@ -157,7 +157,6 @@ function PlayRockyfoley(vol = 0.45){
 
    setTimeout(function (){
      if (rockycurrentstate == "fidgeting"){
-        audio.pause();
         changerockystate("sitidle")
      }
    },2500);
