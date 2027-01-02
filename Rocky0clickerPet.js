@@ -455,7 +455,6 @@ function changerockystate(newstate) {
 
 function  triggerRockywakeup(){
     changerockystate('wakingup')
-
     setRockyimage('Rockyimages/rockystrechanimation.apng')
     const wakeupsound = new Audio("OS_sounds/Rockyfoley/warble4.mp3")
     const notherwarble= new Audio("OS_sounds/Rockyfoley/warble3.mp3")
@@ -482,6 +481,15 @@ function  triggerRockywakeup(){
 
 function startgreetingsequence(){
     changerockystate("greeting")
+
+    FFicon.classList.remove('selected');
+    Welcicon.classList.remove('selected');
+    Meicon.classList.remove('selected');
+    Snakeicon.classList.remove('selected');
+    Notesicon.classList.remove('selected');
+    Shipicon.classList.remove('selected');
+    Gramaicon.classList.remove('selected');
+    Inmemeoryicon.classList.remove('selected');
 
     showRockyDialouge("Hello human friend")
     setTimeout(function (){
@@ -566,6 +574,19 @@ function startgreetingsequence(){
         resetfatiguetimer();
         
     },96000)
+
+
+    setTimeout(function(){
+         FFicon.classList.add('selected');
+        Welcicon.classList.add('selected');
+        Meicon.classList.add('selected');
+        Snakeicon.classList.add('selected');
+        Notesicon.classList.add('selected');
+        Shipicon.classList.add('selected');
+        Gramaicon.classList.add('selected');
+        Inmemeoryicon.classList.add('selected');
+
+    }, 97000)
 }
 
 startgreetingsequence()
