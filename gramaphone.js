@@ -28,6 +28,7 @@ prevbutton.addEventListener("click",function(){
         currentradioindex = radio.length-1;
     }
     currentradioindex--;
+    playpausebutton.style.backgroundImage="url('applicationimages/play_pausebutton(play).png')";
     updatesong()
    
 })
@@ -38,6 +39,7 @@ nextbutton.addEventListener("click",function(){
         
     }
     currentradioindex++;
+    playpausebutton.style.backgroundImage="url('applicationimages/play_pausebutton(play).png')";
     updatesong()
     
 })
