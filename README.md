@@ -9,6 +9,12 @@ Originally, this project was to be created for Stardance, which sadly ended befo
 
 This is the web-design project I have ever made, so obviously I am quite inexperienced in both the language(s) and using github for storing this project and I severely apologise if this README is a bit unsightly to look at.
 
+I used Krita as my drawing program and Vs code as my editor for this project.
+
+!IMPORTANT! 
+- ALL of the art shown on RTM (including Rocky, the site bgs, the other htmls'graphics etc) is made completely by hand, all belonging and done by me.
+- ABSOLUTELY NO AI WAS USED TO MAKE GRAPHICS (the drawn stuff, obvs)
+
 
 
 ## what does it actually do?
@@ -63,9 +69,6 @@ Here is an imahge of the movie rocky to compare:
  <img width="618" height="615" alt="hi-res-image-of-rocky-v0-ktf9b8bez7wg1" src="https://github.com/user-attachments/assets/1e4ecc68-246c-4eb6-8109-5aa5c70c48d8" />
 </p>
 
-!IMPORTANT! 
-- ALL of the art shown on RTM (including Rocky, the site bgs, the other htmls'graphics etc) is made completely by hand, all belonging and done by me.
-- ABSOLUTELY NO AI WAS USED TO MAKE GRAPHICS (the drawn stuff, obvs)
   
 HTML also proved a bit difficult, there were times which Rocky became a litle baby eridian than the full-sized one he's meant to be.
 
@@ -91,9 +94,24 @@ The camera screen div works by changing the source of the child image tag, this 
 
 The Diagnostics, just shows a few values and general information about Hail Mary(Of course, i can't vouch for 100% accuracy, take it with a grain if salt for any hard-core fans) and also features the crew's names, which open to their own htmls, each displaying a formative quote, a center image and a return button. Some values are dynamic, for example the Taumeba and astrophage numbers increase and decrease respectively at a set specific rate.
 
+Here are the Crew pages: 
+
 <p align="center">
- <img width="504" height="248" alt="Screenshot 2027-01-01 223309" src="https://github.com/user-attachments/assets/8fd2f25b-532a-4349-83f7-44d0389c5eeb" />
+<img width="802" height="377" alt="Screenshot 2027-01-02 181818" src="https://github.com/user-attachments/assets/9b02494f-d548-4707-8a27-2b762c02316a" />
+
 </p>
+
+
+<p align="center">
+<img width="766" height="374" alt="Screenshot 2027-01-02 181827" src="https://github.com/user-attachments/assets/1ee3ea18-b9ec-437b-bbae-ae6acbeb0ccd" />
+</p>
+
+
+<p align="center">
+<img width="875" height="411" alt="Screenshot 2027-01-02 181838" src="https://github.com/user-attachments/assets/28f9e11b-8075-43cf-a9e6-adacdf13d2a9" />
+</p>
+
+
 
 
 Finally, but surely not the least, the Blueprints button provides an in-depth description of the specifically the book version of the Hail Mary model (the Movie version, despite being more well-known, is also the most complicated version, so I explored the book's redition since it's considerably easier to explain and understand for new dabblers in Project Hail Mary, and it's even more so for me to code >:3)
@@ -107,8 +125,141 @@ The Blueprint window is split like so:
 The Blueprint window is spilt in half: the first halve (left) of the window displays the "map" of the ship, which is a simple png image in a flexbox, on top there are a motley of blue nodes which are interactable buttons. Each button corressponds to an aspect of the ship(Cockpit, Lab etc.) The second halve (right) showcases the aspect name and a descriptive paragraph, detailing the part of the ship chosen.
 
 
+And thats all for the Assess_ship page!
+
+
 
 My descriptions are really plain; the only way you can really get a feel for this site is by actively playing around with it till you can't anymore.
+
+
+
+
+## Notable moments in production-lines
+
+Just a few ofside comments about the design process quirks!
+
+This part is not absolutely neccesary to read if you aren't assessing RTM, but it's still cool to take a look at.
+
+
+With the sheer amounts of frames dedicated to rocky, my design for him ended up chnaging quite a bit during his animations, you can still see it in the finished product; the main difference was change of design in Rocky's legs, earlier which was bare, now it has an obvious segment distinguishing the main leg appendage and the connection between the limb and body.
+
+The change was very gradual. By the time I actively realised it, I had already spent way too much time with his core animations (idle, sleeping and a few reactions) and i did not want to redo all that again, so I didn't. If you take a really close look at the animations, you may be able to spot exactly which animations or frames were changed or recent.
+
+
+There was TONS of concept art which I made for this project, most of them being drafts of animations for rocky and application ideas. Unfortunately, ended up scrapping quite a few applications for lack of time and to make a more manageable scope, which would've have been really cool for RTM.
+
+<p>
+ <img width="1496" height="800" alt="older rocky sketches 2" src="https://github.com/user-attachments/assets/84d0e8fa-a61f-4b54-9d07-cc51c3aac86b" />
+</p>
+
+Some quite old rocky sketches, you can see a few inpiration here for poses in the final product. Here specifically i was trying to figure out how to draw Rocky looking up, which is a bit of a feat considering her has no obvious face.
+
+<p>
+<img width="70%" height="70%" alt="older rocky sketches 1" src="https://github.com/user-attachments/assets/dabbb7fb-b126-4be4-b6b4-02aee39b997d" />
+</p>
+
+This one is also quite old, but it is more relevant, this one consists of previous concepts for the angry speal Rocky would do if spammed
+
+
+<p>
+ <img width="50%" height="50%"  alt="plans for applications 2" src="https://github.com/user-attachments/assets/cae20518-7dc5-4be9-91f9-768660ce398f" />
+ 
+<img width="50%" height="50%"  alt="plans for applications 3" src="https://github.com/user-attachments/assets/42e8ea87-1f9c-4b99-98cc-037e3271b29e" />
+
+<img width="50%" height="50%"  alt="plnas for applications5" src="https://github.com/user-attachments/assets/99b1f221-ce9d-4d21-884d-db1eea2d614a" />
+
+<img width="50%" height="50%" alt="plans for applications 4" src="https://github.com/user-attachments/assets/9b8fbe4a-0234-4c9a-86e2-a3d2520d2482" />
+
+<img width=<img width="50%" height="50%"  alt="plans for applications" src="https://github.com/user-attachments/assets/d2f0d31c-5a82-4d56-889c-408007c06be3" />
+
+<img width="50%" height="50%" alt="plans for applications 2" src="https://github.com/user-attachments/assets/f2563cc5-62a8-408e-bcee-4f1cf140bf47" />
+
+<img width="50%" height="50%"  alt="plans for applications 3" src="https://github.com/user-attachments/assets/93b0f05f-11a3-41fe-9684-cf1fd528ea5b" />
+
+<img width="50%" height="50%"  alt="plans for applications 4" src="https://github.com/user-attachments/assets/7d217fce-14e8-4ddf-9235-9c39cb200a0b" />
+
+<img width="50%" height="50%"  alt="plans for applications5" src="https://github.com/user-attachments/assets/23ab46e6-2bae-48ea-a00a-81f2077066f6" />
+
+<img width="50%" height="50%"  alt="plans for applications 2" src="https://github.com/user-attachments/assets/b91bf1c9-2c79-4601-a7d8-6b78013aaf5b" />
+
+<img width="50%" height="50%"  alt="plans for applications 3" src="https://github.com/user-attachments/assets/0b6f2e71-d0ce-4653-9379-a17e09335d72" />
+
+<img width="50%" height="50%"  alt="plans for applications" src="https://github.com/user-attachments/assets/4387a676-6f6e-4ee0-908d-5eee5e4aa36f" />
+
+</p>
+
+These ones are bits and pieces of concpet art for designing currently deployed applications (including the gramaphone, assess_ship and a few others)
+
+There is a seperate folder within the project files labled "concept art" which has all the documented peices of concept art at your disposal. Please take a look through it if you are interseted in taking a closer look!
+
+
+But please don't credit them as your own, I am trusting anyone vewiwing this to be a samaritian and not be out for stealing by giving you this freedom to go into my files.
+
+Also on the topic, if you are not reviwers, PLEASE PLEASE don't change anything in this project folder.
+
+I DO NOT GIVE CONSENT FOR PEOPLE TO CHANGE THINGS AND IT REALLY AFFECTS ME
+
+so please, just don't.
+
+
+One of those unused applications was meant to be another game for the OS to go along with Snake. It was going to based of Memory-snap (or a typical card guessing game). I drew a few card designs (Stratt & Grace), they both were quite intracate and making entire decks would've have taken lots of time, and even more time to implement. The cards itself (if the application was to air on the OS) would've taken inspiration from typical poker cards and tarot cards, using symbols, characters and lemotifs from the movie as the main graphic for the cards.
+
+<p>
+ <img width="70%" height="70%" alt="unused concept art of applications" src="https://github.com/user-attachments/assets/f97fcf08-2e1b-49bd-b130-2b80026f80ce" />
+
+</p>
+
+As you can see, Grace has lemotifs to the petrova line, the fox as well as drawing inspiration from the card "The Hanged Man", the petrova line meant to be drawn like a noose.
+
+Stratt's main symbol is Damoceles Sword, often used to show a power figure (most commonly being a King) put is a difficult situation, often one with no good paths or clear solutions, paralleling the in-universe fate Stratt is assigned. I played more with the card deck inpiration, making her "double-faced" to with the aesthetic, which also unintentionally used as mirroring her choices then vs her apperance after, when Hail Mary has alreayd been long deployed and Earth is freezing.
+
+Both Stratt and Grace's cards look incredibly simmilar to face cards on a standard deck and use the suits found in one too (spades, heart respectively).
+
+Now that RTM is done, i do regret i didn't make the card game, but I think it was for the best. RTM is already a bit crowded and more htmls would've further fried my brain and created more unessecary errors
+
+
+The rest of the unused applications include:
+-  You've Got Mail: An application which would mimic a Windows XP inbox, cut it last minute because I realised it would take too much time and stuggle to implement. There was serious consideration before it was cut, resulting in tons of concept art. It was going to be used instead of the mysterious application, but replaced in favour for it.
+  
+-  An Art program: This was meant to mimic MS paint, but for obvious reasons it was cut from the final. No way could i figure that out on my own and for my first time.
+
+-  A shop: This application was meant to go alongside with Rocky, using the amount of clicks he recieved as money to but neat things for his side of the airlock (the original list went something like this: skittles, twizzlers, a green sweater as a reference to the book and a plushy of a fox if i remember correctly)
+
+-  Eridian translator: This was also meant to be a homage to the movie, referencing the translating setup Grace whips up to communicate with Rocky on his computer; cut becuase I simply forgot and the scope was far too big.
+
+-  Google: a simple application which would put whatever you typed into a small box into a new tab google tab. This was cut cause I also forgot about this concept existing, didn't have time and also cuase i thought it was too boring.
+
+-  video collection: This application was meant to just display pre-selected videos. the application was going to mimic the look of the old youtube page (I even made an icon incredibly reminiscent to the youtube icon but a bit cuter), it was going to feature some silly videos and even a "notification" loop which a image of a notification would ransomdly appear on the screen and float up, similar to socials today. As you can see, the scope was way to big and it was scrapped because of the effort that would have been raken from more important applications.
+
+Again, you can veiw all of the artwork i made for these in the concept art folder, so please check it out!
+  
+
+so much possibilities sigh~ ...
+
+
+
+
+More art I'm proud of ༼ つ ◕_◕ ༽つ :
+
+
+
+<img width="300" height="392" alt="RTM_favicon" src="https://github.com/user-attachments/assets/775efff6-c1e9-4e5a-8340-7aaca1c6dcaf" />
+
+
+Favicon of the main page
+
+
+
+<img width="812" height="812" alt="AAA(lifeonErid)disc" src="https://github.com/user-attachments/assets/dae6387a-8898-443b-ac36-12c15bf681f7" />
+
+
+a single disc from Gramophone, (Amaze Amaze Amaze, Life on Erid)
+
+
+Again i have more art in my project folders, most of them are labled with things like "(random name) images" so please take a look if you are interested. :3
+
+
+
 
 
 
